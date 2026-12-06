@@ -1,0 +1,152 @@
+[
+ {
+  "aria_no": 0,
+  "id": "figaro_lhoperduta",
+  "librettist": "Lorenzo Da Ponte",
+  "opera": "Le nozze di Figaro (1786)",
+  "where": "Act IV, Scene 1, Barbarina, cavatina \"L'ho perduta\"",
+  "source_url": "https://it.wikisource.org/wiki/Le_nozze_di_Figaro/Atto_Quarto/Scena_prima",
+  "lines": [
+   "L'ho perduta, me meschina!",
+   "Ah, chi sa dove sarà?",
+   "Non la trovo, e mia cugina",
+   "e il padron, cosa dirà?"
+  ],
+  "seed": 1000
+ },
+ {
+  "aria_no": 1,
+  "id": "norma_casta",
+  "librettist": "Felice Romani",
+  "opera": "Norma (1831)",
+  "where": "Act I, Norma, cavatina \"Casta Diva\"",
+  "source_url": "https://it.wikisource.org/wiki/Casta_Diva",
+  "lines": [
+   "Casta Diva, che inargenti",
+   "queste sacre antiche piante,",
+   "a noi volgi il bel sembiante",
+   "senza nube e senza vel."
+  ],
+  "seed": 1001
+ },
+ {
+  "aria_no": 2,
+  "id": "giovanni_nonmidir",
+  "librettist": "Lorenzo Da Ponte",
+  "opera": "Don Giovanni (1787)",
+  "where": "Act II, Donna Anna, rondò \"Non mi dir\"",
+  "source_url": "https://it.wikisource.org/wiki/Don_Giovanni/Atto_secondo",
+  "lines": [
+   "Non mi dir, bell'idol mio,",
+   "che son io crudel con te!",
+   "Tu ben sai quant'io t'amai,",
+   "tu conosci la mia fé."
+  ],
+  "seed": 1002
+ },
+ {
+  "aria_no": 3,
+  "id": "traviata_forse",
+  "librettist": "Francesco Maria Piave",
+  "opera": "La traviata (1853)",
+  "where": "Act I, Scene 5, Violetta, \"Ah, fors'è lui\"",
+  "source_url": "https://it.wikisource.org/wiki/La_traviata/Atto_primo",
+  "lines": [
+   "Ah, forse è lui che l'anima",
+   "solinga ne' tumulti",
+   "godea sovente pingere",
+   "de' suoi colori occulti!"
+  ],
+  "seed": 1003
+ },
+ {
+  "aria_no": 4,
+  "id": "giovanni_chimidice",
+  "librettist": "Lorenzo Da Ponte",
+  "opera": "Don Giovanni (1787)",
+  "where": "Act I, Donna Elvira, aria \"Ah chi mi dice mai\"",
+  "source_url": "https://it.wikisource.org/wiki/Don_Giovanni/Atto_primo",
+  "lines": [
+   "Ah! chi mi dice mai",
+   "quel barbaro dov'è,",
+   "che per mio scorno amai,",
+   "che mi mancò di fé?"
+  ],
+  "seed": 1004
+ },
+ {
+  "aria_no": 5,
+  "id": "cosi_unadonna",
+  "librettist": "Lorenzo Da Ponte",
+  "opera": "Così fan tutte (1790)",
+  "where": "Act II, Scene 1, Despina, aria \"Una donna a quindici anni\"",
+  "source_url": "https://www.opera-arias.com/mozart/cosi-fan-tutte/libretto/",
+  "lines": [
+   "Una donna a quindici anni",
+   "dee saper ogni gran moda,",
+   "dove il diavolo ha la coda,",
+   "cosa è bene e mal cos'è."
+  ],
+  "seed": 1005
+ },
+ {
+  "aria_no": 6,
+  "id": "rigoletto_caronome",
+  "librettist": "Francesco Maria Piave",
+  "opera": "Rigoletto (1851)",
+  "where": "Act I, Gilda, aria \"Caro nome\"",
+  "source_url": "https://www.opera-arias.com/verdi/rigoletto/libretto/",
+  "lines": [
+   "Caro nome che il mio cor",
+   "festi primo palpitar,",
+   "le delizie dell'amor",
+   "mi dei sempre rammentar!"
+  ],
+  "seed": 1006
+ },
+ {
+  "aria_no": 7,
+  "id": "cosi_scoglio",
+  "librettist": "Lorenzo Da Ponte",
+  "opera": "Così fan tutte (1790)",
+  "where": "Act I, Fiordiligi, aria \"Come scoglio\"",
+  "source_url": "https://www.opera-arias.com/mozart/cosi-fan-tutte/libretto/",
+  "lines": [
+   "Come scoglio immoto resta",
+   "contro i venti e la tempesta,",
+   "così ognor quest'alma è forte",
+   "nella fede e nell'amor."
+  ],
+  "seed": 1007
+ },
+ {
+  "aria_no": 8,
+  "id": "giovanni_batti",
+  "librettist": "Lorenzo Da Ponte",
+  "opera": "Don Giovanni (1787)",
+  "where": "Act I, Zerlina, aria \"Batti, batti, o bel Masetto\"",
+  "source_url": "https://it.wikisource.org/wiki/Don_Giovanni/Atto_primo",
+  "lines": [
+   "Batti, batti, o bel Masetto,",
+   "la tua povera Zerlina:",
+   "starò qui come agnellina",
+   "le tue botte ad aspettar."
+  ],
+  "seed": 1008
+ },
+ {
+  "aria_no": 9,
+  "id": "figaro_porgi",
+  "librettist": "Lorenzo Da Ponte",
+  "opera": "Le nozze di Figaro (1786)",
+  "where": "Act II, Scene 1, Countess, cavatina \"Porgi, amor\"",
+  "source_url": "https://it.wikisource.org/wiki/Le_nozze_di_Figaro/Atto_Secondo/Scena_prima",
+  "lines": [
+   "Porgi, amor, qualche ristoro",
+   "al mio duolo, a' miei sospir.",
+   "O mi rendi il mio tesoro,",
+   "o mi lascia almen morir."
+  ],
+  "seed": 1009
+ }
+]

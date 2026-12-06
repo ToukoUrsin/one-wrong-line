@@ -1,0 +1,210 @@
+[
+ {
+  "id": "figaro_porgi",
+  "librettist": "Lorenzo Da Ponte",
+  "opera": "Le nozze di Figaro (1786)",
+  "where": "Act II, Scene 1, Countess, \"Porgi, amor\"",
+  "url": "https://it.wikisource.org/wiki/Le_nozze_di_Figaro/Atto_secondo",
+  "lines": [
+   "Porgi, amor, qualche ristoro",
+   "al mio duolo, a' miei sospir!",
+   "O mi rendi il mio tesoro,",
+   "o mi lascia almen morir."
+  ]
+ },
+ {
+  "id": "figaro_nonsopiu",
+  "librettist": "Lorenzo Da Ponte",
+  "opera": "Le nozze di Figaro (1786)",
+  "where": "Act I, Scene 5, Cherubino, \"Non so più cosa son\"",
+  "url": "https://it.wikisource.org/wiki/Le_nozze_di_Figaro/Atto_primo",
+  "lines": [
+   "Non so più cosa son, cosa faccio,",
+   "or di foco, ora sono di ghiaccio,",
+   "ogni donna cangiar di colore,",
+   "ogni donna mi fa palpitar."
+  ]
+ },
+ {
+  "id": "figaro_lhoperduta",
+  "librettist": "Lorenzo Da Ponte",
+  "opera": "Le nozze di Figaro (1786)",
+  "where": "Act IV, Scene 1, Barbarina, \"L'ho perduta\"",
+  "url": "https://it.wikisource.org/wiki/Le_nozze_di_Figaro/Atto_quarto",
+  "lines": [
+   "L'ho perduta, me meschina,",
+   "ah chi sa dove sarà?",
+   "Non la trovo, e mia cugina",
+   "e il padron cosa dirà?"
+  ]
+ },
+ {
+  "id": "giovanni_batti",
+  "librettist": "Lorenzo Da Ponte",
+  "opera": "Don Giovanni (1787)",
+  "where": "Act I, Zerlina, \"Batti, batti, o bel Masetto\"",
+  "url": "https://it.wikisource.org/wiki/Don_Giovanni_(Da_Ponte)/Atto_primo",
+  "lines": [
+   "Batti, batti, o bel Masetto,",
+   "la tua povera Zerlina;",
+   "starò qui come agnellina",
+   "le tue botte ad aspettar."
+  ]
+ },
+ {
+  "id": "giovanni_nonmidir",
+  "librettist": "Lorenzo Da Ponte",
+  "opera": "Don Giovanni (1787)",
+  "where": "Act II, Donna Anna, \"Non mi dir\"",
+  "url": "https://it.wikisource.org/wiki/Don_Giovanni_(Da_Ponte)/Atto_secondo",
+  "lines": [
+   "Non mi dir, bell'idol mio,",
+   "che son io crudel con te;",
+   "tu ben sai quant'io t'amai,",
+   "tu conosci la mia fé."
+  ]
+ },
+ {
+  "id": "giovanni_chimidice",
+  "librettist": "Lorenzo Da Ponte",
+  "opera": "Don Giovanni (1787)",
+  "where": "Act I, Donna Elvira, \"Ah chi mi dice mai\"",
+  "url": "https://it.wikisource.org/wiki/Don_Giovanni_(Da_Ponte)/Atto_primo",
+  "lines": [
+   "Ah chi mi dice mai",
+   "quel barbaro dov'è,",
+   "che per mio scorno amai,",
+   "che mi mancò di fé?"
+  ]
+ },
+ {
+  "id": "cosi_scoglio",
+  "librettist": "Lorenzo Da Ponte",
+  "opera": "Così fan tutte (1790)",
+  "where": "Act I, Fiordiligi, \"Come scoglio\"",
+  "url": "https://it.wikisource.org/wiki/Così_fan_tutte/Atto_primo",
+  "lines": [
+   "Come scoglio immoto resta",
+   "contra i venti e la tempesta,",
+   "così ognor quest'alma è forte",
+   "nella fede e nell'amor."
+  ]
+ },
+ {
+  "id": "cosi_perpieta",
+  "librettist": "Lorenzo Da Ponte",
+  "opera": "Così fan tutte (1790)",
+  "where": "Act II, Fiordiligi, \"Per pietà, ben mio, perdona\"",
+  "url": "https://it.wikisource.org/wiki/Così_fan_tutte/Atto_secondo",
+  "lines": [
+   "Per pietà, ben mio, perdona",
+   "all'error d'un'alma amante;",
+   "fra quest'ombre e queste piante",
+   "sempre ascoso, oh Dio, sarà."
+  ]
+ },
+ {
+  "id": "cosi_unadonna",
+  "librettist": "Lorenzo Da Ponte",
+  "opera": "Così fan tutte (1790)",
+  "where": "Act II, Despina, \"Una donna a quindici anni\"",
+  "url": "https://it.wikisource.org/wiki/Così_fan_tutte/Atto_secondo",
+  "lines": [
+   "Una donna a quindici anni",
+   "dee saper ogni gran moda,",
+   "dove il diavolo ha la coda,",
+   "cosa è bene e mal cos'è."
+  ]
+ },
+ {
+  "id": "traviata_sempre",
+  "librettist": "Francesco Maria Piave",
+  "opera": "La traviata (1853)",
+  "where": "Act I, Violetta, \"Sempre libera\"",
+  "url": "https://it.wikisource.org/wiki/La_traviata/Atto_primo",
+  "lines": [
+   "Sempre libera degg'io",
+   "folleggiar di gioia in gioia,",
+   "vo' che scorra il viver mio",
+   "pei sentieri del piacer."
+  ]
+ },
+ {
+  "id": "traviata_forse",
+  "librettist": "Francesco Maria Piave",
+  "opera": "La traviata (1853)",
+  "where": "Act I, Violetta, \"Ah, fors'è lui\"",
+  "url": "https://it.wikisource.org/wiki/La_traviata/Atto_primo",
+  "lines": [
+   "Ah, fors'è lui che l'anima",
+   "solinga ne' tumulti",
+   "godea sovente pingere",
+   "de' suoi colori occulti."
+  ]
+ },
+ {
+  "id": "rigoletto_caronome",
+  "librettist": "Francesco Maria Piave",
+  "opera": "Rigoletto (1851)",
+  "where": "Act I, Gilda, \"Caro nome\"",
+  "url": "https://it.wikisource.org/wiki/Rigoletto/Atto_primo",
+  "lines": [
+   "Caro nome che il mio cor",
+   "festi primo palpitar,",
+   "le delizie dell'amor",
+   "mi dêi sempre rammentar!"
+  ]
+ },
+ {
+  "id": "norma_casta",
+  "librettist": "Felice Romani",
+  "opera": "Norma (1831)",
+  "where": "Act I, Norma, \"Casta diva\"",
+  "url": "https://it.wikisource.org/wiki/Norma_(Romani)",
+  "lines": [
+   "Casta Diva, che inargenti",
+   "queste sacre antiche piante,",
+   "a noi volgi il bel sembiante",
+   "senza nube e senza vel."
+  ]
+ },
+ {
+  "id": "lucia_regnava",
+  "librettist": "Salvadore Cammarano",
+  "opera": "Lucia di Lammermoor (1835)",
+  "where": "Part I, Act I, Lucia, \"Regnava nel silenzio\"",
+  "url": "https://it.wikisource.org/wiki/Lucia_di_Lammermoor",
+  "lines": [
+   "Regnava nel silenzio",
+   "alta la notte e bruna;",
+   "colpia la fonte un pallido",
+   "raggio di tetra luna."
+  ]
+ },
+ {
+  "id": "sonnambula_noncredea",
+  "librettist": "Felice Romani",
+  "opera": "La sonnambula (1831)",
+  "where": "Act II, Amina, \"Ah! non credea mirarti\"",
+  "url": "https://it.wikisource.org/wiki/La_sonnambula",
+  "lines": [
+   "Ah! non credea mirarti",
+   "sì presto estinto, o fiore;",
+   "passasti al par d'amore,",
+   "che un giorno sol durò."
+  ]
+ },
+ {
+  "id": "trovatore_tacea",
+  "librettist": "Salvadore Cammarano",
+  "opera": "Il trovatore (1853)",
+  "where": "Part I, Leonora, \"Tacea la notte placida\"",
+  "url": "https://it.wikisource.org/wiki/Il_trovatore",
+  "lines": [
+   "Tacea la notte placida",
+   "e bella in ciel sereno;",
+   "la luna il viso argenteo",
+   "mostrava lieto e pieno."
+  ]
+ }
+]
