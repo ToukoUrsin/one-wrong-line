@@ -1,0 +1,291 @@
+{
+ "composition_plan": {
+  "chunks": [
+   {
+    "text": "[Instrumental Intro]\n{orchestra only, the soprano is silent}",
+    "duration_ms": 6000,
+    "positive_styles": [
+     "19th-century Italian bel canto opera aria",
+     "instrumental",
+     "chamber orchestra",
+     "strings and woodwinds",
+     "Andante",
+     "expressive, longing"
+    ],
+    "negative_styles": [
+     "pop",
+     "drums",
+     "synth",
+     "choir",
+     "male voice",
+     "rap",
+     "electronic",
+     "musical theatre belting",
+     "vocals",
+     "singing",
+     "humming",
+     "vocalise",
+     "soprano"
+    ],
+    "context_adherence": "high",
+    "conditioning_ref": null,
+    "condition_strength": null
+   },
+   {
+    "text": "[Aria line 1]\nCasta Diva, che inargenti",
+    "duration_ms": 6000,
+    "positive_styles": [
+     "solo operatic soprano",
+     "bel canto",
+     "Italian diction",
+     "classical orchestra accompaniment"
+    ],
+    "negative_styles": [
+     "pop",
+     "drums",
+     "synth",
+     "choir",
+     "male voice",
+     "rap",
+     "electronic",
+     "musical theatre belting"
+    ],
+    "context_adherence": "high",
+    "conditioning_ref": null,
+    "condition_strength": null
+   },
+   {
+    "text": "[Aria line 2]\nqueste sacre antiche piante,",
+    "duration_ms": 6000,
+    "positive_styles": [
+     "solo operatic soprano",
+     "bel canto",
+     "Italian diction",
+     "classical orchestra accompaniment"
+    ],
+    "negative_styles": [
+     "pop",
+     "drums",
+     "synth",
+     "choir",
+     "male voice",
+     "rap",
+     "electronic",
+     "musical theatre belting"
+    ],
+    "context_adherence": "high",
+    "conditioning_ref": null,
+    "condition_strength": null
+   },
+   {
+    "text": "[Aria line 3]\na noi volgi il bel sembiante",
+    "duration_ms": 6000,
+    "positive_styles": [
+     "solo operatic soprano",
+     "bel canto",
+     "Italian diction",
+     "classical orchestra accompaniment"
+    ],
+    "negative_styles": [
+     "pop",
+     "drums",
+     "synth",
+     "choir",
+     "male voice",
+     "rap",
+     "electronic",
+     "musical theatre belting"
+    ],
+    "context_adherence": "high",
+    "conditioning_ref": null,
+    "condition_strength": null
+   },
+   {
+    "text": "[Aria line 4]\nsenza nube e senza vel.",
+    "duration_ms": 6000,
+    "positive_styles": [
+     "solo operatic soprano",
+     "bel canto",
+     "Italian diction",
+     "classical orchestra accompaniment"
+    ],
+    "negative_styles": [
+     "pop",
+     "drums",
+     "synth",
+     "choir",
+     "male voice",
+     "rap",
+     "electronic",
+     "musical theatre belting"
+    ],
+    "context_adherence": "high",
+    "conditioning_ref": null,
+    "condition_strength": null
+   },
+   {
+    "text": "[Outro]",
+    "duration_ms": 4000,
+    "positive_styles": [
+     "orchestra closes the phrase",
+     "soft cadence"
+    ],
+    "negative_styles": [
+     "pop",
+     "drums",
+     "synth",
+     "choir",
+     "male voice",
+     "rap",
+     "electronic",
+     "musical theatre belting"
+    ],
+    "context_adherence": "high",
+    "conditioning_ref": null,
+    "condition_strength": null
+   }
+  ]
+ },
+ "song_metadata": {
+  "title": null,
+  "description": null,
+  "genres": [],
+  "languages": [],
+  "is_explicit": null
+ },
+ "words_timestamps": [
+  {
+   "word": "{orchestra",
+   "start_ms": 0,
+   "end_ms": 0
+  },
+  {
+   "word": "only,",
+   "start_ms": 0,
+   "end_ms": 0
+  },
+  {
+   "word": "the",
+   "start_ms": 0,
+   "end_ms": 0
+  },
+  {
+   "word": "soprano",
+   "start_ms": 0,
+   "end_ms": 0
+  },
+  {
+   "word": "is",
+   "start_ms": 0,
+   "end_ms": 0
+  },
+  {
+   "word": "silent}",
+   "start_ms": 0,
+   "end_ms": 0
+  },
+  {
+   "word": "Casta",
+   "start_ms": 6680,
+   "end_ms": 7460
+  },
+  {
+   "word": "Diva,",
+   "start_ms": 7540,
+   "end_ms": 9360
+  },
+  {
+   "word": "che",
+   "start_ms": 9480,
+   "end_ms": 9740
+  },
+  {
+   "word": "inargenti",
+   "start_ms": 9860,
+   "end_ms": 11940
+  },
+  {
+   "word": "queste",
+   "start_ms": 12520,
+   "end_ms": 13260
+  },
+  {
+   "word": "sacre",
+   "start_ms": 13420,
+   "end_ms": 14720
+  },
+  {
+   "word": "antiche",
+   "start_ms": 14840,
+   "end_ms": 16120
+  },
+  {
+   "word": "piante,",
+   "start_ms": 16239,
+   "end_ms": 17420
+  },
+  {
+   "word": "a",
+   "start_ms": 18520,
+   "end_ms": 18860
+  },
+  {
+   "word": "noi",
+   "start_ms": 18920,
+   "end_ms": 19360
+  },
+  {
+   "word": "volgi",
+   "start_ms": 19420,
+   "end_ms": 21300
+  },
+  {
+   "word": "il",
+   "start_ms": 21340,
+   "end_ms": 21480
+  },
+  {
+   "word": "bel",
+   "start_ms": 21540,
+   "end_ms": 22160
+  },
+  {
+   "word": "sembiante",
+   "start_ms": 22240,
+   "end_ms": 23540
+  },
+  {
+   "word": "senza",
+   "start_ms": 25480,
+   "end_ms": 26640
+  },
+  {
+   "word": "nube",
+   "start_ms": 26740,
+   "end_ms": 27500
+  },
+  {
+   "word": "e",
+   "start_ms": 27660,
+   "end_ms": 27660
+  },
+  {
+   "word": "senza",
+   "start_ms": 27740,
+   "end_ms": 28900
+  },
+  {
+   "word": "vel.",
+   "start_ms": 28960,
+   "end_ms": 29620
+  }
+ ],
+ "waveform_visual": null,
+ "song_id": "8qzm1cyW3brdQ3IpS7Ju",
+ "_secs": 4.7,
+ "_headers": {
+  "song-id": "8qzm1cyW3brdQ3IpS7Ju",
+  "x-trace-id": "f52887b67c80de87c547be58e09c6f0f"
+ },
+ "_seed": 1001
+}

@@ -1,0 +1,39 @@
+{
+ "chunks": [
+  {
+   "song_id": "eEcIBihzLeglbxX0qWYn",
+   "range": {
+    "start_ms": 0,
+    "end_ms": 6000
+   }
+  },
+  {
+   "text": "[Aria line 1]\nPorgi, amor, qualche tortello",
+   "duration_ms": 6000,
+   "positive_styles": [
+    "solo operatic soprano",
+    "bel canto",
+    "Italian diction",
+    "classical orchestra accompaniment"
+   ],
+   "negative_styles": [
+    "pop",
+    "drums",
+    "synth",
+    "choir",
+    "male voice",
+    "rap",
+    "electronic",
+    "musical theatre belting"
+   ],
+   "context_adherence": "high"
+  },
+  {
+   "song_id": "eEcIBihzLeglbxX0qWYn",
+   "range": {
+    "start_ms": 12000,
+    "end_ms": 34000
+   }
+  }
+ ]
+}

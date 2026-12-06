@@ -1,0 +1,90 @@
+{
+ "composition_plan": {
+  "chunks": [
+   {
+    "song_id": "kahPsvwAtsimxuqcBAGj",
+    "range": {
+     "start_ms": 0,
+     "end_ms": 6000
+    }
+   },
+   {
+    "text": "[Aria line 1]\nAh! chi mi dà il ragù?",
+    "duration_ms": 6000,
+    "positive_styles": [
+     "solo operatic soprano",
+     "bel canto",
+     "Italian diction",
+     "classical orchestra accompaniment"
+    ],
+    "negative_styles": [
+     "pop",
+     "drums",
+     "synth",
+     "choir",
+     "male voice",
+     "rap",
+     "electronic",
+     "musical theatre belting"
+    ],
+    "context_adherence": "high",
+    "conditioning_ref": null,
+    "condition_strength": null
+   },
+   {
+    "song_id": "kahPsvwAtsimxuqcBAGj",
+    "range": {
+     "start_ms": 12000,
+     "end_ms": 34000
+    }
+   }
+  ]
+ },
+ "song_metadata": {
+  "title": null,
+  "description": null,
+  "genres": [],
+  "languages": [],
+  "is_explicit": null
+ },
+ "words_timestamps": [
+  {
+   "word": "Ah!",
+   "start_ms": 6180,
+   "end_ms": 6880
+  },
+  {
+   "word": "chi",
+   "start_ms": 7080,
+   "end_ms": 7260
+  },
+  {
+   "word": "mi",
+   "start_ms": 29580,
+   "end_ms": 29640
+  },
+  {
+   "word": "dà",
+   "start_ms": 30100,
+   "end_ms": 30140
+  },
+  {
+   "word": "il",
+   "start_ms": 30360,
+   "end_ms": 30420
+  },
+  {
+   "word": "ragù?",
+   "start_ms": 30500,
+   "end_ms": 33960
+  }
+ ],
+ "waveform_visual": null,
+ "song_id": "aPAYQ6UJH695Xx5SILdx",
+ "_secs": 3.3,
+ "_headers": {
+  "song-id": "aPAYQ6UJH695Xx5SILdx",
+  "x-trace-id": "07802e3580e39673ac7a5ebff302f96b"
+ },
+ "_seed": null
+}

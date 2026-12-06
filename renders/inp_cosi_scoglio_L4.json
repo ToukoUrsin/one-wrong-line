@@ -1,0 +1,85 @@
+{
+ "composition_plan": {
+  "chunks": [
+   {
+    "song_id": "FQD6IT1ZU9qgdPXEtEed",
+    "range": {
+     "start_ms": 0,
+     "end_ms": 24000
+    }
+   },
+   {
+    "text": "[Aria line 4]\nnella panna e nel liquor.",
+    "duration_ms": 6000,
+    "positive_styles": [
+     "solo operatic soprano",
+     "bel canto",
+     "Italian diction",
+     "classical orchestra accompaniment"
+    ],
+    "negative_styles": [
+     "pop",
+     "drums",
+     "synth",
+     "choir",
+     "male voice",
+     "rap",
+     "electronic",
+     "musical theatre belting"
+    ],
+    "context_adherence": "high",
+    "conditioning_ref": null,
+    "condition_strength": null
+   },
+   {
+    "song_id": "FQD6IT1ZU9qgdPXEtEed",
+    "range": {
+     "start_ms": 30000,
+     "end_ms": 34000
+    }
+   }
+  ]
+ },
+ "song_metadata": {
+  "title": null,
+  "description": null,
+  "genres": [],
+  "languages": [],
+  "is_explicit": null
+ },
+ "words_timestamps": [
+  {
+   "word": "nella",
+   "start_ms": 7660,
+   "end_ms": 25760
+  },
+  {
+   "word": "panna",
+   "start_ms": 25980,
+   "end_ms": 26700
+  },
+  {
+   "word": "e",
+   "start_ms": 27080,
+   "end_ms": 27080
+  },
+  {
+   "word": "nel",
+   "start_ms": 27340,
+   "end_ms": 28120
+  },
+  {
+   "word": "liquor.",
+   "start_ms": 28200,
+   "end_ms": 30300
+  }
+ ],
+ "waveform_visual": null,
+ "song_id": "lX2qeQTYwFcedai5BqN8",
+ "_secs": 3.0,
+ "_headers": {
+  "song-id": "lX2qeQTYwFcedai5BqN8",
+  "x-trace-id": "9bffbb3b9c9f2c5a43d118e042a6c40b"
+ },
+ "_seed": null
+}

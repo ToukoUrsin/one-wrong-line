@@ -1,0 +1,90 @@
+{
+ "composition_plan": {
+  "chunks": [
+   {
+    "song_id": "8qzm1cyW3brdQ3IpS7Ju",
+    "range": {
+     "start_ms": 0,
+     "end_ms": 18000
+    }
+   },
+   {
+    "text": "[Aria line 3]\na noi porta il bel salame",
+    "duration_ms": 6000,
+    "positive_styles": [
+     "solo operatic soprano",
+     "bel canto",
+     "Italian diction",
+     "classical orchestra accompaniment"
+    ],
+    "negative_styles": [
+     "pop",
+     "drums",
+     "synth",
+     "choir",
+     "male voice",
+     "rap",
+     "electronic",
+     "musical theatre belting"
+    ],
+    "context_adherence": "high",
+    "conditioning_ref": null,
+    "condition_strength": null
+   },
+   {
+    "song_id": "8qzm1cyW3brdQ3IpS7Ju",
+    "range": {
+     "start_ms": 24000,
+     "end_ms": 34000
+    }
+   }
+  ]
+ },
+ "song_metadata": {
+  "title": null,
+  "description": null,
+  "genres": [],
+  "languages": [],
+  "is_explicit": null
+ },
+ "words_timestamps": [
+  {
+   "word": "a",
+   "start_ms": 14880,
+   "end_ms": 14960
+  },
+  {
+   "word": "noi",
+   "start_ms": 15080,
+   "end_ms": 20460
+  },
+  {
+   "word": "porta",
+   "start_ms": 20580,
+   "end_ms": 21260
+  },
+  {
+   "word": "il",
+   "start_ms": 21660,
+   "end_ms": 21660
+  },
+  {
+   "word": "bel",
+   "start_ms": 21680,
+   "end_ms": 22100
+  },
+  {
+   "word": "salame",
+   "start_ms": 22180,
+   "end_ms": 23340
+  }
+ ],
+ "waveform_visual": null,
+ "song_id": "uwWmmipqZ6slUCXXPTsh",
+ "_secs": 2.8,
+ "_headers": {
+  "song-id": "uwWmmipqZ6slUCXXPTsh",
+  "x-trace-id": "99ab2b73d129e36f135551002224c121"
+ },
+ "_seed": null
+}

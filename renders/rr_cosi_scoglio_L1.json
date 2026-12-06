@@ -1,0 +1,296 @@
+{
+ "composition_plan": {
+  "chunks": [
+   {
+    "text": "[Instrumental Intro]\n{orchestra only, the soprano is silent}",
+    "duration_ms": 6000,
+    "positive_styles": [
+     "Mozart-era classical opera aria",
+     "instrumental",
+     "chamber orchestra",
+     "strings and woodwinds",
+     "Andante",
+     "expressive, longing"
+    ],
+    "negative_styles": [
+     "pop",
+     "drums",
+     "synth",
+     "choir",
+     "male voice",
+     "rap",
+     "electronic",
+     "musical theatre belting",
+     "vocals",
+     "singing",
+     "humming",
+     "vocalise",
+     "soprano"
+    ],
+    "context_adherence": "high",
+    "conditioning_ref": null,
+    "condition_strength": null
+   },
+   {
+    "text": "[Aria line 1]\nCome un gnocco immoto resta",
+    "duration_ms": 6000,
+    "positive_styles": [
+     "solo operatic soprano",
+     "bel canto",
+     "Italian diction",
+     "classical orchestra accompaniment"
+    ],
+    "negative_styles": [
+     "pop",
+     "drums",
+     "synth",
+     "choir",
+     "male voice",
+     "rap",
+     "electronic",
+     "musical theatre belting"
+    ],
+    "context_adherence": "high",
+    "conditioning_ref": null,
+    "condition_strength": null
+   },
+   {
+    "text": "[Aria line 2]\ncontro i venti e la tempesta,",
+    "duration_ms": 6000,
+    "positive_styles": [
+     "solo operatic soprano",
+     "bel canto",
+     "Italian diction",
+     "classical orchestra accompaniment"
+    ],
+    "negative_styles": [
+     "pop",
+     "drums",
+     "synth",
+     "choir",
+     "male voice",
+     "rap",
+     "electronic",
+     "musical theatre belting"
+    ],
+    "context_adherence": "high",
+    "conditioning_ref": null,
+    "condition_strength": null
+   },
+   {
+    "text": "[Aria line 3]\ncosì ognor quest'alma è forte",
+    "duration_ms": 6000,
+    "positive_styles": [
+     "solo operatic soprano",
+     "bel canto",
+     "Italian diction",
+     "classical orchestra accompaniment"
+    ],
+    "negative_styles": [
+     "pop",
+     "drums",
+     "synth",
+     "choir",
+     "male voice",
+     "rap",
+     "electronic",
+     "musical theatre belting"
+    ],
+    "context_adherence": "high",
+    "conditioning_ref": null,
+    "condition_strength": null
+   },
+   {
+    "text": "[Aria line 4]\nnella fede e nell'amor.",
+    "duration_ms": 6000,
+    "positive_styles": [
+     "solo operatic soprano",
+     "bel canto",
+     "Italian diction",
+     "classical orchestra accompaniment"
+    ],
+    "negative_styles": [
+     "pop",
+     "drums",
+     "synth",
+     "choir",
+     "male voice",
+     "rap",
+     "electronic",
+     "musical theatre belting"
+    ],
+    "context_adherence": "high",
+    "conditioning_ref": null,
+    "condition_strength": null
+   },
+   {
+    "text": "[Outro]",
+    "duration_ms": 4000,
+    "positive_styles": [
+     "orchestra closes the phrase",
+     "soft cadence"
+    ],
+    "negative_styles": [
+     "pop",
+     "drums",
+     "synth",
+     "choir",
+     "male voice",
+     "rap",
+     "electronic",
+     "musical theatre belting"
+    ],
+    "context_adherence": "high",
+    "conditioning_ref": null,
+    "condition_strength": null
+   }
+  ]
+ },
+ "song_metadata": {
+  "title": null,
+  "description": null,
+  "genres": [],
+  "languages": [],
+  "is_explicit": null
+ },
+ "words_timestamps": [
+  {
+   "word": "{orchestra",
+   "start_ms": 0,
+   "end_ms": 0
+  },
+  {
+   "word": "only,",
+   "start_ms": 0,
+   "end_ms": 0
+  },
+  {
+   "word": "the",
+   "start_ms": 0,
+   "end_ms": 0
+  },
+  {
+   "word": "soprano",
+   "start_ms": 0,
+   "end_ms": 0
+  },
+  {
+   "word": "is",
+   "start_ms": 0,
+   "end_ms": 0
+  },
+  {
+   "word": "silent}",
+   "start_ms": 0,
+   "end_ms": 0
+  },
+  {
+   "word": "Come",
+   "start_ms": 7180,
+   "end_ms": 7900
+  },
+  {
+   "word": "un",
+   "start_ms": 7960,
+   "end_ms": 8160
+  },
+  {
+   "word": "gnocco",
+   "start_ms": 8160,
+   "end_ms": 9080
+  },
+  {
+   "word": "immoto",
+   "start_ms": 9140,
+   "end_ms": 10120
+  },
+  {
+   "word": "resta",
+   "start_ms": 10260,
+   "end_ms": 11660
+  },
+  {
+   "word": "contro",
+   "start_ms": 12420,
+   "end_ms": 13440
+  },
+  {
+   "word": "i",
+   "start_ms": 13460,
+   "end_ms": 13540
+  },
+  {
+   "word": "venti",
+   "start_ms": 13600,
+   "end_ms": 14580
+  },
+  {
+   "word": "e",
+   "start_ms": 14620,
+   "end_ms": 14620
+  },
+  {
+   "word": "la",
+   "start_ms": 14660,
+   "end_ms": 15060
+  },
+  {
+   "word": "tempesta,",
+   "start_ms": 15160,
+   "end_ms": 17500
+  },
+  {
+   "word": "così",
+   "start_ms": 18120,
+   "end_ms": 18780
+  },
+  {
+   "word": "ognor",
+   "start_ms": 18860,
+   "end_ms": 20760
+  },
+  {
+   "word": "quest'alma",
+   "start_ms": 21060,
+   "end_ms": 22240
+  },
+  {
+   "word": "è",
+   "start_ms": 22280,
+   "end_ms": 22340
+  },
+  {
+   "word": "forte",
+   "start_ms": 22500,
+   "end_ms": 23620
+  },
+  {
+   "word": "nella",
+   "start_ms": 24720,
+   "end_ms": 25540
+  },
+  {
+   "word": "fede",
+   "start_ms": 25700,
+   "end_ms": 26760
+  },
+  {
+   "word": "e",
+   "start_ms": 26760,
+   "end_ms": 26760
+  },
+  {
+   "word": "nell'amor.",
+   "start_ms": 26900,
+   "end_ms": 29700
+  }
+ ],
+ "waveform_visual": null,
+ "song_id": "pwWAUwKfyPvb5uD3SLZ6",
+ "_secs": 4.9,
+ "_headers": {
+  "song-id": "pwWAUwKfyPvb5uD3SLZ6",
+  "x-trace-id": "2e0363e770b87dd4311ec5a34d1ef9e4"
+ },
+ "_seed": 1007
+}

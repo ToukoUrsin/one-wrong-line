@@ -1,0 +1,85 @@
+{
+ "composition_plan": {
+  "chunks": [
+   {
+    "song_id": "mkuogrP87VTNJdRbhqAh",
+    "range": {
+     "start_ms": 0,
+     "end_ms": 24000
+    }
+   },
+   {
+    "text": "[Aria line 4]\nle tue torte ad aspettar.",
+    "duration_ms": 6000,
+    "positive_styles": [
+     "solo operatic soprano",
+     "bel canto",
+     "Italian diction",
+     "classical orchestra accompaniment"
+    ],
+    "negative_styles": [
+     "pop",
+     "drums",
+     "synth",
+     "choir",
+     "male voice",
+     "rap",
+     "electronic",
+     "musical theatre belting"
+    ],
+    "context_adherence": "high",
+    "conditioning_ref": null,
+    "condition_strength": null
+   },
+   {
+    "song_id": "mkuogrP87VTNJdRbhqAh",
+    "range": {
+     "start_ms": 30000,
+     "end_ms": 34000
+    }
+   }
+  ]
+ },
+ "song_metadata": {
+  "title": null,
+  "description": null,
+  "genres": [],
+  "languages": [],
+  "is_explicit": null
+ },
+ "words_timestamps": [
+  {
+   "word": "le",
+   "start_ms": 24240,
+   "end_ms": 24380
+  },
+  {
+   "word": "tue",
+   "start_ms": 24440,
+   "end_ms": 24760
+  },
+  {
+   "word": "torte",
+   "start_ms": 24880,
+   "end_ms": 25720
+  },
+  {
+   "word": "ad",
+   "start_ms": 26140,
+   "end_ms": 26160
+  },
+  {
+   "word": "aspettar.",
+   "start_ms": 26180,
+   "end_ms": 28960
+  }
+ ],
+ "waveform_visual": null,
+ "song_id": "438qgBnWQhDrTltwqtlC",
+ "_secs": 3.9,
+ "_headers": {
+  "song-id": "438qgBnWQhDrTltwqtlC",
+  "x-trace-id": "0ceffca5a7b26b21363637edd3d30671"
+ },
+ "_seed": null
+}

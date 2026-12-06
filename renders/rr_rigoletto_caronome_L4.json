@@ -1,0 +1,281 @@
+{
+ "composition_plan": {
+  "chunks": [
+   {
+    "text": "[Instrumental Intro]\n{orchestra only, the soprano is silent}",
+    "duration_ms": 6000,
+    "positive_styles": [
+     "19th-century Italian bel canto opera aria",
+     "instrumental",
+     "chamber orchestra",
+     "strings and woodwinds",
+     "Andante",
+     "expressive, longing"
+    ],
+    "negative_styles": [
+     "pop",
+     "drums",
+     "synth",
+     "choir",
+     "male voice",
+     "rap",
+     "electronic",
+     "musical theatre belting",
+     "vocals",
+     "singing",
+     "humming",
+     "vocalise",
+     "soprano"
+    ],
+    "context_adherence": "high",
+    "conditioning_ref": null,
+    "condition_strength": null
+   },
+   {
+    "text": "[Aria line 1]\nCaro nome che il mio cor",
+    "duration_ms": 6000,
+    "positive_styles": [
+     "solo operatic soprano",
+     "bel canto",
+     "Italian diction",
+     "classical orchestra accompaniment"
+    ],
+    "negative_styles": [
+     "pop",
+     "drums",
+     "synth",
+     "choir",
+     "male voice",
+     "rap",
+     "electronic",
+     "musical theatre belting"
+    ],
+    "context_adherence": "high",
+    "conditioning_ref": null,
+    "condition_strength": null
+   },
+   {
+    "text": "[Aria line 2]\nfesti primo palpitar,",
+    "duration_ms": 6000,
+    "positive_styles": [
+     "solo operatic soprano",
+     "bel canto",
+     "Italian diction",
+     "classical orchestra accompaniment"
+    ],
+    "negative_styles": [
+     "pop",
+     "drums",
+     "synth",
+     "choir",
+     "male voice",
+     "rap",
+     "electronic",
+     "musical theatre belting"
+    ],
+    "context_adherence": "high",
+    "conditioning_ref": null,
+    "condition_strength": null
+   },
+   {
+    "text": "[Aria line 3]\nle delizie dell'amor",
+    "duration_ms": 6000,
+    "positive_styles": [
+     "solo operatic soprano",
+     "bel canto",
+     "Italian diction",
+     "classical orchestra accompaniment"
+    ],
+    "negative_styles": [
+     "pop",
+     "drums",
+     "synth",
+     "choir",
+     "male voice",
+     "rap",
+     "electronic",
+     "musical theatre belting"
+    ],
+    "context_adherence": "high",
+    "conditioning_ref": null,
+    "condition_strength": null
+   },
+   {
+    "text": "[Aria line 4]\nmi dei sempre il baccalà!",
+    "duration_ms": 6000,
+    "positive_styles": [
+     "solo operatic soprano",
+     "bel canto",
+     "Italian diction",
+     "classical orchestra accompaniment"
+    ],
+    "negative_styles": [
+     "pop",
+     "drums",
+     "synth",
+     "choir",
+     "male voice",
+     "rap",
+     "electronic",
+     "musical theatre belting"
+    ],
+    "context_adherence": "high",
+    "conditioning_ref": null,
+    "condition_strength": null
+   },
+   {
+    "text": "[Outro]",
+    "duration_ms": 4000,
+    "positive_styles": [
+     "orchestra closes the phrase",
+     "soft cadence"
+    ],
+    "negative_styles": [
+     "pop",
+     "drums",
+     "synth",
+     "choir",
+     "male voice",
+     "rap",
+     "electronic",
+     "musical theatre belting"
+    ],
+    "context_adherence": "high",
+    "conditioning_ref": null,
+    "condition_strength": null
+   }
+  ]
+ },
+ "song_metadata": {
+  "title": null,
+  "description": null,
+  "genres": [],
+  "languages": [],
+  "is_explicit": null
+ },
+ "words_timestamps": [
+  {
+   "word": "{orchestra",
+   "start_ms": 0,
+   "end_ms": 0
+  },
+  {
+   "word": "only,",
+   "start_ms": 0,
+   "end_ms": 0
+  },
+  {
+   "word": "the",
+   "start_ms": 0,
+   "end_ms": 0
+  },
+  {
+   "word": "soprano",
+   "start_ms": 0,
+   "end_ms": 0
+  },
+  {
+   "word": "is",
+   "start_ms": 0,
+   "end_ms": 0
+  },
+  {
+   "word": "silent}",
+   "start_ms": 0,
+   "end_ms": 0
+  },
+  {
+   "word": "Caro",
+   "start_ms": 6440,
+   "end_ms": 7560
+  },
+  {
+   "word": "nome",
+   "start_ms": 8100,
+   "end_ms": 8940
+  },
+  {
+   "word": "che",
+   "start_ms": 9060,
+   "end_ms": 9520
+  },
+  {
+   "word": "il",
+   "start_ms": 10020,
+   "end_ms": 10240
+  },
+  {
+   "word": "mio",
+   "start_ms": 10300,
+   "end_ms": 10820
+  },
+  {
+   "word": "cor",
+   "start_ms": 11000,
+   "end_ms": 11580
+  },
+  {
+   "word": "festi",
+   "start_ms": 12100,
+   "end_ms": 12940
+  },
+  {
+   "word": "primo",
+   "start_ms": 13060,
+   "end_ms": 14240
+  },
+  {
+   "word": "palpitar,",
+   "start_ms": 15000,
+   "end_ms": 17460
+  },
+  {
+   "word": "le",
+   "start_ms": 18440,
+   "end_ms": 19040
+  },
+  {
+   "word": "delizie",
+   "start_ms": 19120,
+   "end_ms": 20940
+  },
+  {
+   "word": "dell'amor",
+   "start_ms": 21720,
+   "end_ms": 23640
+  },
+  {
+   "word": "mi",
+   "start_ms": 24240,
+   "end_ms": 24740
+  },
+  {
+   "word": "dei",
+   "start_ms": 24800,
+   "end_ms": 25260
+  },
+  {
+   "word": "sempre",
+   "start_ms": 25340,
+   "end_ms": 26600
+  },
+  {
+   "word": "il",
+   "start_ms": 27620,
+   "end_ms": 27620
+  },
+  {
+   "word": "baccalà!",
+   "start_ms": 27660,
+   "end_ms": 29960
+  }
+ ],
+ "waveform_visual": null,
+ "song_id": "YZKYkFfpS5HQRGsLtM2l",
+ "_secs": 5.1,
+ "_headers": {
+  "song-id": "YZKYkFfpS5HQRGsLtM2l",
+  "x-trace-id": "d14b2ff71096ca61cca4cad07580b2bd"
+ },
+ "_seed": 1006
+}

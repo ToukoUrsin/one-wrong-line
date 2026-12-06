@@ -1,0 +1,286 @@
+{
+ "composition_plan": {
+  "chunks": [
+   {
+    "text": "[Instrumental Intro]\n{orchestra only, the soprano is silent}",
+    "duration_ms": 6000,
+    "positive_styles": [
+     "Mozart-era classical opera aria",
+     "instrumental",
+     "chamber orchestra",
+     "strings and woodwinds",
+     "Andante",
+     "expressive, longing"
+    ],
+    "negative_styles": [
+     "pop",
+     "drums",
+     "synth",
+     "choir",
+     "male voice",
+     "rap",
+     "electronic",
+     "musical theatre belting",
+     "vocals",
+     "singing",
+     "humming",
+     "vocalise",
+     "soprano"
+    ],
+    "context_adherence": "high",
+    "conditioning_ref": null,
+    "condition_strength": null
+   },
+   {
+    "text": "[Aria line 1]\nL'ho perduta, me meschina!",
+    "duration_ms": 6000,
+    "positive_styles": [
+     "solo operatic soprano",
+     "bel canto",
+     "Italian diction",
+     "classical orchestra accompaniment"
+    ],
+    "negative_styles": [
+     "pop",
+     "drums",
+     "synth",
+     "choir",
+     "male voice",
+     "rap",
+     "electronic",
+     "musical theatre belting"
+    ],
+    "context_adherence": "high",
+    "conditioning_ref": null,
+    "condition_strength": null
+   },
+   {
+    "text": "[Aria line 2]\nAh, chi sa dove sarà?",
+    "duration_ms": 6000,
+    "positive_styles": [
+     "solo operatic soprano",
+     "bel canto",
+     "Italian diction",
+     "classical orchestra accompaniment"
+    ],
+    "negative_styles": [
+     "pop",
+     "drums",
+     "synth",
+     "choir",
+     "male voice",
+     "rap",
+     "electronic",
+     "musical theatre belting"
+    ],
+    "context_adherence": "high",
+    "conditioning_ref": null,
+    "condition_strength": null
+   },
+   {
+    "text": "[Aria line 3]\nHo perduto la gallina,",
+    "duration_ms": 6000,
+    "positive_styles": [
+     "solo operatic soprano",
+     "bel canto",
+     "Italian diction",
+     "classical orchestra accompaniment"
+    ],
+    "negative_styles": [
+     "pop",
+     "drums",
+     "synth",
+     "choir",
+     "male voice",
+     "rap",
+     "electronic",
+     "musical theatre belting"
+    ],
+    "context_adherence": "high",
+    "conditioning_ref": null,
+    "condition_strength": null
+   },
+   {
+    "text": "[Aria line 4]\ne il padron, cosa dirà?",
+    "duration_ms": 6000,
+    "positive_styles": [
+     "solo operatic soprano",
+     "bel canto",
+     "Italian diction",
+     "classical orchestra accompaniment"
+    ],
+    "negative_styles": [
+     "pop",
+     "drums",
+     "synth",
+     "choir",
+     "male voice",
+     "rap",
+     "electronic",
+     "musical theatre belting"
+    ],
+    "context_adherence": "high",
+    "conditioning_ref": null,
+    "condition_strength": null
+   },
+   {
+    "text": "[Outro]",
+    "duration_ms": 4000,
+    "positive_styles": [
+     "orchestra closes the phrase",
+     "soft cadence"
+    ],
+    "negative_styles": [
+     "pop",
+     "drums",
+     "synth",
+     "choir",
+     "male voice",
+     "rap",
+     "electronic",
+     "musical theatre belting"
+    ],
+    "context_adherence": "high",
+    "conditioning_ref": null,
+    "condition_strength": null
+   }
+  ]
+ },
+ "song_metadata": {
+  "title": null,
+  "description": null,
+  "genres": [],
+  "languages": [],
+  "is_explicit": null
+ },
+ "words_timestamps": [
+  {
+   "word": "{orchestra",
+   "start_ms": 0,
+   "end_ms": 0
+  },
+  {
+   "word": "only,",
+   "start_ms": 0,
+   "end_ms": 0
+  },
+  {
+   "word": "the",
+   "start_ms": 0,
+   "end_ms": 0
+  },
+  {
+   "word": "soprano",
+   "start_ms": 0,
+   "end_ms": 0
+  },
+  {
+   "word": "is",
+   "start_ms": 0,
+   "end_ms": 0
+  },
+  {
+   "word": "silent}",
+   "start_ms": 0,
+   "end_ms": 0
+  },
+  {
+   "word": "L'ho",
+   "start_ms": 6340,
+   "end_ms": 6860
+  },
+  {
+   "word": "perduta,",
+   "start_ms": 7000,
+   "end_ms": 8680
+  },
+  {
+   "word": "me",
+   "start_ms": 8980,
+   "end_ms": 9540
+  },
+  {
+   "word": "meschina!",
+   "start_ms": 9620,
+   "end_ms": 11220
+  },
+  {
+   "word": "Ah,",
+   "start_ms": 12680,
+   "end_ms": 13360
+  },
+  {
+   "word": "chi",
+   "start_ms": 13600,
+   "end_ms": 13820
+  },
+  {
+   "word": "sa",
+   "start_ms": 14020,
+   "end_ms": 14560
+  },
+  {
+   "word": "dove",
+   "start_ms": 14920,
+   "end_ms": 16160
+  },
+  {
+   "word": "sarà?",
+   "start_ms": 16320,
+   "end_ms": 17440
+  },
+  {
+   "word": "Ho",
+   "start_ms": 18560,
+   "end_ms": 18980
+  },
+  {
+   "word": "perduto",
+   "start_ms": 19140,
+   "end_ms": 20340
+  },
+  {
+   "word": "la",
+   "start_ms": 21060,
+   "end_ms": 21140
+  },
+  {
+   "word": "gallina,",
+   "start_ms": 21720,
+   "end_ms": 23920
+  },
+  {
+   "word": "e",
+   "start_ms": 24880,
+   "end_ms": 24900
+  },
+  {
+   "word": "il",
+   "start_ms": 24960,
+   "end_ms": 25220
+  },
+  {
+   "word": "padron,",
+   "start_ms": 25380,
+   "end_ms": 26880
+  },
+  {
+   "word": "cosa",
+   "start_ms": 27760,
+   "end_ms": 28080
+  },
+  {
+   "word": "dirà?",
+   "start_ms": 28280,
+   "end_ms": 29500
+  }
+ ],
+ "waveform_visual": null,
+ "song_id": "VnXtKNuCRRDDWI1I8UeZ",
+ "_secs": 5.1,
+ "_headers": {
+  "song-id": "VnXtKNuCRRDDWI1I8UeZ",
+  "x-trace-id": "f7622b0477bcb18bad55b8ba353f9ce8"
+ },
+ "_seed": 1000
+}

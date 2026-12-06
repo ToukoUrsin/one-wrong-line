@@ -1,0 +1,167 @@
+{"kind": "sub", "tier": "grant", "character_count": 5747344, "character_limit": 33010000, "next_character_count_reset_unix": 1825477322, "status": "active", "t": 1796586551.343368}
+{"t": 1796586559.97592, "kind": "compose", "name": "orig_00", "status": 200, "secs": 4.5, "headers": {"song-id": "80JSmN5q95NlFUhA7nV8", "x-trace-id": "3fea008c8e35a3fdd1815900c5a20024"}, "store": true, "seed": 1000}
+{"kind": "sub", "tier": "grant", "character_count": 5747344, "character_limit": 33010000, "next_character_count_reset_unix": 1825477322, "status": "active", "t": 1796586566.5947962}
+{"kind": "sub", "tier": "grant", "character_count": 5751120, "character_limit": 33010000, "next_character_count_reset_unix": 1825477322, "status": "active", "t": 1796586658.059246}
+{"t": 1796586668.1951823, "kind": "compose", "name": "orig_01", "status": 200, "secs": 4.6, "headers": {"song-id": "8qzm1cyW3brdQ3IpS7Ju", "x-trace-id": "f52887b67c80de87c547be58e09c6f0f"}, "store": true, "seed": 1001}
+{"t": 1796586668.3418207, "kind": "compose", "name": "orig_03", "status": 200, "secs": 4.7, "headers": {"song-id": "VRrSpszhgMfooUneZEVC", "x-trace-id": "4c20f108a391f81b80dc75003f78e7b6"}, "store": true, "seed": 1003}
+{"t": 1796586668.6401842, "kind": "compose", "name": "orig_04", "status": 200, "secs": 5.0, "headers": {"song-id": "kahPsvwAtsimxuqcBAGj", "x-trace-id": "e0ff426cff427ac64baf58e70d2bae13"}, "store": true, "seed": 1004}
+{"t": 1796586668.8189156, "kind": "compose", "name": "orig_02", "status": 200, "secs": 5.2, "headers": {"song-id": "UCMtGF1KEwYFqkprOhYd", "x-trace-id": "db492eac6a43d058c6a34050b349eb0a"}, "store": true, "seed": 1002}
+{"t": 1796586673.4681213, "kind": "compose", "name": "orig_06", "status": 200, "secs": 5.1, "headers": {"song-id": "ZwxiWzgPO4XaYJORZBaE", "x-trace-id": "4aa7838ba632cc741197cd5cca545cb2"}, "store": true, "seed": 1006}
+{"t": 1796586673.5965621, "kind": "compose", "name": "orig_07", "status": 200, "secs": 4.9, "headers": {"song-id": "FQD6IT1ZU9qgdPXEtEed", "x-trace-id": "d43a1b350a70d76b4e8283657d868450"}, "store": true, "seed": 1007}
+{"t": 1796586673.7023947, "kind": "compose", "name": "orig_08", "status": 200, "secs": 4.8, "headers": {"song-id": "mkuogrP87VTNJdRbhqAh", "x-trace-id": "503dc0b696af681c735391f90a551a63"}, "store": true, "seed": 1008}
+{"t": 1796586673.7420726, "kind": "compose", "name": "orig_05", "status": 200, "secs": 5.5, "headers": {"song-id": "hYg9uTdjtKMhOz9ib8n2", "x-trace-id": "e0d1298bfa9bf465c0553456e2e001bc"}, "store": true, "seed": 1005}
+{"t": 1796586678.421721, "kind": "compose", "name": "orig_09", "status": 200, "secs": 4.9, "headers": {"song-id": "eEcIBihzLeglbxX0qWYn", "x-trace-id": "12de378a3e663603c41321accc8dea9f"}, "store": true, "seed": 1009}
+{"kind": "sub", "tier": "grant", "character_count": 5762811, "character_limit": 33010000, "next_character_count_reset_unix": 1825477322, "status": "active", "t": 1796586739.994587}
+{"t": 1796586748.1917377, "kind": "compose", "name": "inp_norma_casta_L1", "status": 200, "secs": 2.8, "headers": {"song-id": "Zr6ncPbUukOSXhGzyCvm", "x-trace-id": "8e22e8324add13463aeeb9b443670786"}, "store": false, "seed": null}
+{"t": 1796586748.355565, "kind": "compose", "name": "inp_figaro_lhoperduta_L2", "status": 200, "secs": 3.0, "headers": {"song-id": "Bw3JXD7tMK2k9Q5PEfVi", "x-trace-id": "2ef5cc32ac28ad0b3f5c400631eb6d08"}, "store": false, "seed": null}
+{"t": 1796586748.4005082, "kind": "compose", "name": "inp_figaro_lhoperduta_L4", "status": 200, "secs": 3.0, "headers": {"song-id": "ppnUB9ud4VFjTPATPVAp", "x-trace-id": "4a1bc6cd517656dac33ad6d080dddbe5"}, "store": false, "seed": null}
+{"t": 1796586748.8226829, "kind": "compose", "name": "inp_figaro_lhoperduta_L3", "status": 200, "secs": 3.5, "headers": {"song-id": "8T10u5IdiNRQbl0j7deU", "x-trace-id": "1df9079bbba2056d0436d52b1dd637b3"}, "store": false, "seed": null}
+{"t": 1796586751.1192892, "kind": "compose", "name": "inp_norma_casta_L2", "status": 200, "secs": 2.9, "headers": {"song-id": "CpjM6oBBCESEMPZWASsD", "x-trace-id": "20700401fc90abc2075ddb5c64b9276d"}, "store": false, "seed": null}
+{"t": 1796586751.14839, "kind": "compose", "name": "inp_norma_casta_L3", "status": 200, "secs": 2.8, "headers": {"song-id": "uwWmmipqZ6slUCXXPTsh", "x-trace-id": "99ab2b73d129e36f135551002224c121"}, "store": false, "seed": null}
+{"t": 1796586751.238206, "kind": "compose", "name": "inp_giovanni_nonmidir_L3", "status": 200, "secs": 2.4, "headers": {"song-id": "nnDhomx1IMaABXvpeDSd", "x-trace-id": "bff498958ff10938ec67b2651e770460"}, "store": false, "seed": null}
+{"t": 1796586751.577689, "kind": "compose", "name": "inp_giovanni_nonmidir_L1", "status": 200, "secs": 3.1, "headers": {"song-id": "QY1LtW3bGEOotezpfHvP", "x-trace-id": "92ae0d763fa6622d2449f6dd2367e84c"}, "store": false, "seed": null}
+{"t": 1796586753.772399, "kind": "compose", "name": "inp_traviata_forse_L2", "status": 200, "secs": 2.6, "headers": {"song-id": "QZiRqXNcxWzrdCGdBbB5", "x-trace-id": "af5ab6e16d2d562f03a75907d837518e"}, "store": false, "seed": null}
+{"t": 1796586754.0862837, "kind": "compose", "name": "inp_traviata_forse_L3", "status": 200, "secs": 2.8, "headers": {"song-id": "goj5uYBYdeCaRkzCDbkB", "x-trace-id": "6584889dc520a0beb7d2600158a5c5d2"}, "store": false, "seed": null}
+{"t": 1796586754.2379754, "kind": "compose", "name": "inp_giovanni_nonmidir_L4", "status": 200, "secs": 3.1, "headers": {"song-id": "c6w93VhDcC9l1OEndBl2", "x-trace-id": "ab35421770f9d420ab734488048a2368"}, "store": false, "seed": null}
+{"t": 1796586755.0934741, "kind": "compose", "name": "inp_traviata_forse_L4", "status": 200, "secs": 3.5, "headers": {"song-id": "eaD331lmjpCXn5yttM6K", "x-trace-id": "5d91a0395effdb713e34191ee39b0aef"}, "store": false, "seed": null}
+{"t": 1796586757.0642233, "kind": "compose", "name": "inp_giovanni_chimidice_L1", "status": 200, "secs": 3.3, "headers": {"song-id": "aPAYQ6UJH695Xx5SILdx", "x-trace-id": "07802e3580e39673ac7a5ebff302f96b"}, "store": false, "seed": null}
+{"t": 1796586757.226088, "kind": "compose", "name": "inp_giovanni_chimidice_L4", "status": 200, "secs": 3.0, "headers": {"song-id": "qtQlyrOTfkEYnUOHlTxF", "x-trace-id": "110764558bf2b6416a5bffd8252cffd1"}, "store": false, "seed": null}
+{"t": 1796586757.3105145, "kind": "compose", "name": "inp_giovanni_chimidice_L3", "status": 200, "secs": 3.2, "headers": {"song-id": "CmH4LJoWWFMrWn2Xyraq", "x-trace-id": "060e927bb40271101d766b0f8653df8a"}, "store": false, "seed": null}
+{"t": 1796586758.1265695, "kind": "compose", "name": "inp_cosi_unadonna_L1", "status": 200, "secs": 3.0, "headers": {"song-id": "D65achknwG8kplNXzJQv", "x-trace-id": "b01596012d7ede85c81dfdee3df13a1a"}, "store": false, "seed": null}
+{"t": 1796586759.7968817, "kind": "compose", "name": "inp_rigoletto_caronome_L2", "status": 200, "secs": 2.4, "headers": {"song-id": "xRQeIFNkPPjYqxTEgAKA", "x-trace-id": "b90c984ad70ea5d48c14c79ac31dda01"}, "store": false, "seed": null}
+{"t": 1796586759.961144, "kind": "compose", "name": "inp_cosi_unadonna_L4", "status": 200, "secs": 2.7, "headers": {"song-id": "tYdkima6pBv8STF0L6vd", "x-trace-id": "2e014a689a4955a039e6a6f40b62f4f9"}, "store": false, "seed": null}
+{"t": 1796586761.0455503, "kind": "compose", "name": "inp_rigoletto_caronome_L3", "status": 200, "secs": 2.9, "headers": {"song-id": "SGG9gVI3ZbM5xV1SnhE9", "x-trace-id": "a6aa23f49dbc4918401c7e2cef58580f"}, "store": false, "seed": null}
+{"t": 1796586761.0981157, "kind": "compose", "name": "inp_cosi_unadonna_L2", "status": 200, "secs": 4.0, "headers": {"song-id": "vS6yfUVft6eyQhhT5J6p", "x-trace-id": "65a4bf58f2d2d50c6ff5cece7cb8a0d0"}, "store": false, "seed": null}
+{"t": 1796586762.8811288, "kind": "compose", "name": "inp_cosi_scoglio_L1", "status": 200, "secs": 2.9, "headers": {"song-id": "54Ke9wWQR7o4Gfh4KKsM", "x-trace-id": "fb0c2dbb2407338b3623980e3411a700"}, "store": false, "seed": null}
+{"t": 1796586763.1663866, "kind": "compose", "name": "inp_rigoletto_caronome_L4", "status": 200, "secs": 3.3, "headers": {"song-id": "AV7StQiLkb4H5jJs8kst", "x-trace-id": "2a0a517b258aefd09c7716a582798eef"}, "store": false, "seed": null}
+{"t": 1796586764.1005847, "kind": "compose", "name": "inp_cosi_scoglio_L4", "status": 200, "secs": 3.0, "headers": {"song-id": "lX2qeQTYwFcedai5BqN8", "x-trace-id": "9bffbb3b9c9f2c5a43d118e042a6c40b"}, "store": false, "seed": null}
+{"t": 1796586764.3581142, "kind": "compose", "name": "inp_cosi_scoglio_L2", "status": 200, "secs": 3.3, "headers": {"song-id": "IX63oNf3AjUgnCJIiybd", "x-trace-id": "58072327c1ab2e7db471059de8322dd3"}, "store": false, "seed": null}
+{"t": 1796586765.3584757, "kind": "compose", "name": "inp_giovanni_batti_L2", "status": 200, "secs": 2.2, "headers": {"song-id": "nL5Tiz9EYvIPcqF2bA0A", "x-trace-id": "339e8ec58a580c662a0993ca96b09935"}, "store": false, "seed": null}
+{"t": 1796586765.6291797, "kind": "compose", "name": "inp_giovanni_batti_L1", "status": 200, "secs": 2.7, "headers": {"song-id": "Z4CGcHuMa0tFyYKromxL", "x-trace-id": "3ff034f4829ebe39c599de1e92f77367"}, "store": false, "seed": null}
+{"t": 1796586766.8576214, "kind": "compose", "name": "inp_figaro_porgi_L1", "status": 200, "secs": 2.5, "headers": {"song-id": "AabKD2AnMNr8dOps2NCN", "x-trace-id": "bcd3441b320ef781354b72c2eee7ba62"}, "store": false, "seed": null}
+{"t": 1796586767.960506, "kind": "compose", "name": "inp_giovanni_batti_L4", "status": 200, "secs": 3.8, "headers": {"song-id": "438qgBnWQhDrTltwqtlC", "x-trace-id": "0ceffca5a7b26b21363637edd3d30671"}, "store": false, "seed": null}
+{"t": 1796586768.0779452, "kind": "compose", "name": "inp_figaro_porgi_L2", "status": 200, "secs": 2.7, "headers": {"song-id": "BcwnCaONuBdObMSvTLcm", "x-trace-id": "521368a02d3b7ccfb0d66f224ff1662a"}, "store": false, "seed": null}
+{"t": 1796586769.077951, "kind": "compose", "name": "inp_figaro_porgi_L4", "status": 200, "secs": 3.4, "headers": {"song-id": "u6iaAlAgZHb0XUKM1nIr", "x-trace-id": "4d12431952ad84481b26f85b7c335143"}, "store": false, "seed": null}
+{"t": 1796586773.9421773, "kind": "compose", "name": "rr_figaro_lhoperduta_L4", "status": 200, "secs": 4.6, "headers": {"song-id": "W2HPaukCIKZGMZqe0dCb", "x-trace-id": "94db723f60d5233cff00fde151f613a3"}, "store": false, "seed": 1000}
+{"t": 1796586774.4365697, "kind": "compose", "name": "rr_norma_casta_L1", "status": 200, "secs": 5.1, "headers": {"song-id": "LcIExw7j09YjgxHgzMHc", "x-trace-id": "2413697d02dafacbffe86e234fd0408e"}, "store": false, "seed": 1001}
+{"t": 1796586774.4697156, "kind": "compose", "name": "rr_figaro_lhoperduta_L3", "status": 200, "secs": 5.1, "headers": {"song-id": "VnXtKNuCRRDDWI1I8UeZ", "x-trace-id": "f7622b0477bcb18bad55b8ba353f9ce8"}, "store": false, "seed": 1000}
+{"t": 1796586774.8541777, "kind": "compose", "name": "rr_figaro_lhoperduta_L2", "status": 200, "secs": 5.5, "headers": {"song-id": "BIifN6obdhJvDp4Qc8aO", "x-trace-id": "3a6a285d578ee9deb3f0d3064a82d233"}, "store": false, "seed": 1000}
+{"t": 1796586778.4257767, "kind": "compose", "name": "rr_norma_casta_L2", "status": 200, "secs": 4.4, "headers": {"song-id": "OB5qftb1jrj9wW7TV6YE", "x-trace-id": "84fb30756b5c23c4367b705499d3658c"}, "store": false, "seed": 1001}
+{"t": 1796586778.897975, "kind": "compose", "name": "rr_norma_casta_L3", "status": 200, "secs": 4.4, "headers": {"song-id": "qKM4QA9ZQoQSpStDxRow", "x-trace-id": "c338ee3f4df496855a0cc5c624d6a8fa"}, "store": false, "seed": 1001}
+{"t": 1796586779.719272, "kind": "compose", "name": "rr_giovanni_nonmidir_L1", "status": 200, "secs": 5.2, "headers": {"song-id": "YL2Z9gINu9RhdJAVFWHP", "x-trace-id": "cec9ee8a668748ccbf404ceecd3dc89a"}, "store": false, "seed": 1002}
+{"t": 1796586780.826623, "kind": "compose", "name": "rr_giovanni_nonmidir_L3", "status": 200, "secs": 5.9, "headers": {"song-id": "3qH0rojgCC20SyiQKkmn", "x-trace-id": "9758429a24f01b5acdccd13a0e2fc417"}, "store": false, "seed": 1002}
+{"t": 1796586783.44813, "kind": "compose", "name": "rr_giovanni_nonmidir_L4", "status": 200, "secs": 5.0, "headers": {"song-id": "2gXCpKHA3t35y6rps7Ir", "x-trace-id": "dda812795ab48130648fa170ebbe407e"}, "store": false, "seed": 1002}
+{"t": 1796586783.9252155, "kind": "compose", "name": "rr_traviata_forse_L2", "status": 200, "secs": 5.0, "headers": {"song-id": "e4Gx06z1HeOgF3YB9NR7", "x-trace-id": "3fd1e7e6b5c98c7df1b2ab5c103d3bbf"}, "store": false, "seed": 1003}
+{"t": 1796586785.2590818, "kind": "compose", "name": "rr_traviata_forse_L3", "status": 200, "secs": 5.5, "headers": {"song-id": "dx6mRtcKs0UnoIkXj4R4", "x-trace-id": "dce3edb9a3477c4b1aa07aaf815a7fc1"}, "store": false, "seed": 1003}
+{"t": 1796586785.3133466, "kind": "compose", "name": "rr_traviata_forse_L4", "status": 200, "secs": 4.4, "headers": {"song-id": "PAcJDBxgWqKId5ZtiAjm", "x-trace-id": "4029b4d36c2dc5d0b7278c6987cde3bf"}, "store": false, "seed": 1003}
+{"t": 1796586788.2155614, "kind": "compose", "name": "rr_giovanni_chimidice_L1", "status": 200, "secs": 4.7, "headers": {"song-id": "BAXXBg0EXd5NypKjPNxS", "x-trace-id": "48c8a28c3337baca40fd66c0e2bdafbb"}, "store": false, "seed": 1004}
+{"t": 1796586789.4090278, "kind": "compose", "name": "rr_giovanni_chimidice_L3", "status": 200, "secs": 5.5, "headers": {"song-id": "QrBzREWCwmYhL6bNg4DB", "x-trace-id": "a5d4f0b150e861594dc0229963f43a36"}, "store": false, "seed": 1004}
+{"t": 1796586789.9702058, "kind": "compose", "name": "rr_cosi_unadonna_L1", "status": 200, "secs": 4.6, "headers": {"song-id": "PMjC9AIUDAaCTjD7v9IC", "x-trace-id": "7bbffb230de7acbd6a05675a7e3354fd"}, "store": false, "seed": 1005}
+{"t": 1796586790.1806133, "kind": "compose", "name": "rr_giovanni_chimidice_L4", "status": 200, "secs": 4.9, "headers": {"song-id": "cbkyLHnz3fAtjN7OwMW4", "x-trace-id": "d1c5d97428ea03037f4424bc0d1903d7"}, "store": false, "seed": 1004}
+{"t": 1796586794.413118, "kind": "compose", "name": "rr_cosi_unadonna_L4", "status": 200, "secs": 5.0, "headers": {"song-id": "MSoypP9GRiSVgdkLbuFP", "x-trace-id": "2672310f9cbadf10d304ef36e6b22b90"}, "store": false, "seed": 1005}
+{"t": 1796586794.7398968, "kind": "compose", "name": "rr_rigoletto_caronome_L2", "status": 200, "secs": 4.7, "headers": {"song-id": "oA79E2qHcF4gMQHihz80", "x-trace-id": "cd3b88378186d4777065f061260f5dbf"}, "store": false, "seed": 1006}
+{"t": 1796586794.8384163, "kind": "compose", "name": "rr_rigoletto_caronome_L3", "status": 200, "secs": 4.6, "headers": {"song-id": "yOd5Tav40eKBEHU5i3yx", "x-trace-id": "add3f487ae1785080d344773c1f24c8d"}, "store": false, "seed": 1006}
+{"t": 1796586795.8146117, "kind": "compose", "name": "rr_cosi_unadonna_L2", "status": 200, "secs": 7.5, "headers": {"song-id": "99ajGaBRY3RWyFNvmteo", "x-trace-id": "2b3607e49598a33ca4f5fa3244361233"}, "store": false, "seed": 1005}
+{"t": 1796586799.4841466, "kind": "compose", "name": "rr_rigoletto_caronome_L4", "status": 200, "secs": 5.0, "headers": {"song-id": "YZKYkFfpS5HQRGsLtM2l", "x-trace-id": "d14b2ff71096ca61cca4cad07580b2bd"}, "store": false, "seed": 1006}
+{"t": 1796586799.5893812, "kind": "compose", "name": "rr_cosi_scoglio_L2", "status": 200, "secs": 4.7, "headers": {"song-id": "9gGz6fl5H20rnu2GALgb", "x-trace-id": "a9a5fa69cf3413795caa9f5998d37646"}, "store": false, "seed": 1007}
+{"t": 1796586799.6473954, "kind": "compose", "name": "rr_cosi_scoglio_L1", "status": 200, "secs": 4.9, "headers": {"song-id": "pwWAUwKfyPvb5uD3SLZ6", "x-trace-id": "2e0363e770b87dd4311ec5a34d1ef9e4"}, "store": false, "seed": 1007}
+{"t": 1796586800.5963056, "kind": "compose", "name": "rr_cosi_scoglio_L4", "status": 200, "secs": 4.7, "headers": {"song-id": "ZaPjpPvD8wy6BrYH1k3S", "x-trace-id": "b7203e2fdb827870c62e5d56c2beac41"}, "store": false, "seed": 1007}
+{"t": 1796586804.5020194, "kind": "compose", "name": "rr_giovanni_batti_L1", "status": 200, "secs": 5.0, "headers": {"song-id": "CC9yOVt3DzvE2jjn4wUY", "x-trace-id": "2331f8cf79dd6d5b128b7fa0f03f0b4d"}, "store": false, "seed": 1008}
+{"t": 1796586804.64378, "kind": "compose", "name": "rr_giovanni_batti_L4", "status": 200, "secs": 4.9, "headers": {"song-id": "VLspWyR8ho0bqWkK3zK2", "x-trace-id": "44a857b67ea8eceb971e3910a3523926"}, "store": false, "seed": 1008}
+{"t": 1796586804.6980078, "kind": "compose", "name": "rr_giovanni_batti_L2", "status": 200, "secs": 5.0, "headers": {"song-id": "WIVT9exqTvvL9vy6uOaU", "x-trace-id": "3f743b5277def90ef2420b6eeee37387"}, "store": false, "seed": 1008}
+{"t": 1796586805.1256654, "kind": "compose", "name": "rr_figaro_porgi_L1", "status": 200, "secs": 4.5, "headers": {"song-id": "GgxRdBdsLFVnwJxcBeuv", "x-trace-id": "b2e5007ba037d4d7797f469a889429ad"}, "store": false, "seed": 1009}
+{"t": 1796586808.8612828, "kind": "compose", "name": "rr_figaro_porgi_L2", "status": 200, "secs": 4.3, "headers": {"song-id": "Ns7epOAtWcZNJOlhUGpH", "x-trace-id": "bbef2bdf8ed927060f40d12afc507d1f"}, "store": false, "seed": 1009}
+{"t": 1796586809.5578473, "kind": "compose", "name": "rr_figaro_porgi_L4", "status": 200, "secs": 4.9, "headers": {"song-id": "s3sJLcsw0MD5zygoxHJk", "x-trace-id": "5daff5ab914fdd9651ba41a644aaa395"}, "store": false, "seed": 1009}
+{"kind": "sub", "tier": "grant", "character_count": 5840751, "character_limit": 33010000, "next_character_count_reset_unix": 1825477322, "status": "active", "t": 1796586811.1112974}
+{"t": 1796587050.708088, "kind": "scribe", "name": "inp__cosi_scoglio_L1.wav", "status": 200}
+{"t": 1796587050.7125876, "kind": "scribe", "name": "inp__cosi_scoglio_L2.wav", "status": 200}
+{"t": 1796587050.788124, "kind": "scribe", "name": "inp__cosi_scoglio_L4.wav", "status": 200}
+{"t": 1796587050.9004426, "kind": "scribe", "name": "inp__cosi_unadonna_L1.wav", "status": 200}
+{"t": 1796587051.4016025, "kind": "scribe", "name": "inp__cosi_unadonna_L2.wav", "status": 200}
+{"t": 1796587051.43572, "kind": "scribe", "name": "inp__figaro_lhoperduta_L3.wav", "status": 200}
+{"t": 1796587051.4369748, "kind": "scribe", "name": "inp__figaro_lhoperduta_L2.wav", "status": 200}
+{"t": 1796587051.4943995, "kind": "scribe", "name": "inp__cosi_unadonna_L4.wav", "status": 200}
+{"t": 1796587051.9740002, "kind": "scribe", "name": "inp__figaro_porgi_L2.wav", "status": 200}
+{"t": 1796587051.979309, "kind": "scribe", "name": "inp__figaro_porgi_L1.wav", "status": 200}
+{"t": 1796587052.0260968, "kind": "scribe", "name": "inp__figaro_lhoperduta_L4.wav", "status": 200}
+{"t": 1796587052.0774646, "kind": "scribe", "name": "inp__figaro_porgi_L4.wav", "status": 200}
+{"t": 1796587052.5604882, "kind": "scribe", "name": "inp__giovanni_batti_L1.wav", "status": 200}
+{"t": 1796587052.586177, "kind": "scribe", "name": "inp__giovanni_batti_L2.wav", "status": 200}
+{"t": 1796587052.630175, "kind": "scribe", "name": "inp__giovanni_chimidice_L1.wav", "status": 200}
+{"t": 1796587052.6597657, "kind": "scribe", "name": "inp__giovanni_batti_L4.wav", "status": 200}
+{"t": 1796587053.1680167, "kind": "scribe", "name": "inp__giovanni_chimidice_L4.wav", "status": 200}
+{"t": 1796587053.169203, "kind": "scribe", "name": "inp__giovanni_chimidice_L3.wav", "status": 200}
+{"t": 1796587053.187766, "kind": "scribe", "name": "inp__giovanni_nonmidir_L3.wav", "status": 200}
+{"t": 1796587053.2700229, "kind": "scribe", "name": "inp__giovanni_nonmidir_L1.wav", "status": 200}
+{"t": 1796587053.7603304, "kind": "scribe", "name": "inp__giovanni_nonmidir_L4.wav", "status": 200}
+{"t": 1796587053.9236746, "kind": "scribe", "name": "inp__norma_casta_L2.wav", "status": 200}
+{"t": 1796587054.2382958, "kind": "scribe", "name": "inp__norma_casta_L1.wav", "status": 200}
+{"t": 1796587054.2596142, "kind": "scribe", "name": "inp__rigoletto_caronome_L2.wav", "status": 200}
+{"t": 1796587054.3215115, "kind": "scribe", "name": "inp__norma_casta_L3.wav", "status": 200}
+{"t": 1796587054.3804677, "kind": "scribe", "name": "inp__rigoletto_caronome_L3.wav", "status": 200}
+{"t": 1796587054.8204353, "kind": "scribe", "name": "inp__traviata_forse_L3.wav", "status": 200}
+{"t": 1796587054.9100616, "kind": "scribe", "name": "inp__traviata_forse_L4.wav", "status": 200}
+{"t": 1796587054.9212952, "kind": "scribe", "name": "inp__rigoletto_caronome_L4.wav", "status": 200}
+{"t": 1796587054.9334037, "kind": "scribe", "name": "inp__traviata_forse_L2.wav", "status": 200}
+{"t": 1796587055.333185, "kind": "scribe", "name": "orig__cosi_scoglio_L1.wav", "status": 200}
+{"t": 1796587055.420202, "kind": "scribe", "name": "orig__cosi_scoglio_L4.wav", "status": 200}
+{"t": 1796587055.477186, "kind": "scribe", "name": "orig__cosi_scoglio_L2.wav", "status": 200}
+{"t": 1796587055.5226185, "kind": "scribe", "name": "orig__cosi_unadonna_L1.wav", "status": 200}
+{"t": 1796587055.8195224, "kind": "scribe", "name": "orig__cosi_unadonna_L2.wav", "status": 200}
+{"t": 1796587055.9928596, "kind": "scribe", "name": "orig__figaro_lhoperduta_L3.wav", "status": 200}
+{"t": 1796587056.0203664, "kind": "scribe", "name": "orig__figaro_lhoperduta_L2.wav", "status": 200}
+{"t": 1796587056.0992625, "kind": "scribe", "name": "orig__cosi_unadonna_L4.wav", "status": 200}
+{"t": 1796587056.268692, "kind": "scribe", "name": "orig__figaro_lhoperduta_L4.wav", "status": 200}
+{"t": 1796587056.5057323, "kind": "scribe", "name": "orig__figaro_porgi_L1.wav", "status": 200}
+{"t": 1796587056.6538546, "kind": "scribe", "name": "orig__figaro_porgi_L2.wav", "status": 200}
+{"t": 1796587056.7192898, "kind": "scribe", "name": "orig__figaro_porgi_L4.wav", "status": 200}
+{"t": 1796587056.8855033, "kind": "scribe", "name": "orig__giovanni_batti_L1.wav", "status": 200}
+{"t": 1796587056.969797, "kind": "scribe", "name": "orig__giovanni_batti_L2.wav", "status": 200}
+{"t": 1796587057.146303, "kind": "scribe", "name": "orig__giovanni_batti_L4.wav", "status": 200}
+{"t": 1796587057.3108037, "kind": "scribe", "name": "orig__giovanni_chimidice_L1.wav", "status": 200}
+{"t": 1796587057.490346, "kind": "scribe", "name": "orig__giovanni_chimidice_L4.wav", "status": 200}
+{"t": 1796587057.5477207, "kind": "scribe", "name": "orig__giovanni_chimidice_L3.wav", "status": 200}
+{"t": 1796587057.8348668, "kind": "scribe", "name": "orig__giovanni_nonmidir_L3.wav", "status": 200}
+{"t": 1796587058.0394552, "kind": "scribe", "name": "orig__norma_casta_L1.wav", "status": 200}
+{"t": 1796587058.1113026, "kind": "scribe", "name": "orig__giovanni_nonmidir_L4.wav", "status": 200}
+{"t": 1796587058.4650526, "kind": "scribe", "name": "orig__norma_casta_L2.wav", "status": 200}
+{"t": 1796587058.6567855, "kind": "scribe", "name": "orig__giovanni_nonmidir_L1.wav", "status": 200}
+{"t": 1796587058.6953928, "kind": "scribe", "name": "orig__rigoletto_caronome_L2.wav", "status": 200}
+{"t": 1796587058.7523968, "kind": "scribe", "name": "orig__norma_casta_L3.wav", "status": 200}
+{"t": 1796587058.999088, "kind": "scribe", "name": "orig__rigoletto_caronome_L3.wav", "status": 200}
+{"t": 1796587059.2427735, "kind": "scribe", "name": "orig__traviata_forse_L2.wav", "status": 200}
+{"t": 1796587059.245977, "kind": "scribe", "name": "orig__traviata_forse_L3.wav", "status": 200}
+{"t": 1796587059.420228, "kind": "scribe", "name": "orig__rigoletto_caronome_L4.wav", "status": 200}
+{"t": 1796587059.5234272, "kind": "scribe", "name": "orig__traviata_forse_L4.wav", "status": 200}
+{"t": 1796587059.7388923, "kind": "scribe", "name": "rr__cosi_scoglio_L1.wav", "status": 200}
+{"t": 1796587059.8966901, "kind": "scribe", "name": "rr__cosi_scoglio_L2.wav", "status": 200}
+{"t": 1796587059.9644678, "kind": "scribe", "name": "rr__cosi_scoglio_L4.wav", "status": 200}
+{"t": 1796587060.2851136, "kind": "scribe", "name": "rr__cosi_unadonna_L1.wav", "status": 200}
+{"t": 1796587060.3551133, "kind": "scribe", "name": "rr__cosi_unadonna_L2.wav", "status": 200}
+{"t": 1796587060.4277382, "kind": "scribe", "name": "rr__cosi_unadonna_L4.wav", "status": 200}
+{"t": 1796587060.5357015, "kind": "scribe", "name": "rr__figaro_lhoperduta_L2.wav", "status": 200}
+{"t": 1796587060.8459342, "kind": "scribe", "name": "rr__figaro_lhoperduta_L3.wav", "status": 200}
+{"t": 1796587060.8493001, "kind": "scribe", "name": "rr__figaro_lhoperduta_L4.wav", "status": 200}
+{"t": 1796587061.0492213, "kind": "scribe", "name": "rr__figaro_porgi_L1.wav", "status": 200}
+{"t": 1796587061.2698414, "kind": "scribe", "name": "rr__figaro_porgi_L2.wav", "status": 200}
+{"t": 1796587061.4794476, "kind": "scribe", "name": "rr__giovanni_batti_L1.wav", "status": 200}
+{"t": 1796587061.519069, "kind": "scribe", "name": "rr__figaro_porgi_L4.wav", "status": 200}
+{"t": 1796587061.5375125, "kind": "scribe", "name": "rr__giovanni_batti_L2.wav", "status": 200}
+{"t": 1796587061.7805398, "kind": "scribe", "name": "rr__giovanni_batti_L4.wav", "status": 200}
+{"t": 1796587062.035036, "kind": "scribe", "name": "rr__giovanni_chimidice_L4.wav", "status": 200}
+{"t": 1796587062.1835327, "kind": "scribe", "name": "rr__giovanni_chimidice_L3.wav", "status": 200}
+{"t": 1796587062.1901212, "kind": "scribe", "name": "rr__giovanni_chimidice_L1.wav", "status": 200}
+{"t": 1796587062.4059937, "kind": "scribe", "name": "rr__giovanni_nonmidir_L1.wav", "status": 200}
+{"t": 1796587062.5766885, "kind": "scribe", "name": "rr__giovanni_nonmidir_L3.wav", "status": 200}
+{"t": 1796587062.7297993, "kind": "scribe", "name": "rr__norma_casta_L1.wav", "status": 200}
+{"t": 1796587062.7310176, "kind": "scribe", "name": "rr__giovanni_nonmidir_L4.wav", "status": 200}
+{"t": 1796587063.0322964, "kind": "scribe", "name": "rr__norma_casta_L2.wav", "status": 200}
+{"t": 1796587063.288255, "kind": "scribe", "name": "rr__rigoletto_caronome_L3.wav", "status": 200}
+{"t": 1796587063.2892087, "kind": "scribe", "name": "rr__norma_casta_L3.wav", "status": 200}
+{"t": 1796587063.429405, "kind": "scribe", "name": "rr__rigoletto_caronome_L2.wav", "status": 200}
+{"t": 1796587063.8531487, "kind": "scribe", "name": "rr__traviata_forse_L2.wav", "status": 200}
+{"t": 1796587063.8778653, "kind": "scribe", "name": "rr__traviata_forse_L3.wav", "status": 200}
+{"t": 1796587064.0535347, "kind": "scribe", "name": "rr__traviata_forse_L4.wav", "status": 200}
+{"t": 1796587064.1331844, "kind": "scribe", "name": "rr__rigoletto_caronome_L4.wav", "status": 200}
+{"kind": "sub", "tier": "grant", "character_count": 5851361, "character_limit": 33010000, "next_character_count_reset_unix": 1825477322, "status": "active", "t": 1796587077.4731827}
+{"kind": "sub", "tier": "grant", "character_count": 5851631, "character_limit": 33010000, "next_character_count_reset_unix": 1825477322, "status": "active", "t": 1796587103.2340014}

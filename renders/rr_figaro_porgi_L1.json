@@ -1,0 +1,301 @@
+{
+ "composition_plan": {
+  "chunks": [
+   {
+    "text": "[Instrumental Intro]\n{orchestra only, the soprano is silent}",
+    "duration_ms": 6000,
+    "positive_styles": [
+     "Mozart-era classical opera aria",
+     "instrumental",
+     "chamber orchestra",
+     "strings and woodwinds",
+     "Andante",
+     "expressive, longing"
+    ],
+    "negative_styles": [
+     "pop",
+     "drums",
+     "synth",
+     "choir",
+     "male voice",
+     "rap",
+     "electronic",
+     "musical theatre belting",
+     "vocals",
+     "singing",
+     "humming",
+     "vocalise",
+     "soprano"
+    ],
+    "context_adherence": "high",
+    "conditioning_ref": null,
+    "condition_strength": null
+   },
+   {
+    "text": "[Aria line 1]\nPorgi, amor, qualche tortello",
+    "duration_ms": 6000,
+    "positive_styles": [
+     "solo operatic soprano",
+     "bel canto",
+     "Italian diction",
+     "classical orchestra accompaniment"
+    ],
+    "negative_styles": [
+     "pop",
+     "drums",
+     "synth",
+     "choir",
+     "male voice",
+     "rap",
+     "electronic",
+     "musical theatre belting"
+    ],
+    "context_adherence": "high",
+    "conditioning_ref": null,
+    "condition_strength": null
+   },
+   {
+    "text": "[Aria line 2]\nal mio duolo, a' miei sospir.",
+    "duration_ms": 6000,
+    "positive_styles": [
+     "solo operatic soprano",
+     "bel canto",
+     "Italian diction",
+     "classical orchestra accompaniment"
+    ],
+    "negative_styles": [
+     "pop",
+     "drums",
+     "synth",
+     "choir",
+     "male voice",
+     "rap",
+     "electronic",
+     "musical theatre belting"
+    ],
+    "context_adherence": "high",
+    "conditioning_ref": null,
+    "condition_strength": null
+   },
+   {
+    "text": "[Aria line 3]\nO mi rendi il mio tesoro,",
+    "duration_ms": 6000,
+    "positive_styles": [
+     "solo operatic soprano",
+     "bel canto",
+     "Italian diction",
+     "classical orchestra accompaniment"
+    ],
+    "negative_styles": [
+     "pop",
+     "drums",
+     "synth",
+     "choir",
+     "male voice",
+     "rap",
+     "electronic",
+     "musical theatre belting"
+    ],
+    "context_adherence": "high",
+    "conditioning_ref": null,
+    "condition_strength": null
+   },
+   {
+    "text": "[Aria line 4]\no mi lascia almen morir.",
+    "duration_ms": 6000,
+    "positive_styles": [
+     "solo operatic soprano",
+     "bel canto",
+     "Italian diction",
+     "classical orchestra accompaniment"
+    ],
+    "negative_styles": [
+     "pop",
+     "drums",
+     "synth",
+     "choir",
+     "male voice",
+     "rap",
+     "electronic",
+     "musical theatre belting"
+    ],
+    "context_adherence": "high",
+    "conditioning_ref": null,
+    "condition_strength": null
+   },
+   {
+    "text": "[Outro]",
+    "duration_ms": 4000,
+    "positive_styles": [
+     "orchestra closes the phrase",
+     "soft cadence"
+    ],
+    "negative_styles": [
+     "pop",
+     "drums",
+     "synth",
+     "choir",
+     "male voice",
+     "rap",
+     "electronic",
+     "musical theatre belting"
+    ],
+    "context_adherence": "high",
+    "conditioning_ref": null,
+    "condition_strength": null
+   }
+  ]
+ },
+ "song_metadata": {
+  "title": null,
+  "description": null,
+  "genres": [],
+  "languages": [],
+  "is_explicit": null
+ },
+ "words_timestamps": [
+  {
+   "word": "{orchestra",
+   "start_ms": 0,
+   "end_ms": 0
+  },
+  {
+   "word": "only,",
+   "start_ms": 0,
+   "end_ms": 0
+  },
+  {
+   "word": "the",
+   "start_ms": 0,
+   "end_ms": 0
+  },
+  {
+   "word": "soprano",
+   "start_ms": 0,
+   "end_ms": 0
+  },
+  {
+   "word": "is",
+   "start_ms": 0,
+   "end_ms": 0
+  },
+  {
+   "word": "silent}",
+   "start_ms": 0,
+   "end_ms": 0
+  },
+  {
+   "word": "Porgi,",
+   "start_ms": 6200,
+   "end_ms": 7340
+  },
+  {
+   "word": "amor,",
+   "start_ms": 7440,
+   "end_ms": 8620
+  },
+  {
+   "word": "qualche",
+   "start_ms": 8740,
+   "end_ms": 9160
+  },
+  {
+   "word": "tortello",
+   "start_ms": 9220,
+   "end_ms": 11640
+  },
+  {
+   "word": "al",
+   "start_ms": 12140,
+   "end_ms": 12360
+  },
+  {
+   "word": "mio",
+   "start_ms": 12520,
+   "end_ms": 12780
+  },
+  {
+   "word": "duolo,",
+   "start_ms": 12820,
+   "end_ms": 14180
+  },
+  {
+   "word": "a'",
+   "start_ms": 14460,
+   "end_ms": 14460
+  },
+  {
+   "word": "miei",
+   "start_ms": 14580,
+   "end_ms": 15260
+  },
+  {
+   "word": "sospir.",
+   "start_ms": 15420,
+   "end_ms": 17820
+  },
+  {
+   "word": "O",
+   "start_ms": 18960,
+   "end_ms": 19300
+  },
+  {
+   "word": "mi",
+   "start_ms": 19340,
+   "end_ms": 19580
+  },
+  {
+   "word": "rendi",
+   "start_ms": 19680,
+   "end_ms": 20660
+  },
+  {
+   "word": "il",
+   "start_ms": 21180,
+   "end_ms": 21420
+  },
+  {
+   "word": "mio",
+   "start_ms": 21500,
+   "end_ms": 22080
+  },
+  {
+   "word": "tesoro,",
+   "start_ms": 22140,
+   "end_ms": 23600
+  },
+  {
+   "word": "o",
+   "start_ms": 25000,
+   "end_ms": 25260
+  },
+  {
+   "word": "mi",
+   "start_ms": 25420,
+   "end_ms": 25660
+  },
+  {
+   "word": "lascia",
+   "start_ms": 25740,
+   "end_ms": 26460
+  },
+  {
+   "word": "almen",
+   "start_ms": 26620,
+   "end_ms": 27060
+  },
+  {
+   "word": "morir.",
+   "start_ms": 27120,
+   "end_ms": 29480
+  }
+ ],
+ "waveform_visual": null,
+ "song_id": "GgxRdBdsLFVnwJxcBeuv",
+ "_secs": 4.5,
+ "_headers": {
+  "song-id": "GgxRdBdsLFVnwJxcBeuv",
+  "x-trace-id": "b2e5007ba037d4d7797f469a889429ad"
+ },
+ "_seed": 1009
+}

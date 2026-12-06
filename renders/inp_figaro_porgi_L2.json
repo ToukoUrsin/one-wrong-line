@@ -1,0 +1,90 @@
+{
+ "composition_plan": {
+  "chunks": [
+   {
+    "song_id": "eEcIBihzLeglbxX0qWYn",
+    "range": {
+     "start_ms": 0,
+     "end_ms": 12000
+    }
+   },
+   {
+    "text": "[Aria line 2]\nal mio pranzo, a' miei bignè.",
+    "duration_ms": 6000,
+    "positive_styles": [
+     "solo operatic soprano",
+     "bel canto",
+     "Italian diction",
+     "classical orchestra accompaniment"
+    ],
+    "negative_styles": [
+     "pop",
+     "drums",
+     "synth",
+     "choir",
+     "male voice",
+     "rap",
+     "electronic",
+     "musical theatre belting"
+    ],
+    "context_adherence": "high",
+    "conditioning_ref": null,
+    "condition_strength": null
+   },
+   {
+    "song_id": "eEcIBihzLeglbxX0qWYn",
+    "range": {
+     "start_ms": 18000,
+     "end_ms": 34000
+    }
+   }
+  ]
+ },
+ "song_metadata": {
+  "title": null,
+  "description": null,
+  "genres": [],
+  "languages": [],
+  "is_explicit": null
+ },
+ "words_timestamps": [
+  {
+   "word": "al",
+   "start_ms": 6240,
+   "end_ms": 6780
+  },
+  {
+   "word": "mio",
+   "start_ms": 13600,
+   "end_ms": 14080
+  },
+  {
+   "word": "pranzo,",
+   "start_ms": 14180,
+   "end_ms": 15020
+  },
+  {
+   "word": "a'",
+   "start_ms": 15060,
+   "end_ms": 15060
+  },
+  {
+   "word": "miei",
+   "start_ms": 15200,
+   "end_ms": 15660
+  },
+  {
+   "word": "bignè.",
+   "start_ms": 15720,
+   "end_ms": 16500
+  }
+ ],
+ "waveform_visual": null,
+ "song_id": "BcwnCaONuBdObMSvTLcm",
+ "_secs": 2.7,
+ "_headers": {
+  "song-id": "BcwnCaONuBdObMSvTLcm",
+  "x-trace-id": "521368a02d3b7ccfb0d66f224ff1662a"
+ },
+ "_seed": null
+}

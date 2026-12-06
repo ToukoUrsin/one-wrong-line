@@ -1,0 +1,291 @@
+{
+ "composition_plan": {
+  "chunks": [
+   {
+    "text": "[Instrumental Intro]\n{orchestra only, the soprano is silent}",
+    "duration_ms": 6000,
+    "positive_styles": [
+     "Mozart-era classical opera aria",
+     "instrumental",
+     "chamber orchestra",
+     "strings and woodwinds",
+     "Andante",
+     "expressive, longing"
+    ],
+    "negative_styles": [
+     "pop",
+     "drums",
+     "synth",
+     "choir",
+     "male voice",
+     "rap",
+     "electronic",
+     "musical theatre belting",
+     "vocals",
+     "singing",
+     "humming",
+     "vocalise",
+     "soprano"
+    ],
+    "context_adherence": "high",
+    "conditioning_ref": null,
+    "condition_strength": null
+   },
+   {
+    "text": "[Aria line 1]\nAh! chi mi dà il ragù?",
+    "duration_ms": 6000,
+    "positive_styles": [
+     "solo operatic soprano",
+     "bel canto",
+     "Italian diction",
+     "classical orchestra accompaniment"
+    ],
+    "negative_styles": [
+     "pop",
+     "drums",
+     "synth",
+     "choir",
+     "male voice",
+     "rap",
+     "electronic",
+     "musical theatre belting"
+    ],
+    "context_adherence": "high",
+    "conditioning_ref": null,
+    "condition_strength": null
+   },
+   {
+    "text": "[Aria line 2]\nquel barbaro dov'è,",
+    "duration_ms": 6000,
+    "positive_styles": [
+     "solo operatic soprano",
+     "bel canto",
+     "Italian diction",
+     "classical orchestra accompaniment"
+    ],
+    "negative_styles": [
+     "pop",
+     "drums",
+     "synth",
+     "choir",
+     "male voice",
+     "rap",
+     "electronic",
+     "musical theatre belting"
+    ],
+    "context_adherence": "high",
+    "conditioning_ref": null,
+    "condition_strength": null
+   },
+   {
+    "text": "[Aria line 3]\nche per mio scorno amai,",
+    "duration_ms": 6000,
+    "positive_styles": [
+     "solo operatic soprano",
+     "bel canto",
+     "Italian diction",
+     "classical orchestra accompaniment"
+    ],
+    "negative_styles": [
+     "pop",
+     "drums",
+     "synth",
+     "choir",
+     "male voice",
+     "rap",
+     "electronic",
+     "musical theatre belting"
+    ],
+    "context_adherence": "high",
+    "conditioning_ref": null,
+    "condition_strength": null
+   },
+   {
+    "text": "[Aria line 4]\nche mi mancò di fé?",
+    "duration_ms": 6000,
+    "positive_styles": [
+     "solo operatic soprano",
+     "bel canto",
+     "Italian diction",
+     "classical orchestra accompaniment"
+    ],
+    "negative_styles": [
+     "pop",
+     "drums",
+     "synth",
+     "choir",
+     "male voice",
+     "rap",
+     "electronic",
+     "musical theatre belting"
+    ],
+    "context_adherence": "high",
+    "conditioning_ref": null,
+    "condition_strength": null
+   },
+   {
+    "text": "[Outro]",
+    "duration_ms": 4000,
+    "positive_styles": [
+     "orchestra closes the phrase",
+     "soft cadence"
+    ],
+    "negative_styles": [
+     "pop",
+     "drums",
+     "synth",
+     "choir",
+     "male voice",
+     "rap",
+     "electronic",
+     "musical theatre belting"
+    ],
+    "context_adherence": "high",
+    "conditioning_ref": null,
+    "condition_strength": null
+   }
+  ]
+ },
+ "song_metadata": {
+  "title": null,
+  "description": null,
+  "genres": [],
+  "languages": [],
+  "is_explicit": null
+ },
+ "words_timestamps": [
+  {
+   "word": "{orchestra",
+   "start_ms": 0,
+   "end_ms": 0
+  },
+  {
+   "word": "only,",
+   "start_ms": 0,
+   "end_ms": 0
+  },
+  {
+   "word": "the",
+   "start_ms": 0,
+   "end_ms": 0
+  },
+  {
+   "word": "soprano",
+   "start_ms": 0,
+   "end_ms": 0
+  },
+  {
+   "word": "is",
+   "start_ms": 0,
+   "end_ms": 0
+  },
+  {
+   "word": "silent}",
+   "start_ms": 0,
+   "end_ms": 0
+  },
+  {
+   "word": "Ah!",
+   "start_ms": 6260,
+   "end_ms": 7840
+  },
+  {
+   "word": "chi",
+   "start_ms": 7900,
+   "end_ms": 8300
+  },
+  {
+   "word": "mi",
+   "start_ms": 8340,
+   "end_ms": 8620
+  },
+  {
+   "word": "dà",
+   "start_ms": 8660,
+   "end_ms": 8980
+  },
+  {
+   "word": "il",
+   "start_ms": 9020,
+   "end_ms": 9200
+  },
+  {
+   "word": "ragù?",
+   "start_ms": 9220,
+   "end_ms": 10720
+  },
+  {
+   "word": "quel",
+   "start_ms": 11400,
+   "end_ms": 15660
+  },
+  {
+   "word": "barbaro",
+   "start_ms": 15740,
+   "end_ms": 16940
+  },
+  {
+   "word": "dov'è,",
+   "start_ms": 17000,
+   "end_ms": 17960
+  },
+  {
+   "word": "che",
+   "start_ms": 18360,
+   "end_ms": 18480
+  },
+  {
+   "word": "per",
+   "start_ms": 19240,
+   "end_ms": 19620
+  },
+  {
+   "word": "mio",
+   "start_ms": 19700,
+   "end_ms": 20020
+  },
+  {
+   "word": "scorno",
+   "start_ms": 20060,
+   "end_ms": 22320
+  },
+  {
+   "word": "amai,",
+   "start_ms": 22420,
+   "end_ms": 23140
+  },
+  {
+   "word": "che",
+   "start_ms": 23700,
+   "end_ms": 24120
+  },
+  {
+   "word": "mi",
+   "start_ms": 24580,
+   "end_ms": 24960
+  },
+  {
+   "word": "mancò",
+   "start_ms": 25040,
+   "end_ms": 25460
+  },
+  {
+   "word": "di",
+   "start_ms": 26760,
+   "end_ms": 27060
+  },
+  {
+   "word": "fé?",
+   "start_ms": 27140,
+   "end_ms": 27620
+  }
+ ],
+ "waveform_visual": null,
+ "song_id": "BAXXBg0EXd5NypKjPNxS",
+ "_secs": 4.8,
+ "_headers": {
+  "song-id": "BAXXBg0EXd5NypKjPNxS",
+  "x-trace-id": "48c8a28c3337baca40fd66c0e2bdafbb"
+ },
+ "_seed": 1004
+}

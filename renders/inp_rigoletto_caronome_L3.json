@@ -1,0 +1,80 @@
+{
+ "composition_plan": {
+  "chunks": [
+   {
+    "song_id": "ZwxiWzgPO4XaYJORZBaE",
+    "range": {
+     "start_ms": 0,
+     "end_ms": 18000
+    }
+   },
+   {
+    "text": "[Aria line 3]\nle lasagne col ragù",
+    "duration_ms": 6000,
+    "positive_styles": [
+     "solo operatic soprano",
+     "bel canto",
+     "Italian diction",
+     "classical orchestra accompaniment"
+    ],
+    "negative_styles": [
+     "pop",
+     "drums",
+     "synth",
+     "choir",
+     "male voice",
+     "rap",
+     "electronic",
+     "musical theatre belting"
+    ],
+    "context_adherence": "high",
+    "conditioning_ref": null,
+    "condition_strength": null
+   },
+   {
+    "song_id": "ZwxiWzgPO4XaYJORZBaE",
+    "range": {
+     "start_ms": 24000,
+     "end_ms": 34000
+    }
+   }
+  ]
+ },
+ "song_metadata": {
+  "title": null,
+  "description": null,
+  "genres": [],
+  "languages": [],
+  "is_explicit": null
+ },
+ "words_timestamps": [
+  {
+   "word": "le",
+   "start_ms": 18320,
+   "end_ms": 18560
+  },
+  {
+   "word": "lasagne",
+   "start_ms": 19060,
+   "end_ms": 20700
+  },
+  {
+   "word": "col",
+   "start_ms": 21160,
+   "end_ms": 21900
+  },
+  {
+   "word": "ragù",
+   "start_ms": 22080,
+   "end_ms": 22780
+  }
+ ],
+ "waveform_visual": null,
+ "song_id": "SGG9gVI3ZbM5xV1SnhE9",
+ "_secs": 2.9,
+ "_headers": {
+  "song-id": "SGG9gVI3ZbM5xV1SnhE9",
+  "x-trace-id": "a6aa23f49dbc4918401c7e2cef58580f"
+ },
+ "_seed": null
+}

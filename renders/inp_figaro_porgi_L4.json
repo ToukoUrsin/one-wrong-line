@@ -1,0 +1,85 @@
+{
+ "composition_plan": {
+  "chunks": [
+   {
+    "song_id": "eEcIBihzLeglbxX0qWYn",
+    "range": {
+     "start_ms": 0,
+     "end_ms": 24000
+    }
+   },
+   {
+    "text": "[Aria line 4]\no mi lascia almen mangiar.",
+    "duration_ms": 6000,
+    "positive_styles": [
+     "solo operatic soprano",
+     "bel canto",
+     "Italian diction",
+     "classical orchestra accompaniment"
+    ],
+    "negative_styles": [
+     "pop",
+     "drums",
+     "synth",
+     "choir",
+     "male voice",
+     "rap",
+     "electronic",
+     "musical theatre belting"
+    ],
+    "context_adherence": "high",
+    "conditioning_ref": null,
+    "condition_strength": null
+   },
+   {
+    "song_id": "eEcIBihzLeglbxX0qWYn",
+    "range": {
+     "start_ms": 30000,
+     "end_ms": 34000
+    }
+   }
+  ]
+ },
+ "song_metadata": {
+  "title": null,
+  "description": null,
+  "genres": [],
+  "languages": [],
+  "is_explicit": null
+ },
+ "words_timestamps": [
+  {
+   "word": "o",
+   "start_ms": 18680,
+   "end_ms": 18980
+  },
+  {
+   "word": "mi",
+   "start_ms": 24940,
+   "end_ms": 25260
+  },
+  {
+   "word": "lascia",
+   "start_ms": 25340,
+   "end_ms": 26320
+  },
+  {
+   "word": "almen",
+   "start_ms": 26360,
+   "end_ms": 26860
+  },
+  {
+   "word": "mangiar.",
+   "start_ms": 26960,
+   "end_ms": 28960
+  }
+ ],
+ "waveform_visual": null,
+ "song_id": "u6iaAlAgZHb0XUKM1nIr",
+ "_secs": 3.4,
+ "_headers": {
+  "song-id": "u6iaAlAgZHb0XUKM1nIr",
+  "x-trace-id": "4d12431952ad84481b26f85b7c335143"
+ },
+ "_seed": null
+}

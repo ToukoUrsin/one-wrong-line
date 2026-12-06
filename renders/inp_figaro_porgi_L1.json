@@ -1,0 +1,80 @@
+{
+ "composition_plan": {
+  "chunks": [
+   {
+    "song_id": "eEcIBihzLeglbxX0qWYn",
+    "range": {
+     "start_ms": 0,
+     "end_ms": 6000
+    }
+   },
+   {
+    "text": "[Aria line 1]\nPorgi, amor, qualche tortello",
+    "duration_ms": 6000,
+    "positive_styles": [
+     "solo operatic soprano",
+     "bel canto",
+     "Italian diction",
+     "classical orchestra accompaniment"
+    ],
+    "negative_styles": [
+     "pop",
+     "drums",
+     "synth",
+     "choir",
+     "male voice",
+     "rap",
+     "electronic",
+     "musical theatre belting"
+    ],
+    "context_adherence": "high",
+    "conditioning_ref": null,
+    "condition_strength": null
+   },
+   {
+    "song_id": "eEcIBihzLeglbxX0qWYn",
+    "range": {
+     "start_ms": 12000,
+     "end_ms": 34000
+    }
+   }
+  ]
+ },
+ "song_metadata": {
+  "title": null,
+  "description": null,
+  "genres": [],
+  "languages": [],
+  "is_explicit": null
+ },
+ "words_timestamps": [
+  {
+   "word": "Porgi,",
+   "start_ms": 6700,
+   "end_ms": 7280
+  },
+  {
+   "word": "amor,",
+   "start_ms": 7340,
+   "end_ms": 8520
+  },
+  {
+   "word": "qualche",
+   "start_ms": 9020,
+   "end_ms": 9900
+  },
+  {
+   "word": "tortello",
+   "start_ms": 9940,
+   "end_ms": 11220
+  }
+ ],
+ "waveform_visual": null,
+ "song_id": "AabKD2AnMNr8dOps2NCN",
+ "_secs": 2.5,
+ "_headers": {
+  "song-id": "AabKD2AnMNr8dOps2NCN",
+  "x-trace-id": "bcd3441b320ef781354b72c2eee7ba62"
+ },
+ "_seed": null
+}

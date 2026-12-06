@@ -1,0 +1,80 @@
+{
+ "composition_plan": {
+  "chunks": [
+   {
+    "song_id": "mkuogrP87VTNJdRbhqAh",
+    "range": {
+     "start_ms": 0,
+     "end_ms": 6000
+    }
+   },
+   {
+    "text": "[Aria line 1]\nBatti, batti la frittata,",
+    "duration_ms": 6000,
+    "positive_styles": [
+     "solo operatic soprano",
+     "bel canto",
+     "Italian diction",
+     "classical orchestra accompaniment"
+    ],
+    "negative_styles": [
+     "pop",
+     "drums",
+     "synth",
+     "choir",
+     "male voice",
+     "rap",
+     "electronic",
+     "musical theatre belting"
+    ],
+    "context_adherence": "high",
+    "conditioning_ref": null,
+    "condition_strength": null
+   },
+   {
+    "song_id": "mkuogrP87VTNJdRbhqAh",
+    "range": {
+     "start_ms": 12000,
+     "end_ms": 34000
+    }
+   }
+  ]
+ },
+ "song_metadata": {
+  "title": null,
+  "description": null,
+  "genres": [],
+  "languages": [],
+  "is_explicit": null
+ },
+ "words_timestamps": [
+  {
+   "word": "Batti,",
+   "start_ms": 7020,
+   "end_ms": 8220
+  },
+  {
+   "word": "batti",
+   "start_ms": 8320,
+   "end_ms": 9520
+  },
+  {
+   "word": "la",
+   "start_ms": 9600,
+   "end_ms": 9680
+  },
+  {
+   "word": "frittata,",
+   "start_ms": 10320,
+   "end_ms": 29480
+  }
+ ],
+ "waveform_visual": null,
+ "song_id": "Z4CGcHuMa0tFyYKromxL",
+ "_secs": 2.7,
+ "_headers": {
+  "song-id": "Z4CGcHuMa0tFyYKromxL",
+  "x-trace-id": "3ff034f4829ebe39c599de1e92f77367"
+ },
+ "_seed": null
+}

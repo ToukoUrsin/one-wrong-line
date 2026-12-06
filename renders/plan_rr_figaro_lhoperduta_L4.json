@@ -1,0 +1,133 @@
+{
+ "chunks": [
+  {
+   "text": "[Instrumental Intro]\n{orchestra only, the soprano is silent}",
+   "duration_ms": 6000,
+   "positive_styles": [
+    "Mozart-era classical opera aria",
+    "instrumental",
+    "chamber orchestra",
+    "strings and woodwinds",
+    "Andante",
+    "expressive, longing"
+   ],
+   "negative_styles": [
+    "pop",
+    "drums",
+    "synth",
+    "choir",
+    "male voice",
+    "rap",
+    "electronic",
+    "musical theatre belting",
+    "vocals",
+    "singing",
+    "humming",
+    "vocalise",
+    "soprano"
+   ]
+  },
+  {
+   "text": "[Aria line 1]\nL'ho perduta, me meschina!",
+   "duration_ms": 6000,
+   "positive_styles": [
+    "solo operatic soprano",
+    "bel canto",
+    "Italian diction",
+    "classical orchestra accompaniment"
+   ],
+   "negative_styles": [
+    "pop",
+    "drums",
+    "synth",
+    "choir",
+    "male voice",
+    "rap",
+    "electronic",
+    "musical theatre belting"
+   ],
+   "context_adherence": "high"
+  },
+  {
+   "text": "[Aria line 2]\nAh, chi sa dove sarà?",
+   "duration_ms": 6000,
+   "positive_styles": [
+    "solo operatic soprano",
+    "bel canto",
+    "Italian diction",
+    "classical orchestra accompaniment"
+   ],
+   "negative_styles": [
+    "pop",
+    "drums",
+    "synth",
+    "choir",
+    "male voice",
+    "rap",
+    "electronic",
+    "musical theatre belting"
+   ],
+   "context_adherence": "high"
+  },
+  {
+   "text": "[Aria line 3]\nNon la trovo, e mia cugina",
+   "duration_ms": 6000,
+   "positive_styles": [
+    "solo operatic soprano",
+    "bel canto",
+    "Italian diction",
+    "classical orchestra accompaniment"
+   ],
+   "negative_styles": [
+    "pop",
+    "drums",
+    "synth",
+    "choir",
+    "male voice",
+    "rap",
+    "electronic",
+    "musical theatre belting"
+   ],
+   "context_adherence": "high"
+  },
+  {
+   "text": "[Aria line 4]\ne il padron mi friggerà?",
+   "duration_ms": 6000,
+   "positive_styles": [
+    "solo operatic soprano",
+    "bel canto",
+    "Italian diction",
+    "classical orchestra accompaniment"
+   ],
+   "negative_styles": [
+    "pop",
+    "drums",
+    "synth",
+    "choir",
+    "male voice",
+    "rap",
+    "electronic",
+    "musical theatre belting"
+   ],
+   "context_adherence": "high"
+  },
+  {
+   "text": "[Outro]",
+   "duration_ms": 4000,
+   "positive_styles": [
+    "orchestra closes the phrase",
+    "soft cadence"
+   ],
+   "negative_styles": [
+    "pop",
+    "drums",
+    "synth",
+    "choir",
+    "male voice",
+    "rap",
+    "electronic",
+    "musical theatre belting"
+   ]
+  }
+ ]
+}

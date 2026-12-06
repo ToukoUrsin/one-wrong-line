@@ -1,0 +1,85 @@
+{
+ "composition_plan": {
+  "chunks": [
+   {
+    "song_id": "UCMtGF1KEwYFqkprOhYd",
+    "range": {
+     "start_ms": 0,
+     "end_ms": 24000
+    }
+   },
+   {
+    "text": "[Aria line 4]\ntu conosci il mio caffè.",
+    "duration_ms": 6000,
+    "positive_styles": [
+     "solo operatic soprano",
+     "bel canto",
+     "Italian diction",
+     "classical orchestra accompaniment"
+    ],
+    "negative_styles": [
+     "pop",
+     "drums",
+     "synth",
+     "choir",
+     "male voice",
+     "rap",
+     "electronic",
+     "musical theatre belting"
+    ],
+    "context_adherence": "high",
+    "conditioning_ref": null,
+    "condition_strength": null
+   },
+   {
+    "song_id": "UCMtGF1KEwYFqkprOhYd",
+    "range": {
+     "start_ms": 30000,
+     "end_ms": 34000
+    }
+   }
+  ]
+ },
+ "song_metadata": {
+  "title": null,
+  "description": null,
+  "genres": [],
+  "languages": [],
+  "is_explicit": null
+ },
+ "words_timestamps": [
+  {
+   "word": "tu",
+   "start_ms": 16379,
+   "end_ms": 22160
+  },
+  {
+   "word": "conosci",
+   "start_ms": 25360,
+   "end_ms": 26860
+  },
+  {
+   "word": "il",
+   "start_ms": 27340,
+   "end_ms": 27380
+  },
+  {
+   "word": "mio",
+   "start_ms": 27380,
+   "end_ms": 27740
+  },
+  {
+   "word": "caffè.",
+   "start_ms": 28100,
+   "end_ms": 29680
+  }
+ ],
+ "waveform_visual": null,
+ "song_id": "c6w93VhDcC9l1OEndBl2",
+ "_secs": 3.1,
+ "_headers": {
+  "song-id": "c6w93VhDcC9l1OEndBl2",
+  "x-trace-id": "ab35421770f9d420ab734488048a2368"
+ },
+ "_seed": null
+}

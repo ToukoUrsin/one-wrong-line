@@ -1,0 +1,75 @@
+{
+ "composition_plan": {
+  "chunks": [
+   {
+    "song_id": "VRrSpszhgMfooUneZEVC",
+    "range": {
+     "start_ms": 0,
+     "end_ms": 12000
+    }
+   },
+   {
+    "text": "[Aria line 2]\nsolinga nei tortelli",
+    "duration_ms": 6000,
+    "positive_styles": [
+     "solo operatic soprano",
+     "bel canto",
+     "Italian diction",
+     "classical orchestra accompaniment"
+    ],
+    "negative_styles": [
+     "pop",
+     "drums",
+     "synth",
+     "choir",
+     "male voice",
+     "rap",
+     "electronic",
+     "musical theatre belting"
+    ],
+    "context_adherence": "high",
+    "conditioning_ref": null,
+    "condition_strength": null
+   },
+   {
+    "song_id": "VRrSpszhgMfooUneZEVC",
+    "range": {
+     "start_ms": 18000,
+     "end_ms": 34000
+    }
+   }
+  ]
+ },
+ "song_metadata": {
+  "title": null,
+  "description": null,
+  "genres": [],
+  "languages": [],
+  "is_explicit": null
+ },
+ "words_timestamps": [
+  {
+   "word": "solinga",
+   "start_ms": 7100,
+   "end_ms": 8300
+  },
+  {
+   "word": "nei",
+   "start_ms": 10340,
+   "end_ms": 25240
+  },
+  {
+   "word": "tortelli",
+   "start_ms": 25300,
+   "end_ms": 26740
+  }
+ ],
+ "waveform_visual": null,
+ "song_id": "QZiRqXNcxWzrdCGdBbB5",
+ "_secs": 2.6,
+ "_headers": {
+  "song-id": "QZiRqXNcxWzrdCGdBbB5",
+  "x-trace-id": "af5ab6e16d2d562f03a75907d837518e"
+ },
+ "_seed": null
+}

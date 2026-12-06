@@ -1,0 +1,85 @@
+{
+ "composition_plan": {
+  "chunks": [
+   {
+    "song_id": "80JSmN5q95NlFUhA7nV8",
+    "range": {
+     "start_ms": 0,
+     "end_ms": 24000
+    }
+   },
+   {
+    "text": "[Aria line 4]\ne il padron mi friggerà?",
+    "duration_ms": 6000,
+    "positive_styles": [
+     "solo operatic soprano",
+     "bel canto",
+     "Italian diction",
+     "classical orchestra accompaniment"
+    ],
+    "negative_styles": [
+     "pop",
+     "drums",
+     "synth",
+     "choir",
+     "male voice",
+     "rap",
+     "electronic",
+     "musical theatre belting"
+    ],
+    "context_adherence": "high",
+    "conditioning_ref": null,
+    "condition_strength": null
+   },
+   {
+    "song_id": "80JSmN5q95NlFUhA7nV8",
+    "range": {
+     "start_ms": 30000,
+     "end_ms": 34000
+    }
+   }
+  ]
+ },
+ "song_metadata": {
+  "title": null,
+  "description": null,
+  "genres": [],
+  "languages": [],
+  "is_explicit": null
+ },
+ "words_timestamps": [
+  {
+   "word": "e",
+   "start_ms": 24500,
+   "end_ms": 24580
+  },
+  {
+   "word": "il",
+   "start_ms": 24600,
+   "end_ms": 24680
+  },
+  {
+   "word": "padron",
+   "start_ms": 24780,
+   "end_ms": 25680
+  },
+  {
+   "word": "mi",
+   "start_ms": 25780,
+   "end_ms": 26080
+  },
+  {
+   "word": "friggerà?",
+   "start_ms": 26160,
+   "end_ms": 28160
+  }
+ ],
+ "waveform_visual": null,
+ "song_id": "ppnUB9ud4VFjTPATPVAp",
+ "_secs": 3.1,
+ "_headers": {
+  "song-id": "ppnUB9ud4VFjTPATPVAp",
+  "x-trace-id": "4a1bc6cd517656dac33ad6d080dddbe5"
+ },
+ "_seed": null
+}

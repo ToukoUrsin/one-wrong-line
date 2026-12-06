@@ -1,0 +1,39 @@
+{
+ "chunks": [
+  {
+   "song_id": "80JSmN5q95NlFUhA7nV8",
+   "range": {
+    "start_ms": 0,
+    "end_ms": 12000
+   }
+  },
+  {
+   "text": "[Aria line 2]\nAh, chi sa dov'è il caffè?",
+   "duration_ms": 6000,
+   "positive_styles": [
+    "solo operatic soprano",
+    "bel canto",
+    "Italian diction",
+    "classical orchestra accompaniment"
+   ],
+   "negative_styles": [
+    "pop",
+    "drums",
+    "synth",
+    "choir",
+    "male voice",
+    "rap",
+    "electronic",
+    "musical theatre belting"
+   ],
+   "context_adherence": "high"
+  },
+  {
+   "song_id": "80JSmN5q95NlFUhA7nV8",
+   "range": {
+    "start_ms": 18000,
+    "end_ms": 34000
+   }
+  }
+ ]
+}

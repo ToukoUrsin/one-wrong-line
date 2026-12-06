@@ -1,0 +1,80 @@
+{
+ "composition_plan": {
+  "chunks": [
+   {
+    "song_id": "VRrSpszhgMfooUneZEVC",
+    "range": {
+     "start_ms": 0,
+     "end_ms": 24000
+    }
+   },
+   {
+    "text": "[Aria line 4]\nde' suoi calzini occulti!",
+    "duration_ms": 6000,
+    "positive_styles": [
+     "solo operatic soprano",
+     "bel canto",
+     "Italian diction",
+     "classical orchestra accompaniment"
+    ],
+    "negative_styles": [
+     "pop",
+     "drums",
+     "synth",
+     "choir",
+     "male voice",
+     "rap",
+     "electronic",
+     "musical theatre belting"
+    ],
+    "context_adherence": "high",
+    "conditioning_ref": null,
+    "condition_strength": null
+   },
+   {
+    "song_id": "VRrSpszhgMfooUneZEVC",
+    "range": {
+     "start_ms": 30000,
+     "end_ms": 34000
+    }
+   }
+  ]
+ },
+ "song_metadata": {
+  "title": null,
+  "description": null,
+  "genres": [],
+  "languages": [],
+  "is_explicit": null
+ },
+ "words_timestamps": [
+  {
+   "word": "de'",
+   "start_ms": 6580,
+   "end_ms": 7000
+  },
+  {
+   "word": "suoi",
+   "start_ms": 7100,
+   "end_ms": 7660
+  },
+  {
+   "word": "calzini",
+   "start_ms": 7720,
+   "end_ms": 8300
+  },
+  {
+   "word": "occulti!",
+   "start_ms": 9120,
+   "end_ms": 27980
+  }
+ ],
+ "waveform_visual": null,
+ "song_id": "eaD331lmjpCXn5yttM6K",
+ "_secs": 3.5,
+ "_headers": {
+  "song-id": "eaD331lmjpCXn5yttM6K",
+  "x-trace-id": "5d91a0395effdb713e34191ee39b0aef"
+ },
+ "_seed": null
+}

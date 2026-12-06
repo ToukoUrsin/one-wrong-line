@@ -1,0 +1,85 @@
+{
+ "composition_plan": {
+  "chunks": [
+   {
+    "song_id": "FQD6IT1ZU9qgdPXEtEed",
+    "range": {
+     "start_ms": 0,
+     "end_ms": 6000
+    }
+   },
+   {
+    "text": "[Aria line 1]\nCome un gnocco immoto resta",
+    "duration_ms": 6000,
+    "positive_styles": [
+     "solo operatic soprano",
+     "bel canto",
+     "Italian diction",
+     "classical orchestra accompaniment"
+    ],
+    "negative_styles": [
+     "pop",
+     "drums",
+     "synth",
+     "choir",
+     "male voice",
+     "rap",
+     "electronic",
+     "musical theatre belting"
+    ],
+    "context_adherence": "high",
+    "conditioning_ref": null,
+    "condition_strength": null
+   },
+   {
+    "song_id": "FQD6IT1ZU9qgdPXEtEed",
+    "range": {
+     "start_ms": 12000,
+     "end_ms": 34000
+    }
+   }
+  ]
+ },
+ "song_metadata": {
+  "title": null,
+  "description": null,
+  "genres": [],
+  "languages": [],
+  "is_explicit": null
+ },
+ "words_timestamps": [
+  {
+   "word": "Come",
+   "start_ms": 7020,
+   "end_ms": 8020
+  },
+  {
+   "word": "un",
+   "start_ms": 8080,
+   "end_ms": 8200
+  },
+  {
+   "word": "gnocco",
+   "start_ms": 8240,
+   "end_ms": 9000
+  },
+  {
+   "word": "immoto",
+   "start_ms": 9100,
+   "end_ms": 10080
+  },
+  {
+   "word": "resta",
+   "start_ms": 10220,
+   "end_ms": 11420
+  }
+ ],
+ "waveform_visual": null,
+ "song_id": "54Ke9wWQR7o4Gfh4KKsM",
+ "_secs": 2.9,
+ "_headers": {
+  "song-id": "54Ke9wWQR7o4Gfh4KKsM",
+  "x-trace-id": "fb0c2dbb2407338b3623980e3411a700"
+ },
+ "_seed": null
+}

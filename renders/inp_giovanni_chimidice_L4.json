@@ -1,0 +1,85 @@
+{
+ "composition_plan": {
+  "chunks": [
+   {
+    "song_id": "kahPsvwAtsimxuqcBAGj",
+    "range": {
+     "start_ms": 0,
+     "end_ms": 24000
+    }
+   },
+   {
+    "text": "[Aria line 4]\nche mi rubò il bignè?",
+    "duration_ms": 6000,
+    "positive_styles": [
+     "solo operatic soprano",
+     "bel canto",
+     "Italian diction",
+     "classical orchestra accompaniment"
+    ],
+    "negative_styles": [
+     "pop",
+     "drums",
+     "synth",
+     "choir",
+     "male voice",
+     "rap",
+     "electronic",
+     "musical theatre belting"
+    ],
+    "context_adherence": "high",
+    "conditioning_ref": null,
+    "condition_strength": null
+   },
+   {
+    "song_id": "kahPsvwAtsimxuqcBAGj",
+    "range": {
+     "start_ms": 30000,
+     "end_ms": 34000
+    }
+   }
+  ]
+ },
+ "song_metadata": {
+  "title": null,
+  "description": null,
+  "genres": [],
+  "languages": [],
+  "is_explicit": null
+ },
+ "words_timestamps": [
+  {
+   "word": "che",
+   "start_ms": 23800,
+   "end_ms": 29580
+  },
+  {
+   "word": "mi",
+   "start_ms": 29640,
+   "end_ms": 29700
+  },
+  {
+   "word": "rubò",
+   "start_ms": 30180,
+   "end_ms": 30320
+  },
+  {
+   "word": "il",
+   "start_ms": 30360,
+   "end_ms": 30440
+  },
+  {
+   "word": "bignè?",
+   "start_ms": 30540,
+   "end_ms": 33180
+  }
+ ],
+ "waveform_visual": null,
+ "song_id": "qtQlyrOTfkEYnUOHlTxF",
+ "_secs": 3.0,
+ "_headers": {
+  "song-id": "qtQlyrOTfkEYnUOHlTxF",
+  "x-trace-id": "110764558bf2b6416a5bffd8252cffd1"
+ },
+ "_seed": null
+}

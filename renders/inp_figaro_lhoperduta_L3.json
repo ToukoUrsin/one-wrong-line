@@ -1,0 +1,80 @@
+{
+ "composition_plan": {
+  "chunks": [
+   {
+    "song_id": "80JSmN5q95NlFUhA7nV8",
+    "range": {
+     "start_ms": 0,
+     "end_ms": 18000
+    }
+   },
+   {
+    "text": "[Aria line 3]\nHo perduto la gallina,",
+    "duration_ms": 6000,
+    "positive_styles": [
+     "solo operatic soprano",
+     "bel canto",
+     "Italian diction",
+     "classical orchestra accompaniment"
+    ],
+    "negative_styles": [
+     "pop",
+     "drums",
+     "synth",
+     "choir",
+     "male voice",
+     "rap",
+     "electronic",
+     "musical theatre belting"
+    ],
+    "context_adherence": "high",
+    "conditioning_ref": null,
+    "condition_strength": null
+   },
+   {
+    "song_id": "80JSmN5q95NlFUhA7nV8",
+    "range": {
+     "start_ms": 24000,
+     "end_ms": 34000
+    }
+   }
+  ]
+ },
+ "song_metadata": {
+  "title": null,
+  "description": null,
+  "genres": [],
+  "languages": [],
+  "is_explicit": null
+ },
+ "words_timestamps": [
+  {
+   "word": "Ho",
+   "start_ms": 18740,
+   "end_ms": 19120
+  },
+  {
+   "word": "perduto",
+   "start_ms": 19280,
+   "end_ms": 20480
+  },
+  {
+   "word": "la",
+   "start_ms": 21360,
+   "end_ms": 21400
+  },
+  {
+   "word": "gallina,",
+   "start_ms": 22160,
+   "end_ms": 29500
+  }
+ ],
+ "waveform_visual": null,
+ "song_id": "8T10u5IdiNRQbl0j7deU",
+ "_secs": 3.5,
+ "_headers": {
+  "song-id": "8T10u5IdiNRQbl0j7deU",
+  "x-trace-id": "1df9079bbba2056d0436d52b1dd637b3"
+ },
+ "_seed": null
+}

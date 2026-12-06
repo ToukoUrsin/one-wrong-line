@@ -1,0 +1,276 @@
+{
+ "composition_plan": {
+  "chunks": [
+   {
+    "text": "[Instrumental Intro]\n{orchestra only, the soprano is silent}",
+    "duration_ms": 6000,
+    "positive_styles": [
+     "19th-century Italian bel canto opera aria",
+     "instrumental",
+     "chamber orchestra",
+     "strings and woodwinds",
+     "Andante",
+     "expressive, longing"
+    ],
+    "negative_styles": [
+     "pop",
+     "drums",
+     "synth",
+     "choir",
+     "male voice",
+     "rap",
+     "electronic",
+     "musical theatre belting",
+     "vocals",
+     "singing",
+     "humming",
+     "vocalise",
+     "soprano"
+    ],
+    "context_adherence": "high",
+    "conditioning_ref": null,
+    "condition_strength": null
+   },
+   {
+    "text": "[Aria line 1]\nAh, forse è lui che l'anima",
+    "duration_ms": 6000,
+    "positive_styles": [
+     "solo operatic soprano",
+     "bel canto",
+     "Italian diction",
+     "classical orchestra accompaniment"
+    ],
+    "negative_styles": [
+     "pop",
+     "drums",
+     "synth",
+     "choir",
+     "male voice",
+     "rap",
+     "electronic",
+     "musical theatre belting"
+    ],
+    "context_adherence": "high",
+    "conditioning_ref": null,
+    "condition_strength": null
+   },
+   {
+    "text": "[Aria line 2]\nsolinga ne' tumulti",
+    "duration_ms": 6000,
+    "positive_styles": [
+     "solo operatic soprano",
+     "bel canto",
+     "Italian diction",
+     "classical orchestra accompaniment"
+    ],
+    "negative_styles": [
+     "pop",
+     "drums",
+     "synth",
+     "choir",
+     "male voice",
+     "rap",
+     "electronic",
+     "musical theatre belting"
+    ],
+    "context_adherence": "high",
+    "conditioning_ref": null,
+    "condition_strength": null
+   },
+   {
+    "text": "[Aria line 3]\ngodea sovente pingere",
+    "duration_ms": 6000,
+    "positive_styles": [
+     "solo operatic soprano",
+     "bel canto",
+     "Italian diction",
+     "classical orchestra accompaniment"
+    ],
+    "negative_styles": [
+     "pop",
+     "drums",
+     "synth",
+     "choir",
+     "male voice",
+     "rap",
+     "electronic",
+     "musical theatre belting"
+    ],
+    "context_adherence": "high",
+    "conditioning_ref": null,
+    "condition_strength": null
+   },
+   {
+    "text": "[Aria line 4]\nde' suoi calzini occulti!",
+    "duration_ms": 6000,
+    "positive_styles": [
+     "solo operatic soprano",
+     "bel canto",
+     "Italian diction",
+     "classical orchestra accompaniment"
+    ],
+    "negative_styles": [
+     "pop",
+     "drums",
+     "synth",
+     "choir",
+     "male voice",
+     "rap",
+     "electronic",
+     "musical theatre belting"
+    ],
+    "context_adherence": "high",
+    "conditioning_ref": null,
+    "condition_strength": null
+   },
+   {
+    "text": "[Outro]",
+    "duration_ms": 4000,
+    "positive_styles": [
+     "orchestra closes the phrase",
+     "soft cadence"
+    ],
+    "negative_styles": [
+     "pop",
+     "drums",
+     "synth",
+     "choir",
+     "male voice",
+     "rap",
+     "electronic",
+     "musical theatre belting"
+    ],
+    "context_adherence": "high",
+    "conditioning_ref": null,
+    "condition_strength": null
+   }
+  ]
+ },
+ "song_metadata": {
+  "title": null,
+  "description": null,
+  "genres": [],
+  "languages": [],
+  "is_explicit": null
+ },
+ "words_timestamps": [
+  {
+   "word": "{orchestra",
+   "start_ms": 0,
+   "end_ms": 0
+  },
+  {
+   "word": "only,",
+   "start_ms": 0,
+   "end_ms": 0
+  },
+  {
+   "word": "the",
+   "start_ms": 0,
+   "end_ms": 0
+  },
+  {
+   "word": "soprano",
+   "start_ms": 0,
+   "end_ms": 0
+  },
+  {
+   "word": "is",
+   "start_ms": 0,
+   "end_ms": 0
+  },
+  {
+   "word": "silent}",
+   "start_ms": 0,
+   "end_ms": 0
+  },
+  {
+   "word": "Ah,",
+   "start_ms": 6640,
+   "end_ms": 7000
+  },
+  {
+   "word": "forse",
+   "start_ms": 7140,
+   "end_ms": 7900
+  },
+  {
+   "word": "è",
+   "start_ms": 7980,
+   "end_ms": 8080
+  },
+  {
+   "word": "lui",
+   "start_ms": 8240,
+   "end_ms": 8980
+  },
+  {
+   "word": "che",
+   "start_ms": 9120,
+   "end_ms": 9420
+  },
+  {
+   "word": "l'anima",
+   "start_ms": 9560,
+   "end_ms": 11080
+  },
+  {
+   "word": "solinga",
+   "start_ms": 12820,
+   "end_ms": 14660
+  },
+  {
+   "word": "ne'",
+   "start_ms": 14720,
+   "end_ms": 15240
+  },
+  {
+   "word": "tumulti",
+   "start_ms": 15340,
+   "end_ms": 16700
+  },
+  {
+   "word": "godea",
+   "start_ms": 17780,
+   "end_ms": 18920
+  },
+  {
+   "word": "sovente",
+   "start_ms": 19340,
+   "end_ms": 20620
+  },
+  {
+   "word": "pingere",
+   "start_ms": 20900,
+   "end_ms": 21520
+  },
+  {
+   "word": "de'",
+   "start_ms": 21520,
+   "end_ms": 23700
+  },
+  {
+   "word": "suoi",
+   "start_ms": 25820,
+   "end_ms": 26400
+  },
+  {
+   "word": "calzini",
+   "start_ms": 26500,
+   "end_ms": 27780
+  },
+  {
+   "word": "occulti!",
+   "start_ms": 27840,
+   "end_ms": 29520
+  }
+ ],
+ "waveform_visual": null,
+ "song_id": "PAcJDBxgWqKId5ZtiAjm",
+ "_secs": 4.5,
+ "_headers": {
+  "song-id": "PAcJDBxgWqKId5ZtiAjm",
+  "x-trace-id": "4029b4d36c2dc5d0b7278c6987cde3bf"
+ },
+ "_seed": 1003
+}

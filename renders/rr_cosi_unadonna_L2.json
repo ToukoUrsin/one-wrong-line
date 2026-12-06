@@ -1,0 +1,301 @@
+{
+ "composition_plan": {
+  "chunks": [
+   {
+    "text": "[Instrumental Intro]\n{orchestra only, the soprano is silent}",
+    "duration_ms": 6000,
+    "positive_styles": [
+     "Mozart-era classical opera aria",
+     "instrumental",
+     "chamber orchestra",
+     "strings and woodwinds",
+     "Andante",
+     "expressive, longing"
+    ],
+    "negative_styles": [
+     "pop",
+     "drums",
+     "synth",
+     "choir",
+     "male voice",
+     "rap",
+     "electronic",
+     "musical theatre belting",
+     "vocals",
+     "singing",
+     "humming",
+     "vocalise",
+     "soprano"
+    ],
+    "context_adherence": "high",
+    "conditioning_ref": null,
+    "condition_strength": null
+   },
+   {
+    "text": "[Aria line 1]\nUna donna a quindici anni",
+    "duration_ms": 6000,
+    "positive_styles": [
+     "solo operatic soprano",
+     "bel canto",
+     "Italian diction",
+     "classical orchestra accompaniment"
+    ],
+    "negative_styles": [
+     "pop",
+     "drums",
+     "synth",
+     "choir",
+     "male voice",
+     "rap",
+     "electronic",
+     "musical theatre belting"
+    ],
+    "context_adherence": "high",
+    "conditioning_ref": null,
+    "condition_strength": null
+   },
+   {
+    "text": "[Aria line 2]\ndee mangiar la pastasciutta,",
+    "duration_ms": 6000,
+    "positive_styles": [
+     "solo operatic soprano",
+     "bel canto",
+     "Italian diction",
+     "classical orchestra accompaniment"
+    ],
+    "negative_styles": [
+     "pop",
+     "drums",
+     "synth",
+     "choir",
+     "male voice",
+     "rap",
+     "electronic",
+     "musical theatre belting"
+    ],
+    "context_adherence": "high",
+    "conditioning_ref": null,
+    "condition_strength": null
+   },
+   {
+    "text": "[Aria line 3]\ndove il diavolo ha la coda,",
+    "duration_ms": 6000,
+    "positive_styles": [
+     "solo operatic soprano",
+     "bel canto",
+     "Italian diction",
+     "classical orchestra accompaniment"
+    ],
+    "negative_styles": [
+     "pop",
+     "drums",
+     "synth",
+     "choir",
+     "male voice",
+     "rap",
+     "electronic",
+     "musical theatre belting"
+    ],
+    "context_adherence": "high",
+    "conditioning_ref": null,
+    "condition_strength": null
+   },
+   {
+    "text": "[Aria line 4]\ncosa è bene e mal cos'è.",
+    "duration_ms": 6000,
+    "positive_styles": [
+     "solo operatic soprano",
+     "bel canto",
+     "Italian diction",
+     "classical orchestra accompaniment"
+    ],
+    "negative_styles": [
+     "pop",
+     "drums",
+     "synth",
+     "choir",
+     "male voice",
+     "rap",
+     "electronic",
+     "musical theatre belting"
+    ],
+    "context_adherence": "high",
+    "conditioning_ref": null,
+    "condition_strength": null
+   },
+   {
+    "text": "[Outro]",
+    "duration_ms": 4000,
+    "positive_styles": [
+     "orchestra closes the phrase",
+     "soft cadence"
+    ],
+    "negative_styles": [
+     "pop",
+     "drums",
+     "synth",
+     "choir",
+     "male voice",
+     "rap",
+     "electronic",
+     "musical theatre belting"
+    ],
+    "context_adherence": "high",
+    "conditioning_ref": null,
+    "condition_strength": null
+   }
+  ]
+ },
+ "song_metadata": {
+  "title": null,
+  "description": null,
+  "genres": [],
+  "languages": [],
+  "is_explicit": null
+ },
+ "words_timestamps": [
+  {
+   "word": "{orchestra",
+   "start_ms": 0,
+   "end_ms": 0
+  },
+  {
+   "word": "only,",
+   "start_ms": 0,
+   "end_ms": 0
+  },
+  {
+   "word": "the",
+   "start_ms": 0,
+   "end_ms": 0
+  },
+  {
+   "word": "soprano",
+   "start_ms": 0,
+   "end_ms": 0
+  },
+  {
+   "word": "is",
+   "start_ms": 0,
+   "end_ms": 0
+  },
+  {
+   "word": "silent}",
+   "start_ms": 0,
+   "end_ms": 0
+  },
+  {
+   "word": "Una",
+   "start_ms": 6840,
+   "end_ms": 7440
+  },
+  {
+   "word": "donna",
+   "start_ms": 7480,
+   "end_ms": 8580
+  },
+  {
+   "word": "a",
+   "start_ms": 8640,
+   "end_ms": 8740
+  },
+  {
+   "word": "quindici",
+   "start_ms": 8980,
+   "end_ms": 9800
+  },
+  {
+   "word": "anni",
+   "start_ms": 9840,
+   "end_ms": 10740
+  },
+  {
+   "word": "dee",
+   "start_ms": 13560,
+   "end_ms": 14000
+  },
+  {
+   "word": "mangiar",
+   "start_ms": 14060,
+   "end_ms": 14940
+  },
+  {
+   "word": "la",
+   "start_ms": 15060,
+   "end_ms": 15380
+  },
+  {
+   "word": "pastasciutta,",
+   "start_ms": 15740,
+   "end_ms": 17640
+  },
+  {
+   "word": "dove",
+   "start_ms": 18160,
+   "end_ms": 18800
+  },
+  {
+   "word": "il",
+   "start_ms": 18840,
+   "end_ms": 18840
+  },
+  {
+   "word": "diavolo",
+   "start_ms": 18860,
+   "end_ms": 20380
+  },
+  {
+   "word": "ha",
+   "start_ms": 20500,
+   "end_ms": 20700
+  },
+  {
+   "word": "la",
+   "start_ms": 20860,
+   "end_ms": 21000
+  },
+  {
+   "word": "coda,",
+   "start_ms": 21140,
+   "end_ms": 22260
+  },
+  {
+   "word": "cosa",
+   "start_ms": 24220,
+   "end_ms": 25340
+  },
+  {
+   "word": "è",
+   "start_ms": 25400,
+   "end_ms": 25480
+  },
+  {
+   "word": "bene",
+   "start_ms": 25700,
+   "end_ms": 26480
+  },
+  {
+   "word": "e",
+   "start_ms": 26940,
+   "end_ms": 26940
+  },
+  {
+   "word": "mal",
+   "start_ms": 27200,
+   "end_ms": 27880
+  },
+  {
+   "word": "cos'è.",
+   "start_ms": 27960,
+   "end_ms": 29260
+  }
+ ],
+ "waveform_visual": null,
+ "song_id": "99ajGaBRY3RWyFNvmteo",
+ "_secs": 7.6,
+ "_headers": {
+  "song-id": "99ajGaBRY3RWyFNvmteo",
+  "x-trace-id": "2b3607e49598a33ca4f5fa3244361233"
+ },
+ "_seed": 1005
+}

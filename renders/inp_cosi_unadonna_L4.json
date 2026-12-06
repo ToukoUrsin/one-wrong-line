@@ -1,0 +1,95 @@
+{
+ "composition_plan": {
+  "chunks": [
+   {
+    "song_id": "hYg9uTdjtKMhOz9ib8n2",
+    "range": {
+     "start_ms": 0,
+     "end_ms": 24000
+    }
+   },
+   {
+    "text": "[Aria line 4]\ncosa è pane e cos'è il tè.",
+    "duration_ms": 6000,
+    "positive_styles": [
+     "solo operatic soprano",
+     "bel canto",
+     "Italian diction",
+     "classical orchestra accompaniment"
+    ],
+    "negative_styles": [
+     "pop",
+     "drums",
+     "synth",
+     "choir",
+     "male voice",
+     "rap",
+     "electronic",
+     "musical theatre belting"
+    ],
+    "context_adherence": "high",
+    "conditioning_ref": null,
+    "condition_strength": null
+   },
+   {
+    "song_id": "hYg9uTdjtKMhOz9ib8n2",
+    "range": {
+     "start_ms": 30000,
+     "end_ms": 34000
+    }
+   }
+  ]
+ },
+ "song_metadata": {
+  "title": null,
+  "description": null,
+  "genres": [],
+  "languages": [],
+  "is_explicit": null
+ },
+ "words_timestamps": [
+  {
+   "word": "cosa",
+   "start_ms": 25140,
+   "end_ms": 25840
+  },
+  {
+   "word": "è",
+   "start_ms": 25900,
+   "end_ms": 25920
+  },
+  {
+   "word": "pane",
+   "start_ms": 25940,
+   "end_ms": 26720
+  },
+  {
+   "word": "e",
+   "start_ms": 27420,
+   "end_ms": 27420
+  },
+  {
+   "word": "cos'è",
+   "start_ms": 27500,
+   "end_ms": 28120
+  },
+  {
+   "word": "il",
+   "start_ms": 28120,
+   "end_ms": 28240
+  },
+  {
+   "word": "tè.",
+   "start_ms": 28320,
+   "end_ms": 29080
+  }
+ ],
+ "waveform_visual": null,
+ "song_id": "tYdkima6pBv8STF0L6vd",
+ "_secs": 2.7,
+ "_headers": {
+  "song-id": "tYdkima6pBv8STF0L6vd",
+  "x-trace-id": "2e014a689a4955a039e6a6f40b62f4f9"
+ },
+ "_seed": null
+}

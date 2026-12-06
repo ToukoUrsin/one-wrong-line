@@ -1,0 +1,80 @@
+{
+ "composition_plan": {
+  "chunks": [
+   {
+    "song_id": "VRrSpszhgMfooUneZEVC",
+    "range": {
+     "start_ms": 0,
+     "end_ms": 18000
+    }
+   },
+   {
+    "text": "[Aria line 3]\nsognava sempre il fegato",
+    "duration_ms": 6000,
+    "positive_styles": [
+     "solo operatic soprano",
+     "bel canto",
+     "Italian diction",
+     "classical orchestra accompaniment"
+    ],
+    "negative_styles": [
+     "pop",
+     "drums",
+     "synth",
+     "choir",
+     "male voice",
+     "rap",
+     "electronic",
+     "musical theatre belting"
+    ],
+    "context_adherence": "high",
+    "conditioning_ref": null,
+    "condition_strength": null
+   },
+   {
+    "song_id": "VRrSpszhgMfooUneZEVC",
+    "range": {
+     "start_ms": 24000,
+     "end_ms": 34000
+    }
+   }
+  ]
+ },
+ "song_metadata": {
+  "title": null,
+  "description": null,
+  "genres": [],
+  "languages": [],
+  "is_explicit": null
+ },
+ "words_timestamps": [
+  {
+   "word": "sognava",
+   "start_ms": 7100,
+   "end_ms": 19440
+  },
+  {
+   "word": "sempre",
+   "start_ms": 19540,
+   "end_ms": 20360
+  },
+  {
+   "word": "il",
+   "start_ms": 20780,
+   "end_ms": 20780
+  },
+  {
+   "word": "fegato",
+   "start_ms": 20880,
+   "end_ms": 25860
+  }
+ ],
+ "waveform_visual": null,
+ "song_id": "goj5uYBYdeCaRkzCDbkB",
+ "_secs": 2.8,
+ "_headers": {
+  "song-id": "goj5uYBYdeCaRkzCDbkB",
+  "x-trace-id": "6584889dc520a0beb7d2600158a5c5d2"
+ },
+ "_seed": null
+}

@@ -1,0 +1,80 @@
+{
+ "composition_plan": {
+  "chunks": [
+   {
+    "song_id": "ZwxiWzgPO4XaYJORZBaE",
+    "range": {
+     "start_ms": 0,
+     "end_ms": 12000
+    }
+   },
+   {
+    "text": "[Aria line 2]\nfesti primo a cucinar,",
+    "duration_ms": 6000,
+    "positive_styles": [
+     "solo operatic soprano",
+     "bel canto",
+     "Italian diction",
+     "classical orchestra accompaniment"
+    ],
+    "negative_styles": [
+     "pop",
+     "drums",
+     "synth",
+     "choir",
+     "male voice",
+     "rap",
+     "electronic",
+     "musical theatre belting"
+    ],
+    "context_adherence": "high",
+    "conditioning_ref": null,
+    "condition_strength": null
+   },
+   {
+    "song_id": "ZwxiWzgPO4XaYJORZBaE",
+    "range": {
+     "start_ms": 18000,
+     "end_ms": 34000
+    }
+   }
+  ]
+ },
+ "song_metadata": {
+  "title": null,
+  "description": null,
+  "genres": [],
+  "languages": [],
+  "is_explicit": null
+ },
+ "words_timestamps": [
+  {
+   "word": "festi",
+   "start_ms": 12100,
+   "end_ms": 12860
+  },
+  {
+   "word": "primo",
+   "start_ms": 13960,
+   "end_ms": 14640
+  },
+  {
+   "word": "a",
+   "start_ms": 15580,
+   "end_ms": 15580
+  },
+  {
+   "word": "cucinar,",
+   "start_ms": 16300,
+   "end_ms": 29680
+  }
+ ],
+ "waveform_visual": null,
+ "song_id": "xRQeIFNkPPjYqxTEgAKA",
+ "_secs": 2.5,
+ "_headers": {
+  "song-id": "xRQeIFNkPPjYqxTEgAKA",
+  "x-trace-id": "b90c984ad70ea5d48c14c79ac31dda01"
+ },
+ "_seed": null
+}

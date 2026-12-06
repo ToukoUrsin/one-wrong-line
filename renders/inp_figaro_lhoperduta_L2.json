@@ -1,0 +1,90 @@
+{
+ "composition_plan": {
+  "chunks": [
+   {
+    "song_id": "80JSmN5q95NlFUhA7nV8",
+    "range": {
+     "start_ms": 0,
+     "end_ms": 12000
+    }
+   },
+   {
+    "text": "[Aria line 2]\nAh, chi sa dov'è il caffè?",
+    "duration_ms": 6000,
+    "positive_styles": [
+     "solo operatic soprano",
+     "bel canto",
+     "Italian diction",
+     "classical orchestra accompaniment"
+    ],
+    "negative_styles": [
+     "pop",
+     "drums",
+     "synth",
+     "choir",
+     "male voice",
+     "rap",
+     "electronic",
+     "musical theatre belting"
+    ],
+    "context_adherence": "high",
+    "conditioning_ref": null,
+    "condition_strength": null
+   },
+   {
+    "song_id": "80JSmN5q95NlFUhA7nV8",
+    "range": {
+     "start_ms": 18000,
+     "end_ms": 34000
+    }
+   }
+  ]
+ },
+ "song_metadata": {
+  "title": null,
+  "description": null,
+  "genres": [],
+  "languages": [],
+  "is_explicit": null
+ },
+ "words_timestamps": [
+  {
+   "word": "Ah,",
+   "start_ms": 6420,
+   "end_ms": 13500
+  },
+  {
+   "word": "chi",
+   "start_ms": 13520,
+   "end_ms": 13560
+  },
+  {
+   "word": "sa",
+   "start_ms": 14120,
+   "end_ms": 14200
+  },
+  {
+   "word": "dov'è",
+   "start_ms": 14760,
+   "end_ms": 15500
+  },
+  {
+   "word": "il",
+   "start_ms": 15580,
+   "end_ms": 15860
+  },
+  {
+   "word": "caffè?",
+   "start_ms": 15940,
+   "end_ms": 16540
+  }
+ ],
+ "waveform_visual": null,
+ "song_id": "Bw3JXD7tMK2k9Q5PEfVi",
+ "_secs": 3.0,
+ "_headers": {
+  "song-id": "Bw3JXD7tMK2k9Q5PEfVi",
+  "x-trace-id": "2ef5cc32ac28ad0b3f5c400631eb6d08"
+ },
+ "_seed": null
+}

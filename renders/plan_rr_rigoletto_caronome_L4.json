@@ -1,0 +1,133 @@
+{
+ "chunks": [
+  {
+   "text": "[Instrumental Intro]\n{orchestra only, the soprano is silent}",
+   "duration_ms": 6000,
+   "positive_styles": [
+    "19th-century Italian bel canto opera aria",
+    "instrumental",
+    "chamber orchestra",
+    "strings and woodwinds",
+    "Andante",
+    "expressive, longing"
+   ],
+   "negative_styles": [
+    "pop",
+    "drums",
+    "synth",
+    "choir",
+    "male voice",
+    "rap",
+    "electronic",
+    "musical theatre belting",
+    "vocals",
+    "singing",
+    "humming",
+    "vocalise",
+    "soprano"
+   ]
+  },
+  {
+   "text": "[Aria line 1]\nCaro nome che il mio cor",
+   "duration_ms": 6000,
+   "positive_styles": [
+    "solo operatic soprano",
+    "bel canto",
+    "Italian diction",
+    "classical orchestra accompaniment"
+   ],
+   "negative_styles": [
+    "pop",
+    "drums",
+    "synth",
+    "choir",
+    "male voice",
+    "rap",
+    "electronic",
+    "musical theatre belting"
+   ],
+   "context_adherence": "high"
+  },
+  {
+   "text": "[Aria line 2]\nfesti primo palpitar,",
+   "duration_ms": 6000,
+   "positive_styles": [
+    "solo operatic soprano",
+    "bel canto",
+    "Italian diction",
+    "classical orchestra accompaniment"
+   ],
+   "negative_styles": [
+    "pop",
+    "drums",
+    "synth",
+    "choir",
+    "male voice",
+    "rap",
+    "electronic",
+    "musical theatre belting"
+   ],
+   "context_adherence": "high"
+  },
+  {
+   "text": "[Aria line 3]\nle delizie dell'amor",
+   "duration_ms": 6000,
+   "positive_styles": [
+    "solo operatic soprano",
+    "bel canto",
+    "Italian diction",
+    "classical orchestra accompaniment"
+   ],
+   "negative_styles": [
+    "pop",
+    "drums",
+    "synth",
+    "choir",
+    "male voice",
+    "rap",
+    "electronic",
+    "musical theatre belting"
+   ],
+   "context_adherence": "high"
+  },
+  {
+   "text": "[Aria line 4]\nmi dei sempre il baccalà!",
+   "duration_ms": 6000,
+   "positive_styles": [
+    "solo operatic soprano",
+    "bel canto",
+    "Italian diction",
+    "classical orchestra accompaniment"
+   ],
+   "negative_styles": [
+    "pop",
+    "drums",
+    "synth",
+    "choir",
+    "male voice",
+    "rap",
+    "electronic",
+    "musical theatre belting"
+   ],
+   "context_adherence": "high"
+  },
+  {
+   "text": "[Outro]",
+   "duration_ms": 4000,
+   "positive_styles": [
+    "orchestra closes the phrase",
+    "soft cadence"
+   ],
+   "negative_styles": [
+    "pop",
+    "drums",
+    "synth",
+    "choir",
+    "male voice",
+    "rap",
+    "electronic",
+    "musical theatre belting"
+   ]
+  }
+ ]
+}

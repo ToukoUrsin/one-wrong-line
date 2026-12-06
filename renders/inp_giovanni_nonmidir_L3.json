@@ -1,0 +1,95 @@
+{
+ "composition_plan": {
+  "chunks": [
+   {
+    "song_id": "UCMtGF1KEwYFqkprOhYd",
+    "range": {
+     "start_ms": 0,
+     "end_ms": 18000
+    }
+   },
+   {
+    "text": "[Aria line 3]\nTu ben sai che ho fame ancora,",
+    "duration_ms": 6000,
+    "positive_styles": [
+     "solo operatic soprano",
+     "bel canto",
+     "Italian diction",
+     "classical orchestra accompaniment"
+    ],
+    "negative_styles": [
+     "pop",
+     "drums",
+     "synth",
+     "choir",
+     "male voice",
+     "rap",
+     "electronic",
+     "musical theatre belting"
+    ],
+    "context_adherence": "high",
+    "conditioning_ref": null,
+    "condition_strength": null
+   },
+   {
+    "song_id": "UCMtGF1KEwYFqkprOhYd",
+    "range": {
+     "start_ms": 24000,
+     "end_ms": 34000
+    }
+   }
+  ]
+ },
+ "song_metadata": {
+  "title": null,
+  "description": null,
+  "genres": [],
+  "languages": [],
+  "is_explicit": null
+ },
+ "words_timestamps": [
+  {
+   "word": "Tu",
+   "start_ms": 18560,
+   "end_ms": 19140
+  },
+  {
+   "word": "ben",
+   "start_ms": 19220,
+   "end_ms": 19620
+  },
+  {
+   "word": "sai",
+   "start_ms": 19760,
+   "end_ms": 20520
+  },
+  {
+   "word": "che",
+   "start_ms": 20580,
+   "end_ms": 20760
+  },
+  {
+   "word": "ho",
+   "start_ms": 20780,
+   "end_ms": 20880
+  },
+  {
+   "word": "fame",
+   "start_ms": 20980,
+   "end_ms": 21900
+  },
+  {
+   "word": "ancora,",
+   "start_ms": 21960,
+   "end_ms": 23280
+  }
+ ],
+ "waveform_visual": null,
+ "song_id": "nnDhomx1IMaABXvpeDSd",
+ "_secs": 2.4,
+ "_headers": {
+  "song-id": "nnDhomx1IMaABXvpeDSd",
+  "x-trace-id": "bff498958ff10938ec67b2651e770460"
+ },
+ "_seed": null
+}

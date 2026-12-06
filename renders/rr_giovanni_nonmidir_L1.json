@@ -1,0 +1,311 @@
+{
+ "composition_plan": {
+  "chunks": [
+   {
+    "text": "[Instrumental Intro]\n{orchestra only, the soprano is silent}",
+    "duration_ms": 6000,
+    "positive_styles": [
+     "Mozart-era classical opera aria",
+     "instrumental",
+     "chamber orchestra",
+     "strings and woodwinds",
+     "Andante",
+     "expressive, longing"
+    ],
+    "negative_styles": [
+     "pop",
+     "drums",
+     "synth",
+     "choir",
+     "male voice",
+     "rap",
+     "electronic",
+     "musical theatre belting",
+     "vocals",
+     "singing",
+     "humming",
+     "vocalise",
+     "soprano"
+    ],
+    "context_adherence": "high",
+    "conditioning_ref": null,
+    "condition_strength": null
+   },
+   {
+    "text": "[Aria line 1]\nNon mi dir che c'è il budino,",
+    "duration_ms": 6000,
+    "positive_styles": [
+     "solo operatic soprano",
+     "bel canto",
+     "Italian diction",
+     "classical orchestra accompaniment"
+    ],
+    "negative_styles": [
+     "pop",
+     "drums",
+     "synth",
+     "choir",
+     "male voice",
+     "rap",
+     "electronic",
+     "musical theatre belting"
+    ],
+    "context_adherence": "high",
+    "conditioning_ref": null,
+    "condition_strength": null
+   },
+   {
+    "text": "[Aria line 2]\nche son io crudel con te!",
+    "duration_ms": 6000,
+    "positive_styles": [
+     "solo operatic soprano",
+     "bel canto",
+     "Italian diction",
+     "classical orchestra accompaniment"
+    ],
+    "negative_styles": [
+     "pop",
+     "drums",
+     "synth",
+     "choir",
+     "male voice",
+     "rap",
+     "electronic",
+     "musical theatre belting"
+    ],
+    "context_adherence": "high",
+    "conditioning_ref": null,
+    "condition_strength": null
+   },
+   {
+    "text": "[Aria line 3]\nTu ben sai quant'io t'amai,",
+    "duration_ms": 6000,
+    "positive_styles": [
+     "solo operatic soprano",
+     "bel canto",
+     "Italian diction",
+     "classical orchestra accompaniment"
+    ],
+    "negative_styles": [
+     "pop",
+     "drums",
+     "synth",
+     "choir",
+     "male voice",
+     "rap",
+     "electronic",
+     "musical theatre belting"
+    ],
+    "context_adherence": "high",
+    "conditioning_ref": null,
+    "condition_strength": null
+   },
+   {
+    "text": "[Aria line 4]\ntu conosci la mia fé.",
+    "duration_ms": 6000,
+    "positive_styles": [
+     "solo operatic soprano",
+     "bel canto",
+     "Italian diction",
+     "classical orchestra accompaniment"
+    ],
+    "negative_styles": [
+     "pop",
+     "drums",
+     "synth",
+     "choir",
+     "male voice",
+     "rap",
+     "electronic",
+     "musical theatre belting"
+    ],
+    "context_adherence": "high",
+    "conditioning_ref": null,
+    "condition_strength": null
+   },
+   {
+    "text": "[Outro]",
+    "duration_ms": 4000,
+    "positive_styles": [
+     "orchestra closes the phrase",
+     "soft cadence"
+    ],
+    "negative_styles": [
+     "pop",
+     "drums",
+     "synth",
+     "choir",
+     "male voice",
+     "rap",
+     "electronic",
+     "musical theatre belting"
+    ],
+    "context_adherence": "high",
+    "conditioning_ref": null,
+    "condition_strength": null
+   }
+  ]
+ },
+ "song_metadata": {
+  "title": null,
+  "description": null,
+  "genres": [],
+  "languages": [],
+  "is_explicit": null
+ },
+ "words_timestamps": [
+  {
+   "word": "{orchestra",
+   "start_ms": 0,
+   "end_ms": 0
+  },
+  {
+   "word": "only,",
+   "start_ms": 0,
+   "end_ms": 0
+  },
+  {
+   "word": "the",
+   "start_ms": 0,
+   "end_ms": 0
+  },
+  {
+   "word": "soprano",
+   "start_ms": 0,
+   "end_ms": 0
+  },
+  {
+   "word": "is",
+   "start_ms": 0,
+   "end_ms": 0
+  },
+  {
+   "word": "silent}",
+   "start_ms": 0,
+   "end_ms": 0
+  },
+  {
+   "word": "Non",
+   "start_ms": 6600,
+   "end_ms": 7200
+  },
+  {
+   "word": "mi",
+   "start_ms": 7300,
+   "end_ms": 7760
+  },
+  {
+   "word": "dir",
+   "start_ms": 7840,
+   "end_ms": 8380
+  },
+  {
+   "word": "che",
+   "start_ms": 8440,
+   "end_ms": 8780
+  },
+  {
+   "word": "c'è",
+   "start_ms": 8840,
+   "end_ms": 9180
+  },
+  {
+   "word": "il",
+   "start_ms": 9440,
+   "end_ms": 9580
+  },
+  {
+   "word": "budino,",
+   "start_ms": 9640,
+   "end_ms": 11160
+  },
+  {
+   "word": "che",
+   "start_ms": 12120,
+   "end_ms": 12400
+  },
+  {
+   "word": "son",
+   "start_ms": 13200,
+   "end_ms": 13680
+  },
+  {
+   "word": "io",
+   "start_ms": 13720,
+   "end_ms": 14600
+  },
+  {
+   "word": "crudel",
+   "start_ms": 14720,
+   "end_ms": 15960
+  },
+  {
+   "word": "con",
+   "start_ms": 16100,
+   "end_ms": 16560
+  },
+  {
+   "word": "te!",
+   "start_ms": 16680,
+   "end_ms": 17640
+  },
+  {
+   "word": "Tu",
+   "start_ms": 18240,
+   "end_ms": 18860
+  },
+  {
+   "word": "ben",
+   "start_ms": 18920,
+   "end_ms": 19280
+  },
+  {
+   "word": "sai",
+   "start_ms": 19500,
+   "end_ms": 20220
+  },
+  {
+   "word": "quant'io",
+   "start_ms": 20540,
+   "end_ms": 21820
+  },
+  {
+   "word": "t'amai,",
+   "start_ms": 21920,
+   "end_ms": 23380
+  },
+  {
+   "word": "tu",
+   "start_ms": 24560,
+   "end_ms": 24660
+  },
+  {
+   "word": "conosci",
+   "start_ms": 25460,
+   "end_ms": 27340
+  },
+  {
+   "word": "la",
+   "start_ms": 27540,
+   "end_ms": 28160
+  },
+  {
+   "word": "mia",
+   "start_ms": 28340,
+   "end_ms": 28880
+  },
+  {
+   "word": "fé.",
+   "start_ms": 29020,
+   "end_ms": 29460
+  }
+ ],
+ "waveform_visual": null,
+ "song_id": "YL2Z9gINu9RhdJAVFWHP",
+ "_secs": 5.2,
+ "_headers": {
+  "song-id": "YL2Z9gINu9RhdJAVFWHP",
+  "x-trace-id": "cec9ee8a668748ccbf404ceecd3dc89a"
+ },
+ "_seed": 1002
+}
