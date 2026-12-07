@@ -145,7 +145,7 @@ const takeOf = (shotId, line) => { const j = shot(shotId), f = JSON.parse(j.dump
   const s = new Scene('s01', 0, '#000'), t = s.start
   const M = [['a1-mont', 0, 'a1_mont'], ['a4-mont', 0, 'a4_mont'], ['a6-mont', 0, 'a6_mont'], ['a5-mont', 0, 'a5_mont'], ['a3-nonna', 1, 'a3_nonna'], ['a2-gelato', 4, 'a2_gelato']]
   s.add('<div style="position:absolute;left:0;top:640px;width:1920px;height:440px;background:linear-gradient(180deg,rgba(0,0,0,0),rgba(10,6,6,.86) 45%);z-index:25"></div>')
-  let at = t
+  let at = t, M0end = t
   M.forEach(([id, line, wav], i) => {
     const k = takeOf(id, line), D = r3(Math.min(3.1, k.back - k.onset + 0.1)), from = r3(k.onset - 0.3)
     s.video('v' + i, id, from, at, D, 'z-index:' + (2 + i) + ';transform-origin:50% 42%')
@@ -157,59 +157,89 @@ const takeOf = (shotId, line) => { const j = shot(shotId), f = JSON.parse(j.dump
     s.tl('tl.set(["' + op + '","' + or + '"],{opacity:1},' + r3(at - t) + ');')
     s.show(wr, at + 0.35, { y: 18, d: 0.3 })
     s.tl('tl.set(["' + op + '","' + or + '","' + wr + '"],{opacity:0},' + r3(at + D - t) + ');')
-    at = r3(at + D)
+    at = r3(at + D); if (i === 1) M0end = at
   })
+  s.add('<div id="s01-pg" class="k" style="left:0;top:0;width:1920px;height:260px;background:linear-gradient(180deg,rgba(10,6,6,.9),rgba(10,6,6,0));z-index:28"></div>')
+  const pr = s.text('pr', 'Miss your cue, and the opera singer sings the wrong line.', 'left:0;width:1920px;top:56px;text-align:center;z-index:30;' + big(72, C.cream))
+  s.tl('tl.set(["' + s.q('pg') + '","' + pr + '"],{opacity:1},0.15);tl.to("' + pr + '",{opacity:0,duration:0.3},' + r3(M0end - t - 0.3) + ');')
   s.drift = 1.0
   s.fin(at - t)
 }
+// ---------- 1b. the wall: every wrong line in the game ----------
+{
+  const s = new Scene('s01w', 0, C.night), t = s.start, D = 7.4
+  const all = []; for (const a of [1, 2, 3, 4, 5, 6]) for (const L of GA[a].lines) for (const tk of L.takes) if (tk) all.push(tk.en)
+  const COLS = 12, ROWS = Math.ceil(all.length / COLS), W = 154, H = 45
+  s.add('<div id="s01w-wall" data-layout-allow-overlap style="position:absolute;left:' + ((1920 - COLS * W) / 2) + 'px;top:' + ((1080 - ROWS * H) / 2) + 'px;width:' + (COLS * W) + 'px">' + Array.from({ length: ROWS }, (_, r) => '<div id="s01w-r' + r + '" class="k" style="position:relative;display:flex;height:' + H + 'px">' + all.slice(r * COLS, r * COLS + COLS).map(x => '<div style="width:' + (W - 6) + 'px;height:' + (H - 6) + 'px;margin:3px;background:#2a1416;color:#E9DFCC;font:italic 400 13px/1.15 Garamond;padding:4px 6px;box-sizing:border-box;overflow:hidden">' + esc(x) + '</div>').join('') + '</div>').join('') + '</div>')
+  const ticks = []
+  for (let r = 0; r < ROWS; r++) { const a = r3(t + 0.1 + r * 0.06); s.tl('tl.fromTo("#s01w-r' + r + '",{opacity:0},{opacity:1,duration:0.12},' + r3(a - t) + ');'); ticks.push(a) }
+  cues.push({ clicks: ticks, gain_db: -24, bus: 'bed' })
+  s.tl('tl.fromTo("#s01w-wall",{scale:1},{scale:1.07,duration:' + D + ',ease:"none"},0);')
+  s.add('<div id="s01w-band" class="k" style="left:0;top:330px;width:1920px;height:420px;background:rgba(18,13,12,.86);z-index:20"></div>')
+  s.show('#s01w-band', t + 1.7, { y: 0, d: 0.3 })
+  s.show(s.text('a', all.length + ' wrong lines in six arias.', 'left:0;width:1920px;top:380px;text-align:center;z-index:30;' + big(110, C.gold)), t + 1.8, { y: 18 })
+  s.show(s.text('b', 'Every one sung by Eleven Music inside the aria, and heard by Scribe before it went in.', 'left:260px;width:1400px;top:560px;text-align:center;z-index:30;' + big(56, C.cream)), t + 2.5, { y: 10 })
+  s.drift = 1.0
+  s.fin(D)
+}
 // ---------- 2. title over the game ----------
 {
-  const s = new Scene('s02', 0, '#000'), t = s.start, D = 10.6
+  const s = new Scene('s02', 0, '#000'), t = s.start, D = 6.6
   s.video('bg', 'a4-run', 12.0, t, D, 'opacity:0.42;z-index:0')
-  s.add('<div style="position:absolute;inset:0;background:rgba(18,13,12,.5);z-index:1"></div>')
-  cue('a4_run', 12.0, D + 0.8, t - 0.05, { norm_lufs: -21, fin: 0.05, fout: 1.2 })
-  s.show(s.text('t', 'One Wrong Line', 'left:0;width:1920px;top:150px;text-align:center;' + big(170, C.cream)), t + 0.1, { y: 30 })
-  s.show(s.text('u', 'An opera game: whisper each line to the singer one beat early. Miss, and Eleven Music has her sing a wrong one, inside the aria.', 'left:210px;width:1500px;top:390px;text-align:center;' + big(56, C.cream)), t + 0.8)
-  s.show(s.text('n', N.takes.kept + ' wrong lines, six arias.', 'left:0;width:1920px;top:640px;text-align:center;' + big(64, C.gold, 'font-style:italic;')), t + 3.4)
-  s.show(s.text('b', 'AI agents (Claude) built it in one night. ' + N.team.name + ' directed them. This is how.', 'left:210px;width:1500px;top:770px;text-align:center;' + big(56, C.cream)), t + 5.4)
+  s.add('<div style="position:absolute;inset:0;background:rgba(18,13,12,.55);z-index:1"></div>')
+  s.show(s.text('t', 'One Wrong Line', 'left:0;width:1920px;top:280px;text-align:center;z-index:30;' + big(176, C.cream)), t + 0.1, { y: 30 })
+  s.show(s.text('b', 'How AI agents (Claude) built The Prompter in one night, and how ' + N.team.name + ' directed them.', 'left:260px;width:1400px;top:560px;text-align:center;z-index:30;' + big(58, C.gold, 'font-style:italic;')), t + 0.8)
   s.drift = 1.0
   s.fin(D)
 }
 // ---------- 3. the human direction ----------
 {
   const s = new Scene('s03', 0, C.maroon), t = s.start
-  bgVideo(s, 'a6-run', 2.0, 24, 0.13)
-  label(s, 'l1', N.memo.date.toUpperCase() + ' · HIS VOICE MEMO', t + 0.15)
+  bgVideo(s, 'a6-run', 2.0, 24, 0.06)
+  label(s, 'l1', N.memo.date.toUpperCase() + ' · ' + N.team.name.toUpperCase() + '’S VOICE MEMO · WORDS AS SCRIBE HEARD THEM', t + 0.15)
   const c1 = t + 0.6
-  const skip = new Set(['actually', 'out', 'to', 'do'])
-  const w1 = []; memoW[0].words.forEach(w => { if (skip.has(w.w)) { if (w1.at(-1)?.w !== '…') w1.push({ w: '…', t: c1 + w.s }) } else w1.push({ w: w.w, t: c1 + w.s }) })
+  const w1 = memoW[0].words.map(w => ({ w: w.w, t: c1 + w.s }))
   s.words('m1', w1, 'position:absolute;left:120px;top:190px;width:1680px;' + big(100, C.cream))
   cue('memo', memoW[0].from - 0.05, memoW[0].to - memoW[0].from + 0.3, c1 - 0.05, { norm_lufs: -15, fin: 0.04, fout: 0.15, bus: 'voice' })
   img(s, 'wm1', 'w-memo1.png', c1 - 0.3, 'left:120px;top:440px;width:1680px;height:110px;z-index:5')
   playhead(s, 'pm1', 120, 432, 1680, 126, c1, memoW[0].to - memoW[0].from, C.cream)
   const c2 = c1 + (memoW[0].to - memoW[0].from) + 0.6
-  s.words('m2', memoW[1].words.map(w => ({ w: w.w, t: c2 + w.s })), 'position:absolute;left:120px;top:590px;width:1680px;' + big(104, C.gold, 'font-style:italic;'))
+  s.words('m2', [{ w: '…', t: c2 }].concat(memoW[1].words.map(w => ({ w: w.w, t: c2 + w.s }))), 'position:absolute;left:120px;top:590px;width:1680px;' + big(88, C.gold, 'font-style:italic;'))
   cue('memo', memoW[1].from - 0.05, memoW[1].to - memoW[1].from + 0.35, c2 - 0.05, { norm_lufs: -15, fin: 0.04, fout: 0.15, bus: 'voice' })
-  img(s, 'wm2', 'w-memo2.png', c2 - 0.3, 'left:120px;top:830px;width:1680px;height:110px;z-index:5')
-  playhead(s, 'pm2', 120, 822, 1680, 126, c2, memoW[1].to - memoW[1].from, C.gold)
-  const n0 = c2 + (memoW[1].to - memoW[1].from) + 0.9
-  s.clearAt(n0); s.tl('tl.to(["' + ['m1', 'm2', 'wm1', 'wm2'].map(x => s.q(x)).join('","') + '"],{opacity:0,duration:0.25},' + r3(n0 - t) + ');')
+  img(s, 'wm2', 'w-memo2.png', c2 - 0.3, 'left:120px;top:850px;width:1680px;height:110px;z-index:5')
+  playhead(s, 'pm2', 120, 842, 1680, 126, c2, memoW[1].to - memoW[1].from, C.gold)
+  const r0 = c2 + (memoW[1].to - memoW[1].from) + 0.7
+  s.clearAt(r0); s.tl('tl.to(["' + ['m1', 'm2', 'wm1', 'wm2'].map(x => s.q(x)).join('","') + '"],{opacity:0,duration:0.25},' + r3(r0 - t) + ');')
+  // before: the agents' first game
+  s.video('ru', 'runo', 14.0, r0, 7.6, 'z-index:10;transform-origin:50% 30%')
+  s.tl('tl.fromTo("' + s.q('ru') + '",{opacity:0},{opacity:1,duration:0.3},' + r3(r0 - t) + ');tl.fromTo("' + s.q('ru') + '",{scale:1.05},{scale:1.1,duration:7.6,ease:"none"},' + r3(r0 - t) + ');')
+  cue('runo', 14.0, 7.8, r0, { norm_lufs: -18, fin: 0.2, fout: 0.6 })
+  const RU = N.runo
+  s.show(s.text('rb', esc(RU.from_utc + ' to ' + RU.to_utc + ' UTC · the agents’ first game: Runo, a Finnish folk-song game'), 'left:80px;top:700px;width:1760px;padding:16px 26px;background:rgba(18,13,12,.9);z-index:30;' + big(52, C.cream)), r0 + 0.3, { y: 8 })
+  s.show(s.text('rc', esc(RU.show_min + ' minutes · ' + RU.show_calls + ' tool calls · ' + RU.commits + ' commits · their own AI judges: ' + RU.judges_r1.join(' and ')), 'left:80px;top:840px;padding:12px 26px;background:rgba(18,13,12,.9);z-index:30;' + mono(40, C.gold)), r0 + 1.4, { y: 6 })
+  const n0 = r0 + 7.6
+  s.clearAt(n0); s.tl('tl.set("' + s.q('ru') + '",{opacity:0},' + r3(n0 - t) + ');')
   label(s, 'l2', '6 DECEMBER · ' + N.note.sent_utc + ' UTC · HIS MESSAGE TO THE AGENTS', n0 + 0.1)
-  const times = s.type('nt', N.note.text + ' […]', n0 + 0.4, 60, 'position:absolute;left:120px;top:180px;width:1680px;' + big(70, C.cream))
+  const times = s.type('nt', N.note.text.replace('competeing', 'competeing [sic]') + ' […]', n0 + 0.4, 60, 'position:absolute;left:120px;top:180px;width:1680px;' + big(70, C.cream))
   const nEnd = times[times.length - 1]
   s.show(s.text('sic', 'quoted as typed', 'left:120px;top:640px;' + mono(36, '#C9BEAC')), nEnd + 0.1, { y: 4 })
-  const f0 = nEnd + 5.0
-  s.clearAt(f0); s.tl('tl.to("' + s.q('nt') + '",{opacity:0,duration:0.25},' + r3(f0 - t) + ');')
-  label(s, 'l3', 'TWO LINES FROM HIS HACKATHON FRAMEWORK (PLAYBOOK.md)', f0 + 0.1)
-  s.show(s.text('p1', '“easy to explain in one sentence”', 'left:120px;top:230px;' + big(96, C.cream)), f0 + 0.4)
-  s.show(s.text('p2', '“make the hard part visible in the demo”', 'left:120px;top:380px;' + big(96, C.gold, 'font-style:italic;')), f0 + 1.4)
-  s.show(s.text('a', 'The hard part: changing one line of a finished song. Four steps.', 'left:120px;top:640px;width:1680px;' + big(64, C.cream)), f0 + 3.0)
-  s.fin(f0 + 6.6 - t)
+  const a0 = nEnd + 5.0
+  s.clearAt(a0); s.tl('tl.to("' + s.q('nt') + '",{opacity:0,duration:0.25},' + r3(a0 - t) + ');')
+  label(s, 'l3', 'AFTER THE NOTE', a0 + 0.1)
+  s.show(s.text('x1', RU.dropped_utc + ' UTC · Runo dropped.', 'left:120px;top:200px;' + big(84, C.cream)), a0 + 0.3)
+  s.show(s.text('x2', N.ideas.ideators + ' agents wrote ' + N.ideas.ideas + ' new ideas; ' + N.ideas.judges + ' AI judges picked one.', 'left:120px;top:330px;width:1680px;' + big(72, C.cream)), a0 + 1.2)
+  s.show(s.text('x3', N.first_commit.utc.slice(0, 5) + ' UTC · first commit of The Prompter.', 'left:120px;top:470px;' + big(72, C.gold, 'font-style:italic;')), a0 + 2.4)
+  const p0 = a0 + 6.4
+  s.clearAt(p0)
+  label(s, 'l4', 'FROM HIS HACKATHON FRAMEWORK (PLAYBOOK.md)', p0 + 0.1)
+  s.show(s.text('p2', '“make the hard part visible in the demo”', 'left:120px;top:230px;' + big(100, C.gold, 'font-style:italic;')), p0 + 0.3)
+  s.show(s.text('a', 'The hard part here: changing one line of a finished song. Four steps.', 'left:120px;top:420px;width:1680px;' + big(66, C.cream)), p0 + 1.4)
+  s.fin(p0 + 5.4 - t)
 }
 // ---------- 4. step 1: compose once, keep it ----------
 {
   const s = new Scene('s04', 0, C.night), t = s.start
-  bgVideo(s, 'open-a1', 0, 12.4, 0.18)
+  bgVideo(s, 'open-a1', 0, 10.4, 0.08)
   step(s, 1, 'Compose the aria once, and keep it editable.', t + 0.1)
   const js = [
     ['POST /v1/music/detailed', C.gold],
@@ -223,7 +253,7 @@ const takeOf = (shotId, line) => { const j = shot(shotId), f = JSON.parse(j.dump
   js.forEach(([l, c], i) => s.show(s.text('j' + i, esc(l), 'left:120px;top:' + (280 + i * 60) + 'px;white-space:pre;' + mono(38, c)), t + 0.5 + i * 0.1, { y: 6, d: 0.3 }))
   img(s, 'wf', 'w-orig-full.png', t + 0.7, 'left:120px;top:760px;width:1680px;height:150px;z-index:5')
   s.show(s.text('wl', 'Act I: ' + R7.compose.act_s + ' s of new music · words: ' + R7.compose.words + ', public domain', 'left:120px;top:935px;' + mono(36, '#C9BEAC')), t + 0.9, { y: 4 })
-  const a0 = t + 0.3, dur = 11.6
+  const a0 = t + 0.3, dur = 9.8
   const sk0 = 1.6   // the first 1.6 s of the act are near silence
   cue('act1', sk0, dur - sk0 + 0.9, a0, { norm_lufs: -17, fin: 0.15, fout: 0.8 })
   playhead(s, 'ph', 120 + 1680 * sk0 / R7.compose.act_s, 750, 1680 * (dur - sk0) / R7.compose.act_s, 170, a0, dur - sk0)
@@ -233,7 +263,7 @@ const takeOf = (shotId, line) => { const j = shot(shotId), f = JSON.parse(j.dump
 // ---------- 5. step 2: one line again ----------
 {
   const s = new Scene('s05', 0, C.night), t = s.start
-  bgVideo(s, 'open-a1', 12.4, 17.4, 0.12)
+  bgVideo(s, 'open-a1', 12.4, 17.4, 0.07)
   step(s, 2, 'Ask for that one line again, with new words.', t + 0.1)
   const X = (sec) => 120 + sec / R7.compose.act_s * 1680
   const blocks = [[0, 6, 'keep ' + R7.inpaint.keep_a, C.cream, false], [6, 11, 'sing ' + R7.inpaint.sing, C.gold, true], [11, 51, 'keep ' + R7.inpaint.keep_b, C.cream, false]]
@@ -264,56 +294,61 @@ const takeOf = (shotId, line) => { const j = shot(shotId), f = JSON.parse(j.dump
 // ---------- 5b. the test ----------
 {
   const s = new Scene('s05b', 0, C.night), t = s.start
-  bgVideo(s, 'open-a1', 4.0, 9.0, 0.12)
-  s.show(s.text('q', 'Why not sing the whole song again with one line changed? Tested before any music was made, on 30 lines fixed in git:', 'left:120px;top:110px;width:1680px;' + big(58, C.cream)), t + 0.1)
+  bgVideo(s, 'open-a1', 4.0, 9.0, 0.07)
+  s.show(s.text('q', 'Why not sing the whole song again with one line changed? We tested both ways on 30 lines, fixed in git before any music was made.', 'left:120px;top:110px;width:1680px;' + big(58, C.cream)), t + 0.1)
   const col = (x, i, num, lab, at, color) => { s.show(s.text('n' + i, num, 'left:' + x + 'px;top:400px;width:760px;text-align:center;' + big(150, color, 'font-weight:600;')), at, { y: 20 }); s.show(s.text('d' + i, lab, 'left:' + x + 'px;top:600px;width:760px;text-align:center;' + big(48, C.cream)), at + 0.2, { y: 8 }) }
-  col(160, 0, N.baseline.primary, 'closer to the original over all the kept music', t + 1.4, C.gold)
-  col(1000, 1, N.baseline.after, 'closer just after the line', t + 2.4, C.gold)
-  s.show(s.text('dr', 'Just before the line, the re-sung take drifts (' + N.baseline.before_inp + '). Step 4 deals with that.', 'left:120px;top:790px;width:1680px;' + big(52, '#E9DFCC', 'font-style:italic;')), t + 4.2)
-  s.show(s.text('ci', '95% CI of the paired difference [' + N.baseline.primary_ci95.join(', ') + ']', 'left:120px;top:930px;' + mono(36, '#C9BEAC')), t + 4.8, { y: 4 })
+  col(160, 0, N.baseline.primary, 'one line re-sung was closer to the original song', t + 1.4, C.gold)
+  col(1000, 1, N.baseline.after, 'right after the changed line', t + 2.4, C.gold)
+  s.show(s.text('dr', 'But just before the line, singing it all again was closer in ' + N.baseline.before_rr_show + '. Step 4 hides that.', 'left:120px;top:790px;width:1680px;' + big(52, '#E9DFCC', 'font-style:italic;')), t + 3.5)
   s.fin(9.0)
 }
 // ---------- 6. step 3: Scribe listens ----------
 {
   const s = new Scene('s06', 0, C.night), t = s.start
-  bgVideo(s, 'a2-gelato', 0, 17.6, 0.14)
+  bgVideo(s, 'a2-gelato', 0, 17.6, 0.07)
   step(s, 3, 'Let Scribe listen. Keep a take only if it hears ' + R7.gate.rule_pct + '% of the words.', t + 0.1)
   const L = A2.lines[4], tk = L.takes[1]
-  s.show(s.text('ln', esc('the wrong line: “' + tk.it + '” (' + tk.en + ')'), 'left:120px;top:320px;' + mono(40, C.gold)), t + 0.7, { y: 4 })
+  s.show(s.text('ln', esc('“' + tk.it + '” (' + tk.en + ')'), 'left:120px;top:310px;' + mono(50, C.gold)), t + 0.7, { y: 4 })
   const g1 = gate.rows.find(r => r.take.endsWith('k1')), g2 = gate.rows.find(r => r.take.endsWith('k2'))
   const row = (k, y, png, at, heard, pct, verdict, color, src) => {
-    s.show(s.text('tl' + k, 'TAKE ' + (k + 1), 'left:120px;top:' + y + 'px;letter-spacing:0.06em;' + mono(40, C.cream)), at - 0.5, { y: 4 })
+    s.show(s.text('tl' + k, 'TAKE ' + (k + 1) + ' · SCRIBE HEARD', 'left:120px;top:' + y + 'px;letter-spacing:0.06em;' + mono(40, C.cream)), at - 0.5, { y: 4 })
     img(s, 'tw' + k, png, at - 0.5, 'left:120px;top:' + (y + 56) + 'px;width:1680px;height:160px;z-index:5')
     playhead(s, 'tp' + k, 120, y + 50, 1680, 172, at, 5.0, C.cream)
     cue(src, 17.6, 5.0, at, { norm_lufs: -16, fin: 0.03, fout: 0.2 })
-    s.show(s.text('th' + k, esc('Scribe heard: “' + heard + '”'), 'left:120px;top:' + (y + 226) + 'px;' + mono(42, C.cream)), at + 5.1, { y: 4 })
+    s.show(s.text('th' + k, esc('“' + heard + '”'), 'left:120px;top:' + (y + 222) + 'px;' + mono(52, C.cream)), at + 5.1, { y: 4 })
     s.show(s.text('tv' + k, esc(pct + ' · ' + verdict), 'right:120px;top:' + (y + 216) + 'px;text-align:right;' + big(60, color, 'font-weight:600;')), at + 5.3, { y: 6 })
   }
   row(0, 390, 'w-gel1.png', t + 1.8, g1.heard, R7.gate.take1_pct, 'thrown away', '#ff6b6b', 'gel1')
   row(1, 690, 'w-gel2.png', t + 8.2, g2.heard, R7.gate.take2_pct, 'kept', '#9fd9a0', 'gel2')
-  const K = t + 15.6
-  s.clearAt(K); s.tl('tl.to(["' + ['tw0', 'tw1', 'ln'].map(x => s.q(x)).join('","') + '"],{opacity:0,duration:0.25},' + r3(K - t) + ');')
-  s.show(s.text('k', N.takes.show + ' wrong lines are in the game.', 'left:120px;top:470px;width:1680px;' + big(100, C.cream)), K + 0.1)
-  s.fin(K + 3.4 - t)
+  s.fin(15.6)
 }
-// ---------- 7. step 4: the game switches ----------
+// ---------- 7. step 4: hear the drift, then the switch ----------
 {
-  const s = new Scene('s07', 0, C.night), t = s.start
-  const vFrom = 5.6, D = 9.0
-  s.video('v', 'a2-gelato', vFrom, t, D, 'z-index:2;transform-origin:50% 40%')
-  s.tl('tl.fromTo("' + s.q('v') + '",{scale:1.12},{scale:1.18,duration:' + D + ',ease:"none"},0);')
-  cue('a2_gelato', vFrom, D + 0.5, t - 0.3, { norm_lufs: -15, fin: 0.3, fout: 0.6 })
-  s.add('<div style="position:absolute;left:0;top:0;width:1920px;height:330px;background:linear-gradient(180deg,rgba(10,6,6,.88),rgba(10,6,6,0));z-index:20"></div>')
-  label(s, 'sn', '4 / 4', t + 0.1, { top: 60 })
-  s.show(s.text('st', 'Play the original; switch to the wrong take only for the line.', 'left:120px;top:110px;width:1680px;z-index:30;' + big(68, C.cream)), t + 0.2, { y: 12 })
-  s.show(s.text('tg', esc(R7.switch.xf_ms + ' ms crossfade on the line’s downbeat, and back when it ends. The drift before the line is never heard.'), 'left:120px;top:780px;width:1100px;padding:18px 26px;background:rgba(18,13,12,.86);z-index:30;' + big(46, C.cream)), t + 1.4, { y: 6 })
+  const s = new Scene('s07', 0, C.night), t = s.start, S4 = N.step4, PPS = 1680 / (S4.pre_s + S4.line_to_s - S4.line_from_s)
+  step(s, 4, 'Hide the drift: play the original, and switch to the take only for the line.', t + 0.1)
+  const r1 = t + 1.3, r2 = r1 + S4.pre_s + 0.7, d2 = S4.pre_s + S4.line_to_s - S4.line_from_s, X = 120
+  s.show(s.text('o1', 'THE ORIGINAL, ' + S4.pre_s + ' S BEFORE THE LINE', 'left:120px;top:340px;letter-spacing:0.06em;' + mono(40, C.cream)), r1 - 0.5, { y: 4 })
+  img(s, 'ow', 'w-a2orig.png', r1 - 0.5, 'left:' + X + 'px;top:400px;width:' + Math.round(S4.pre_s * PPS) + 'px;height:150px;z-index:5')
+  playhead(s, 'op', X, 394, Math.round(S4.pre_s * PPS), 162, r1, S4.pre_s, C.cream)
+  cue('a2_orig', S4.line_from_s - S4.pre_s, S4.pre_s, r1, { norm_lufs: -16, fin: 0.03, fout: 0.08 })
+  s.show(s.text('o2', 'THE RE-SUNG TAKE ON ITS OWN: THE SAME ' + S4.pre_s + ' S, THEN THE LINE', 'left:120px;top:600px;letter-spacing:0.06em;' + mono(40, C.gold)), r2 - 0.5, { y: 4 })
+  img(s, 'tw', 'w-a2take.png', r2 - 0.5, 'left:' + X + 'px;top:660px;width:1680px;height:150px;z-index:5')
+  playhead(s, 'tp', X, 654, 1680, 162, r2, d2, C.gold)
+  cue('a2_take', S4.line_from_s - S4.pre_s, d2, r2, { norm_lufs: -16, fin: 0.03, fout: 0.15 })
+  s.show(s.text('dn', 'Close, but not the same music.', 'left:120px;top:860px;' + big(60, C.cream, 'font-style:italic;')), r2 + S4.pre_s, { y: 6 })
+  const g0 = r2 + d2 + 0.5, vFrom = 5.6, GD = 8.6
+  s.clearAt(g0); s.tl('tl.to(["' + ['ow', 'op', 'tw', 'tp', 'o1', 'o2', 'dn'].map(x => s.q(x)).join('","') + '"],{opacity:0,duration:0.25},' + r3(g0 - 0.3 - t) + ');')
+  s.video('v', 'a2-gelato', vFrom, g0, GD, 'z-index:2;transform-origin:50% 40%')
+  s.tl('tl.fromTo("' + s.q('v') + '",{opacity:0},{opacity:1,duration:0.3},' + r3(g0 - t) + ');tl.fromTo("' + s.q('v') + '",{scale:1.12},{scale:1.18,duration:' + GD + ',ease:"none"},' + r3(g0 - t) + ');')
+  cue('a2_gelato', vFrom, GD + 0.4, g0 - 0.1, { norm_lufs: -15, fin: 0.1, fout: 0.6 })
+  s.show(s.text('tg', esc('IN THE GAME: the original plays, then a ' + R7.switch.xf_ms + ' ms crossfade into the take on the line’s downbeat, and back when it ends.'), 'left:0;top:820px;width:1920px;padding:22px 120px;box-sizing:border-box;background:rgba(18,13,12,.9);z-index:30;' + big(50, C.cream)), g0 + 0.4, { y: 6 })
   s.drift = 1.0
-  s.fin(D)
+  s.fin(g0 + GD - t)
 }
 // ---------- 8. the conflict: Act III ----------
 {
   const s = new Scene('s08', 0, C.night), t = s.start
-  bgVideo(s, 'a3-nonna', 0.5, 9.6, 0.12)
+  bgVideo(s, 'a3-nonna', 0.5, 9.6, 0.07)
   s.show(s.text('h', 'Then Act III.', 'left:120px;top:100px;' + big(120, C.gold)), t + 0.15)
   s.show(s.text('h2', 'Libiamo: Verdi and Piave, ' + R7.act3.year + '. Public domain.', 'left:124px;top:240px;' + mono(40, C.cream)), t + 0.7, { y: 4 })
   const msg = refusals.rows[0].message
@@ -323,6 +358,7 @@ const takeOf = (shotId, line) => { const j = shot(shotId), f = JSON.parse(j.dump
   const t0 = (u) => { const [h, m, x] = u.split(':').map(Number); return h * 3600 + m * 60 + x }
   const a = t0(rows[0].utc), b = t0(rows[rows.length - 1].utc)
   const ticks = rows.map(r => r3(R0 + (t0(r.utc) - a) / (b - a) * span))
+  s.show(s.text('fr', 'the first 14 of ' + R7.act3.refused + ' refused requests:', 'left:120px;top:448px;' + big(44, '#E9DFCC', 'font-style:italic;')), R0 - 0.4, { y: 4 })
   rows.slice(0, 14).forEach((r, i) => s.show(s.text('r' + i, esc(r.utc + '  ' + r.status + '  ' + r.name), 'left:' + (120 + (i % 2) * 860) + 'px;top:' + (520 + Math.floor(i / 2) * 52) + 'px;white-space:nowrap;' + mono(36, '#ff7b7b')), ticks[i], { y: 0, d: 0.08 }))
   cues.push({ clicks: ticks, gain_db: -19, bus: 'bed' })
   const E = R0 + span + 0.25
@@ -330,7 +366,7 @@ const takeOf = (shotId, line) => { const j = shot(shotId), f = JSON.parse(j.dump
   const F = E + 3.0
   s.clearAt(F)
   s.show(s.text('f', 'The way round: compose the whole act again with the same seed, and only that line changed.', 'left:120px;top:300px;width:1680px;' + big(86, C.cream)), F + 0.1)
-  s.show(s.text('f2', '(A retry of one refused request on 7 Dec was accepted: the filter is not fixed.)', 'left:120px;top:620px;width:1680px;' + mono(36, '#C9BEAC')), F + 1.4, { y: 4 })
+  s.show(s.text('f2', 'A retry of one refused request on 7 Dec was accepted, so the filter is not fixed.', 'left:120px;top:620px;width:1680px;' + big(54, '#E9DFCC', 'font-style:italic;')), F + 1.4, { y: 4 })
   s.fin(F + 5.8 - t)
 }
 // ---------- 8b. the re-render, in the game ----------
@@ -341,17 +377,6 @@ const takeOf = (shotId, line) => { const j = shot(shotId), f = JSON.parse(j.dump
   s.tl('tl.fromTo("' + s.q('v') + '",{scale:1.12},{scale:1.18,duration:' + D + ',ease:"none"},0);')
   cue('a3_nonna', vFrom, D + 0.6, t - 0.2, { norm_lufs: -15, fin: 0.2, fout: 0.6 })
   s.show(s.text('tg', esc(R7.act3.rerender + ' of the ' + R7.act3.of + ' Act III wrong lines are made this way. This one, “that grandma cooks”, was refused first.'), 'left:120px;top:780px;width:1100px;padding:18px 26px;background:rgba(18,13,12,.86);z-index:30;' + big(46, C.cream)), t + 0.6, { y: 6 })
-  s.drift = 1.0
-  s.fin(D)
-}
-// ---------- 9. the night, one card ----------
-{
-  const s = new Scene('s09', 0, '#000'), t = s.start, D = 8.8
-  s.video('v', 'a6-run', 14.0, t, D, 'opacity:0.4')
-  cue('a6_run', 14.0, D + 0.6, t - 0.2, { norm_lufs: -19, fin: 0.2, fout: 0.8 })
-  s.show(s.text('a', 'One night, ' + N.session.show_start + ' to ' + N.session.show_end + ' UTC.', 'left:0;width:1920px;top:250px;text-align:center;' + big(110, C.cream)), t + 0.2)
-  s.show(s.text('b', N.subagents.show + ' subagents · ' + N.tool_calls.show + ' tool calls', 'left:0;width:1920px;top:430px;text-align:center;' + big(76, C.gold)), t + 1.2)
-  s.show(s.text('c', 'The lead agent’s memory filled up ' + N.resets.show + ' times. Each time it read its own notes and went on.', 'left:260px;width:1400px;top:600px;text-align:center;' + big(56, C.cream)), t + 2.4)
   s.drift = 1.0
   s.fin(D)
 }
@@ -387,7 +412,7 @@ const takeOf = (shotId, line) => { const j = shot(shotId), f = JSON.parse(j.dump
   s.show(s.text('t', 'The Prompter', 'left:0;width:1920px;top:190px;text-align:center;' + big(170, C.cream)), t + 0.1, { y: 30 })
   s.show(s.text('u', 'Play it: hk-season-2.fly.dev', 'left:0;width:1920px;top:410px;text-align:center;' + mono(56, C.gold)), t + 0.5, { y: 6 })
   s.show(s.text('b', 'Built by ' + N.team.name + ' with AI agents (Claude).', 'left:0;width:1920px;top:540px;text-align:center;' + big(72, C.cream, 'font-style:italic;')), t + 0.9)
-  s.show(s.text('e', 'Singing: Eleven Music. Listening: ElevenLabs Scribe. Applause and whispers: ElevenLabs Sound Effects.', 'left:260px;width:1400px;top:690px;text-align:center;' + mono(36, '#C9BEAC')), t + 1.3, { y: 4 })
+  s.show(s.text('e', 'Singing and score: Eleven Music. Listening: ElevenLabs Scribe. Applause and whispers: ElevenLabs Sound Effects.', 'left:260px;width:1400px;top:690px;text-align:center;' + mono(36, '#C9BEAC')), t + 1.3, { y: 4 })
   s.show(s.text('m', 'Every number with its source: hk-season-2-bts.fly.dev', 'left:260px;width:1400px;top:840px;text-align:center;' + mono(36, '#C9BEAC')), t + 1.7, { y: 4 })
   cue('sfx_applause', 0, 5.0, t - 0.4, { gain_db: -13, fin: 0.4, fout: 2.0 })
   cue('act1', 39.0, 7.6, t - 0.2, { norm_lufs: -21, fin: 0.5, fout: 2.5 })
@@ -395,7 +420,7 @@ const takeOf = (shotId, line) => { const j = shot(shotId), f = JSON.parse(j.dump
 }
 
 // the score: one Eleven Music instrumental under the whole film from the title on, ducked under every foreground sound
-const S2 = scenes.find(s => s.id === 's02').start
+const S2 = scenes.find(s => s.id === 's01w').start
 cues.push({ src: 'score', from: 0, dur: r3(T - S2), at: S2, norm_lufs: -22, loop: true, fin: 1.0, fout: 2.5 })
 // room tone under everything: no digital silence anywhere
 cue('roomtone', 0, r3(T), 0, { bus: 'bed', norm_lufs: -38, loop: true, fin: 0.5, fout: 1.0 })
