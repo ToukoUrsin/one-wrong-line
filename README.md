@@ -7,14 +7,14 @@ A behind-the-scenes film of how AI agents (Claude), directed by Touko Ursin, bui
 
 ## The film
 
-It opens on four wrong lines captured from the live game (Mozart, Donizetti, Verdi), then the title, Touko Ursin's direction (his voice memo, the agents' first game Runo, the note that made them drop it, and what came after), the four steps below on the real files and sounds, the game's Encore, and Eleven Music refusing Act III, ending on a re-rendered Act III line in the game. About 2:42.
+It opens on four wrong lines captured from the live game (Mozart, Donizetti, Verdi), then the title, Touko Ursin's direction (his voice memo, the agents' first game Runo, the note that made them drop it, and every agent the lead agent started after it, replayed from its session log: `film/data/after_note.json`), the four steps below on the real files and sounds, the game's Encore, and Eleven Music refusing Act III, ending on a re-rendered Act III line in the game. About 2:51.
 
 ## The method, as the film shows it
 
 1. **Compose the aria once, and keep it editable.** `POST /v1/music/detailed` with `model_id: music_v2_5`, a composition plan (a 6,000 ms intro, then one 5,000 ms chunk per line of a public-domain libretto) and `store_for_inpainting: true`.
 2. **Ask for one line again, keep the rest.** A plan of three chunks: the stored song from 0 to 6.0 s, 5.0 s of new words, the stored song from 11.0 to 51.0 s (`plan_w00_t1_k1.json`, the first wrong line of the night, "Dove sono i miei calzini?", answered in 3.7 s).
 3. **Let Scribe listen.** Each take goes through ElevenLabs Scribe; a take is kept only if Scribe hears at least 60% of the wrong line's words. The film plays two takes of "Vorrei un gelato...": take 1 was heard as "povero io un gelo de frisi e" (33%, thrown away), take 2 as "vorrei un gelato e" (100%, kept). 257 of 264 wrong lines are in the game.
-4. **Switch on the beat.** The game plays the original recording and, on a miss, crossfades to the wrong take in 40 ms on the line's downbeat and back when the line ends (`web/game.js` line 67 in the game repo). A re-sung take drifts from the original just before the line (0 of 30 below), and this is why that part of the take is never played. The same test found a cost: at the switch-in, the level step was larger for inpainted takes (1.78 dB mean) than for full re-renders (0.59 dB), so the game loudness-matches each take on the second before the switch (game repo `numbers.json`). The film shows the switch in the game.
+4. **Switch on the beat.** The game plays the original recording and, on a miss, crossfades to the wrong take in 40 ms on the line's downbeat and back when the line ends (`web/game.js` line 67 in the game repo). A re-sung take drifts from the original just before the line (0 of 30 below), and this is why that part of the take is never played. The same test found a cost: at the switch-in, the level step was larger for inpainted takes (1.78 dB mean) than for full re-renders (0.59 dB), so the game loudness-matches each take on the second before the switch (game repo `numbers.json`). The film plays the same 2.5 s before the line from the original (`web/audio/act2/orig.mp3`) and from the raw take (`content-raw/act2/w04_t2_k2.mp3`), then the switch in the game.
 
 ## The measured numbers
 

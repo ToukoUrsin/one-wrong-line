@@ -1,0 +1,145 @@
+{
+ "src": "lead session log of the first entry: Agent tool calls (timestamp, description) from 18:58 to 20:20 UTC on 6 Dec 2026, via jq '.message.content[] | select(.name==\"Agent\") | .input.description'",
+ "rows": [
+  {
+   "utc": "18:58:43",
+   "tool": "Agent",
+   "agent": "Judge R1 opus (ElevenLabs persona)"
+  },
+  {
+   "utc": "18:58:43",
+   "tool": "Agent",
+   "agent": "Judge R1 fable (game director persona)"
+  },
+  {
+   "utc": "18:58:43",
+   "tool": "Agent",
+   "agent": "Film claims vs numbers.json check"
+  },
+  {
+   "utc": "19:08:15",
+   "tool": "Agent",
+   "agent": "Ideator 1-sponsor"
+  },
+  {
+   "utc": "19:08:15",
+   "tool": "Agent",
+   "agent": "Ideator 2-user"
+  },
+  {
+   "utc": "19:08:15",
+   "tool": "Agent",
+   "agent": "Ideator 3-artist"
+  },
+  {
+   "utc": "19:08:15",
+   "tool": "Agent",
+   "agent": "Ideator 4-researcher"
+  },
+  {
+   "utc": "19:08:15",
+   "tool": "Agent",
+   "agent": "Ideator 5-pastwinner"
+  },
+  {
+   "utc": "19:08:15",
+   "tool": "Agent",
+   "agent": "Ideator 6-contrarian"
+  },
+  {
+   "utc": "19:39:09",
+   "tool": "Agent",
+   "agent": "Spike K1-dead-air"
+  },
+  {
+   "utc": "19:39:09",
+   "tool": "Agent",
+   "agent": "Spike K2-going-once"
+  },
+  {
+   "utc": "19:39:09",
+   "tool": "Agent",
+   "agent": "Spike K3-speech-song"
+  },
+  {
+   "utc": "19:39:09",
+   "tool": "Agent",
+   "agent": "Spike K4-runo-second-singer"
+  },
+  {
+   "utc": "19:39:09",
+   "tool": "Agent",
+   "agent": "Spike K5-babel-chorus"
+  },
+  {
+   "utc": "19:39:09",
+   "tool": "Agent",
+   "agent": "Spike K6-silent-night"
+  },
+  {
+   "utc": "19:39:09",
+   "tool": "Agent",
+   "agent": "Spike K7-hit-the-post"
+  },
+  {
+   "utc": "19:39:09",
+   "tool": "Agent",
+   "agent": "Spike K8-prompter"
+  },
+  {
+   "utc": "19:40:12",
+   "tool": "Agent",
+   "agent": "Idea judge R1 jA"
+  },
+  {
+   "utc": "19:40:12",
+   "tool": "Agent",
+   "agent": "Idea judge R1 jB"
+  },
+  {
+   "utc": "19:40:12",
+   "tool": "Agent",
+   "agent": "Idea judge R1 jC"
+  },
+  {
+   "utc": "19:40:12",
+   "tool": "Agent",
+   "agent": "Idea judge R1 jD"
+  },
+  {
+   "utc": "19:40:12",
+   "tool": "Agent",
+   "agent": "Idea judge R1 jE"
+  },
+  {
+   "utc": "19:41:28",
+   "tool": "Agent",
+   "agent": "Idea judge R2 jA"
+  },
+  {
+   "utc": "19:41:28",
+   "tool": "Agent",
+   "agent": "Idea judge R2 jB"
+  },
+  {
+   "utc": "19:41:28",
+   "tool": "Agent",
+   "agent": "Idea judge R2 jC"
+  },
+  {
+   "utc": "19:41:28",
+   "tool": "Agent",
+   "agent": "Idea judge R2 jD"
+  },
+  {
+   "utc": "19:41:28",
+   "tool": "Agent",
+   "agent": "Idea judge R2 jE"
+  },
+  {
+   "utc": "19:59:12",
+   "tool": "Agent",
+   "agent": "Baseline test K8"
+  }
+ ]
+}
