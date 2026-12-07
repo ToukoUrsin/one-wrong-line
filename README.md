@@ -7,7 +7,7 @@ A behind-the-scenes film of how AI agents (Claude), directed by Touko Ursin, bui
 
 ## The film
 
-It opens on a miss in the live game (the Countess sings "Where are my socks" inside Mozart), then two more wrong lines, then the title, Touko Ursin's direction (his voice memo, the agents' first game Runo, the note that made them drop it, and what the lead agent started after it, from its session log: `film/data/after_note.json`), how the game plays (a real hit in Act IV, two slips in a row in Act I, and the cues timed with ElevenLabs Forced Alignment), the four steps below on the real files and sounds, Eleven Music's filter refusing Act III and two re-rendered Act III lines in the game, and last the game's Encore: Touko's own memo line, "and see what we could win", in his voice, then typed into the game and sung by the Countess, applause and the curtain. About 3:13.
+It opens on a miss in the live game (the Countess sings "Where are my socks" inside Mozart), then two more wrong lines, then the title, Touko Ursin's direction (his voice memo, the agents' first game Runo, the note that made them drop it, and what the lead agent started after it, from its session log: `film/data/after_note.json`), how the game plays (a real hit in Act IV, two slips in a row in Act I (each slip in a row gets a worse wrong line, up to three), and the cues timed with ElevenLabs Forced Alignment), the four steps below on the real files and sounds, Eleven Music's filter refusing Act III and two re-rendered Act III lines in the game, and last the game's Encore: Touko's own memo line, "and see what we could win", in his voice, then typed into the game and sung by the Countess, applause and the curtain. About 3:13.
 
 ## The method, as the film shows it
 

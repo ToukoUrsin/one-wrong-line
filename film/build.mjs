@@ -200,7 +200,7 @@ const takeOf = (shotId, line) => { const j = shot(shotId), f = JSON.parse(j.dump
   s.show(s.text('rc', esc('their own AI judges: ' + RU.judges_r1.join(' and ') + ' of 10'), 'left:120px;top:850px;padding:12px 26px;background:rgba(18,13,12,.92);z-index:30;' + big(54, C.gold, 'font-style:italic;')), r0 + 5.6, { y: 6 })
   const n0 = r0 + RD
   s.clearAt(n0); s.tl('tl.set("' + s.q('ru') + '",{opacity:0},' + r3(n0 - t) + ');')
-  label(s, 'l2', '6 DECEMBER · ' + N.note.sent_utc + ' UTC · HIS MESSAGE TO THE AGENTS, AS TYPED', n0 + 0.1)
+  label(s, 'l2', '6 DECEMBER · ' + N.note.sent_utc + ' UTC · FROM HIS MESSAGE TO THE AGENTS, AS TYPED', n0 + 0.1)
   const times = s.type('nt', N.note.text.replace('competeing', 'competeing [sic]') + ' […]', n0 + 0.4, 95, 'position:absolute;left:120px;top:200px;width:1680px;' + big(76, C.cream))
   const nEnd = times[times.length - 1]
   cues.push({ clicks: times.filter((_, i) => i % 2 === 0), gain_db: -27, bus: 'bed' })
@@ -236,6 +236,7 @@ const takeOf = (shotId, line) => { const j = shot(shotId), f = JSON.parse(j.dump
   s.add('<div id="s03p-cb" class="k" style="left:0;top:0;width:1920px;height:1080px;background:rgba(18,13,12,.6);z-index:5"></div>')
   s.tl('tl.set("#s03p-cb",{opacity:1},' + r3(t2 - t) + ');')
   s.show(s.text('fa', 'Every cue is timed from the recording itself, with ElevenLabs Forced Alignment.', 'left:120px;top:300px;width:1680px;z-index:31;' + big(84, C.cream)), t2 + 0.2)
+  s.show(s.text('fn', DS.fa_lines + ' of ' + DS.onsets + ' line cues from Forced Alignment, ' + DS.scribe_lines + ' from Scribe', 'left:120px;top:700px;z-index:31;' + mono(40, '#C9BEAC')), t2 + 1.3, { y: 4 })
   s.show(s.text('fm', 'Maestro level: ' + DS.maestro_cues + ' syllable cues · timing windows ' + DS.windows, 'left:120px;top:620px;z-index:31;' + mono(40, C.gold)), t2 + 1.0, { y: 4 })
   s.drift = 1.0
   s.fin(t2 + DC - t)
@@ -305,10 +306,11 @@ const takeOf = (shotId, line) => { const j = shot(shotId), f = JSON.parse(j.dump
   const vt = vo('test', t + 0.2)
   s.show(s.text('q', 'Change one line, or sing the whole song again?', 'left:120px;top:130px;width:1680px;' + big(76, C.cream)), t + 0.1)
   s.show(s.text('q2', '30 lines, fixed in git before any music was made', 'left:120px;top:250px;' + mono(40, '#C9BEAC')), t + 1.0, { y: 4 })
-  s.video('tm', 'term-prereg', 0, t + 1.2, 3.3, 'left:120px;top:330px;width:1680px;height:300px;object-fit:cover;object-position:0 0;z-index:3')
-  s.tl('tl.fromTo("' + s.q('tm') + '",{opacity:0},{opacity:1,duration:0.2},1.2);tl.to("' + s.q('tm') + '",{opacity:0,duration:0.2},4.3);')
+  s.still('tm', 'term-prereg.jpg', t + 1.2, 'left:120px;top:330px;width:1680px;height:300px;object-fit:cover;object-position:0 0;z-index:3')
+  s.tl('tl.to("' + s.q('tm') + '",{opacity:0,duration:0.2},4.3);')
   s.show(s.text('n', N.baseline.primary, 'left:0;width:1920px;top:380px;text-align:center;' + big(220, C.gold, 'font-weight:600;')), t + 4.6, { y: 20 })
   s.show(s.text('d', 'changing one line was closer to the original', 'left:0;width:1920px;top:660px;text-align:center;' + big(60, C.cream)), t + 5.0, { y: 8 })
+  s.show(s.text('d2', 'measured: log-mel correlation of the kept music with the original song', 'left:0;width:1920px;top:770px;text-align:center;' + mono(34, '#C9BEAC')), t + 5.4, { y: 4 })
   s.fin(Math.max(vt + 1.6, 8.8))
 }
 // ---------- 6. step 3: Scribe listens ----------
@@ -375,7 +377,7 @@ const takeOf = (shotId, line) => { const j = shot(shotId), f = JSON.parse(j.dump
   cues.push({ clicks: ticks, gain_db: -19, bus: 'bed' })
   const E = R0 + span + 0.25
   s.show(s.text('c', R7.act3.refused + ' requests refused, ' + R7.act3.first_utc + ' to ' + R7.act3.last_utc + ' UTC', 'left:120px;top:880px;' + big(66, C.cream)), E, { y: 8 })
-  s.show(s.text('c2', 'the words are Piave’s, public domain; the music is new · one retry on ' + N.act3_retry.date + ' was accepted', 'left:120px;top:975px;' + mono(34, '#C9BEAC')), E + 0.4, { y: 4 })
+  s.show(s.text('c2', 'words: Piave, public domain · music: new · a retry on ' + N.act3_retry.date + ' was accepted', 'left:120px;top:975px;width:1680px;' + mono(34, '#C9BEAC')), E + 0.4, { y: 4 })
   const F = E + 3.2
   s.clearAt(F)
   s.show(s.text('f', 'So the agents rendered that act again in full: the same seed, the new line.', 'left:120px;top:340px;width:1680px;' + big(90, C.cream)), F + 0.1)
