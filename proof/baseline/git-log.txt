@@ -1,0 +1,3 @@
+dc54756fb4271c0d5bdaeb1e63c338efb13d1031 2026-12-06T19:59:00+00:00 Baseline results
+48249807bf43cbd4fb3226da4cc3b3531e9f8175 2026-12-06T19:55:34+00:00 Rename select.py (shadowed stdlib select)
+d60db081178592747d20d93eb6ddd087a25e65a9 2026-12-06T19:48:43+00:00 Pre-registered cases (seed 20261206) before any generation

@@ -10,16 +10,16 @@ const VIDEO = process.env.VIDEO_URL || ''
 const rows = [
   ['Memory resets of the lead agent in one night', N.resets.show + ' (' + N.resets.lives + ' lives), ' + N.session.show_start + '–' + N.session.show_end + ' UTC', N.resets.src],
   ['Tokens at each reset / kept after it', N.resets.show_trigger + ' / ' + N.resets.show_kept, 'compact_boundary rows (preTokens ' + N.resets.at_tokens_min + '–' + N.resets.at_tokens_max + ', postTokens ' + N.resets.kept_tokens_min + '–' + N.resets.kept_tokens_max + ')'],
-  ['Lead agent tool calls', N.tool_calls.show + ' in ' + N.tool_calls.minutes + ' min', N.tool_calls.src],
+  ['Lead agent tool calls', N.tool_calls.show + ' in ' + N.tool_calls.minutes + ' min', 'film/data/timeline.json: rows that are not Poll waits'],
   ['Subagents started by the lead', N.subagents.show, N.subagents.src],
-  ['RUNO (lives 1–5)', N.runo.show_calls + ' tool calls in ' + N.runo.show_min + ' min; judges ' + N.runo.judges_r1.join(' and ') + '; dropped ' + N.runo.dropped_utc, N.runo.src],
+  ['RUNO (lives 1–5)', N.runo.show_calls + ' tool calls in ' + N.runo.show_min + ' min; judges ' + N.runo.judges_r1.join(' and ') + '; dropped ' + N.runo.dropped_utc, 'film/data/timeline.json rows 16:58:06–18:44:58; judges: rounds.jsonl round 1'],
   ['The 18:52 note', N.note.words + ' words, typed ' + N.note.sent_utc + ', reached the lead ' + N.note.arrived_utc + ' (' + N.note.relay + '), acted on ' + N.note.react_s + ' s later', N.note.src],
   ['Ideas', N.ideas.ideas + ' ideas from ' + N.ideas.ideators + ' ideators, ' + N.ideas.spikes + ' spikes, ' + N.ideas.judges + ' judges', N.ideas.src],
-  ['The one test before building', N.baseline.show + ' (log-mel ' + N.baseline.after_with + ' vs ' + N.baseline.after_without + '; before the changed line the re-render was closer in ' + N.baseline.before_rr + ')', N.baseline.src],
+  ['The one test before building', N.baseline.show + ' (log-mel ' + N.baseline.after_with + ' vs ' + N.baseline.after_without + '; before the changed line the re-render was closer in ' + N.baseline.before_rr + ')', 'proof/baseline in the repo: cases.jsonl (blob 53de8f99, committed d60db08 19:48:43 UTC), results dc54756 19:59:00'],
   ['First wrong line', '“' + N.socks.it + '” (' + N.socks.en + '), ' + N.socks.call_utc + ', ' + N.socks.secs + ' s', N.socks.src],
   ['First commit of the game', N.first_commit.sha + ' ' + N.first_commit.utc + ' UTC', N.first_commit.src],
   ['Wrong-line takes kept', N.takes.show + ': ' + N.takes.rule, N.takes.src],
-  ['Life 15', 'woke ' + N.life15.wake + '; its transcript (' + N.life15.file_mb + ' MB) was over the ' + N.life15.limit_mb + ' MB read limit; found the deploy command with rg at ' + N.life15.found + '; deployed at ' + N.life15.deploy, N.life15.src],
+  ['Life 15', 'woke ' + N.life15.wake + '; its transcript (' + N.life15.file_mb + ' MB) was over the ' + N.life15.limit_mb + ' MB read limit; found the deploy command with rg at ' + N.life15.found + '; deployed at ' + N.life15.deploy, 'film/data/life15.json (session log rows 00:52:12–00:54:10)'],
   ['What it did not fix', 'Act I music blob ' + N.sound.blob + ' in all ' + N.sound.tags + ' tags; Sound score ' + N.sound.scores.join(', '), N.sound.src],
   ['Encore, three live tries', N.encore.tries.map(t => t.utc + ' heard “' + t.heard + '” (' + t.sung_s + ' s)').join('; '), N.encore.src],
 ]
@@ -41,7 +41,7 @@ h2{font-size:30px;font-weight:500;margin:44px 0 8px}
 </style></head><body><main>
 <h1>Fifteen Lives</h1>
 <p class="sub">The making of The Prompter: built in one night by AI agents (Claude), run by one person.</p>
-<video controls preload="metadata" playsinline src="${VIDEO || 'film.mp4'}"></video>
+<video controls preload="metadata" playsinline poster="poster.jpg" src="${VIDEO || 'film.mp4'}"></video>
 <p class="links">Download the film: <a href="film.mp4" download>film.mp4</a> · Play the game: <a href="https://hk-season-2.fly.dev">hk-season-2.fly.dev</a></p>
 <p>The Prompter is a browser game about an opera singer who forgets her lines: you whisper each line to her one beat early, and when you miss, Eleven Music re-sings that one line into the real song with something else. On 6 December 2026 a lead agent (Claude) built it in one night. Its memory filled up ${N.resets.show} times; each time it wrote itself a summary and carried on from that note. This film tells that night from the agents' own logs, files and audio.</p>
 <h2>Every number, with its source</h2>

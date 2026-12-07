@@ -99,7 +99,7 @@ class Scene {
 const cue = (src, from, dur, at, o = {}) => cues.push({ src, from: r3(from), dur: r3(dur), at: r3(at), ...o })
 const big = (size = 100, color = C.ink, extra = '') => 'font:400 ' + size + 'px/1.08 Garamond;color:' + color + ';' + extra
 const mono = (size = 34, color = C.muted, extra = '') => 'font:400 ' + size + 'px/1.35 \'Plex Mono\',monospace;color:' + color + ';' + extra
-const band = (top, h, color = 'rgba(242,234,219,0.94)') => '<div style="position:absolute;left:0;top:' + top + 'px;width:1920px;height:' + h + 'px;background:' + color + '"></div>'
+const band = (top, h, color = '#F2EADB') => '<div style="position:absolute;left:0;top:' + top + 'px;width:1920px;height:' + h + 'px;background:' + color + '"></div>'
 
 // ---------- 1. open: the game itself (0-14) ----------
 {
@@ -179,7 +179,7 @@ const band = (top, h, color = 'rgba(242,234,219,0.94)') => '<div style="position
   s.show(s.text('x1', 'Its memory was full. It wrote a summary for its next self, kept about ' + N.resets.show_kept.replace('about ', '') + ', and carried on from the note.', 'left:120px;top:80px;width:1680px;z-index:30;' + big(82)), 46.4)
   s.show(s.text('x2', '<span style="color:' + C.burg + '">LIFE 2 · 16:54 · its note says:</span><br>“' + esc('Continue per the brief: write W/requirements.md, then W/ideas.md (40+ angles…)') + '”', 'left:120px;top:430px;width:1680px;z-index:30;' + mono(32, C.ink)), 47.4, { y: 10 })
   s.show(s.text('x3', 'That night it happened ' + N.resets.show + ' times.', 'left:120px;top:740px;width:1680px;z-index:30;' + big(120, C.burg)), 49.6)
-  cue('sung2', 4.0, 18.0, 34.0, { norm_lufs: -17, fin: 0.2, fout: 1.2 })
+  cue('sung2', 4.0, 17.0, 34.0, { norm_lufs: -17, fin: 0.2, fout: 1.2 })
 }
 // ---------- 5. RUNO, lives 2-5 (52-66) ----------
 {
@@ -223,7 +223,7 @@ cues.push({ clicks: clickTimes.filter((_, i) => N.note.text[i] !== ' '), gain_db
   const px = pc * 384 + 120, py = pr * 33 + 16
   s.tl('tl.fromTo("#s07-wall",{scale:1.9,x:-200,y:-120},{scale:1,x:0,y:35,duration:5.5,ease:"power2.inOut"},0);')
   s.tl('tl.to("#s07-wall",{scale:2.6,x:' + (960 - px * 2.6).toFixed(0) + ',y:' + (520 - py * 2.6).toFixed(0) + ',duration:1.6,ease:"power3.inOut"},' + r3(93.4 - 84) + ');')
-  s.add(band(0, 100, 'rgba(242,234,219,.96)'))
+  s.add(band(0, 100))
   s.show(s.text('lb', N.ideas.ideators + ' ideators · ' + N.ideas.ideas + ' ideas · ' + N.ideas.spikes + ' spikes · ' + N.ideas.judges + ' judges', 'left:120px;top:26px;' + mono(38, C.burg)), 84.2, { y: 6 })
   s.surtitle('su', 'One hundred fifty ideas, one survived', '', 89.24, 93.34)
   cue('ideas', 16.0, 12.0, 84.0, { norm_lufs: -17, fin: 0.3, fout: 1.0 })
@@ -358,8 +358,8 @@ cues.push({ clicks: clickTimes.filter((_, i) => N.note.text[i] !== ' '), gain_db
   ;[[tries[0], at1, 'enc_a'], [tries[1], at2, 'enc_be']].forEach(([t, at, src], i) => {
     const y = 430 + i * 190
     s.show(s.text('r' + i, t.utc + ' · “' + t.text + '” → Scribe heard: “' + t.heard + '”', 'left:120px;top:' + y + 'px;width:1700px;' + mono(36, C.ink)), at, { y: 6 })
-    s.show(s.text('x' + i, 'sung in ' + t.sung_s + ' s · not quite', 'left:120px;top:' + (y + 60) + 'px;' + mono(30, C.burg)), at + 3.0, { y: 4 })
-    s.surtitle('su' + i, t.text, '', at + (ON - CF), at + (ON - CF) + 3.6)
+    s.show(s.text('x' + i, 'sung in ' + t.sung_s + ' s · Scribe read back other words, so again', 'left:120px;top:' + (y + 60) + 'px;' + mono(30, C.burg)), at + 3.0, { y: 4 })
+    s.surtitle('su' + i, t.heard.replace(/\.$/, ''), '', at + (ON - CF), at + (ON - CF) + 3.6)
     cue(src, CF, 5.4, at, { norm_lufs: -17, fin: 0.1, fout: 0.4 })
   })
   // third try: the live capture
