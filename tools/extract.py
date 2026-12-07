@@ -51,5 +51,5 @@ for a, b in ((46.98, 52.30), (61.96, 64.38)):
 json.dump(clips, open(f'{OUT}/memo_words.json', 'w'), ensure_ascii=False)
 # resets
 rt = json.load(open(RT))
-json.dump([{'n': r['n'], 'life': r['n'] + 1, 'ts': r['ts'][11:19], 'pre': r['preTokens'], 'post': r['postTokens'], 'work': clean(r['current_work'], 160), 'next': clean(r['next_step'], 160)} for r in rt], open(f'{OUT}/resets.json', 'w'), ensure_ascii=False)
+json.dump([{'n': r['n'], 'life': r['n'], 'ts': r['ts'][11:19], 'pre': r['preTokens'], 'post': r['postTokens'], 'work': clean(r['current_work'], 160), 'next': clean(r['next_step'], 160)} for r in rt], open(f'{OUT}/resets.json', 'w'), ensure_ascii=False)
 print(len(log), len(ideas), len(takes), [len(c['words']) for c in clips], len(rt))

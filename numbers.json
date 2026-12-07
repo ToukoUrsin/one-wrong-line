@@ -90,10 +90,10 @@
  },
  "quiet": {
   "minutes": 18,
-  "calls": 6,
+  "calls": 11,
   "from": "19:41",
   "to": "19:59",
-  "src": "phases.json baseline phase 19:41:56-19:59:43, 17.8 min, 6 lead tool calls"
+  "src": "film/data/timeline.json: 11 lead tool calls (not counting Poll) between 19:41:56 and 19:59:43 UTC, 17.8 min"
  },
  "baseline": {
   "wins": 27,
@@ -286,8 +286,50 @@
  },
  "lives_montage_src": "reset times from resets.json n=7..13",
  "film_ai": {
-  "narration": "ElevenLabs text-to-speech (voice Brian, eleven_multilingual_v2), script written by the agent (Claude)",
-  "sung": "Eleven Music (inpainting into the game's Act I) for \"I forgot it all, so I read my notes\"",
+  "score": "Eleven Music: the instrumental take of the game's Act I (night's file orig_3101_instrumental.mp3) under the direction and step scenes",
+  "applause": "the game's own applause sound (ElevenLabs sound effects)",
   "roomtone": "ElevenLabs sound effects"
+ },
+ "recipe": {
+  "compose": {
+   "endpoint": "POST /v1/music/detailed",
+   "model": "music_v2_5",
+   "intro_ms": 6000,
+   "line_ms": 5000,
+   "lines": 8,
+   "act_s": 51,
+   "words": "Lorenzo Da Ponte, 1786",
+   "src": "game content-raw/act1/plan_orig_3102.json (the game's Act I), request body in game tools/gen.py compose()"
+  },
+  "inpaint": {
+   "keep_a": "0–6.0 s",
+   "sing": "5.0 s",
+   "keep_b": "11.0–51.0 s",
+   "src": "content-raw/act1/plan_w00_t1_k1.json"
+  },
+  "gate": {
+   "rule_pct": 60,
+   "take1_pct": "33%",
+   "take2_pct": "100%",
+   "take1_heard": "povero io un gelo de frisi e",
+   "take2_heard": "vorrei un gelato e",
+   "src": "film/data/gate_example.json (content-raw/act2/wrong_scores.json, w04_t2_k1 recall 0.33, w04_t2_k2 recall 1.0)"
+  },
+  "switch": {
+   "xf_ms": 40,
+   "code": "const UP = CURVE(true), DOWN = CURVE(false), XF = 0.04;",
+   "src": "game web/game.js line 67; scheduleWrong() switches on max(line start, now + 40 ms)"
+  },
+  "act3": {
+   "refused": 54,
+   "first_utc": "20:10:04",
+   "last_utc": "20:13:00",
+   "reason": "copyrighted_material_detected",
+   "rerender": 38,
+   "of": 46,
+   "year": 1853,
+   "src": "film/data/act3_calls.json (status-400 rows of content-raw/calls.jsonl), film/data/act3_refusals.json (response bodies), film/data/takes.json (act 3: 38 rerender of 46 kept)",
+   "status": 400
+  }
  }
 }

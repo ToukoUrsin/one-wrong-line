@@ -1,0 +1,275 @@
+{
+  "src": "content-raw/calls.jsonl, every Eleven Music call of the night; these are the status-400 rows (all from the Act III wrong-line run)",
+  "rows": [
+    {
+      "utc": "20:10:04",
+      "name": "w01_t2_k1",
+      "status": 400
+    },
+    {
+      "utc": "20:10:11",
+      "name": "w02_t1_k1",
+      "status": 400
+    },
+    {
+      "utc": "20:10:13",
+      "name": "w02_t2_k1",
+      "status": 400
+    },
+    {
+      "utc": "20:10:45",
+      "name": "w04_t1_k1",
+      "status": 400
+    },
+    {
+      "utc": "20:10:52",
+      "name": "w05_t2_k1",
+      "status": 400
+    },
+    {
+      "utc": "20:10:53",
+      "name": "w06_t1_k1",
+      "status": 400
+    },
+    {
+      "utc": "20:10:59",
+      "name": "w06_t3_k1",
+      "status": 400
+    },
+    {
+      "utc": "20:11:12",
+      "name": "w07_t3_k1",
+      "status": 400
+    },
+    {
+      "utc": "20:11:14",
+      "name": "w08_t1_k1",
+      "status": 400
+    },
+    {
+      "utc": "20:11:15",
+      "name": "w08_t2_k1",
+      "status": 400
+    },
+    {
+      "utc": "20:11:16",
+      "name": "w08_t3_k1",
+      "status": 400
+    },
+    {
+      "utc": "20:11:17",
+      "name": "w09_t1_k1",
+      "status": 400
+    },
+    {
+      "utc": "20:11:19",
+      "name": "w09_t3_k1",
+      "status": 400
+    },
+    {
+      "utc": "20:11:21",
+      "name": "w10_t1_k1",
+      "status": 400
+    },
+    {
+      "utc": "20:11:24",
+      "name": "w10_t2_k1",
+      "status": 400
+    },
+    {
+      "utc": "20:11:25",
+      "name": "w13_t1_k1",
+      "status": 400
+    },
+    {
+      "utc": "20:11:26",
+      "name": "w10_t3_k1",
+      "status": 400
+    },
+    {
+      "utc": "20:11:26",
+      "name": "w11_t1_k1",
+      "status": 400
+    },
+    {
+      "utc": "20:11:27",
+      "name": "w01_t1_k1",
+      "status": 400
+    },
+    {
+      "utc": "20:11:28",
+      "name": "w11_t2_k1",
+      "status": 400
+    },
+    {
+      "utc": "20:11:29",
+      "name": "w12_t1_k1",
+      "status": 400
+    },
+    {
+      "utc": "20:11:30",
+      "name": "w12_t2_k1",
+      "status": 400
+    },
+    {
+      "utc": "20:11:31",
+      "name": "w12_t3_k1",
+      "status": 400
+    },
+    {
+      "utc": "20:11:32",
+      "name": "w13_t1_k1",
+      "status": 400
+    },
+    {
+      "utc": "20:11:33",
+      "name": "w13_t2_k1",
+      "status": 400
+    },
+    {
+      "utc": "20:11:35",
+      "name": "w13_t3_k1",
+      "status": 400
+    },
+    {
+      "utc": "20:11:35",
+      "name": "w14_t1_k1",
+      "status": 400
+    },
+    {
+      "utc": "20:11:37",
+      "name": "w14_t2_k1",
+      "status": 400
+    },
+    {
+      "utc": "20:11:38",
+      "name": "w14_t3_k1",
+      "status": 400
+    },
+    {
+      "utc": "20:11:38",
+      "name": "w11_t3_k1",
+      "status": 400
+    },
+    {
+      "utc": "20:12:40",
+      "name": "w01_t2_k1",
+      "status": 400
+    },
+    {
+      "utc": "20:12:40",
+      "name": "w02_t2_k1",
+      "status": 400
+    },
+    {
+      "utc": "20:12:46",
+      "name": "w06_t1_k1",
+      "status": 400
+    },
+    {
+      "utc": "20:12:47",
+      "name": "w06_t3_k1",
+      "status": 400
+    },
+    {
+      "utc": "20:12:49",
+      "name": "w08_t1_k1",
+      "status": 400
+    },
+    {
+      "utc": "20:12:49",
+      "name": "w08_t2_k1",
+      "status": 400
+    },
+    {
+      "utc": "20:12:51",
+      "name": "w09_t1_k1",
+      "status": 400
+    },
+    {
+      "utc": "20:12:51",
+      "name": "w08_t3_k1",
+      "status": 400
+    },
+    {
+      "utc": "20:12:51",
+      "name": "w09_t3_k1",
+      "status": 400
+    },
+    {
+      "utc": "20:12:53",
+      "name": "w10_t2_k1",
+      "status": 400
+    },
+    {
+      "utc": "20:12:53",
+      "name": "w10_t1_k1",
+      "status": 400
+    },
+    {
+      "utc": "20:12:54",
+      "name": "w10_t3_k1",
+      "status": 400
+    },
+    {
+      "utc": "20:12:55",
+      "name": "w11_t1_k1",
+      "status": 400
+    },
+    {
+      "utc": "20:12:55",
+      "name": "w11_t2_k1",
+      "status": 400
+    },
+    {
+      "utc": "20:12:56",
+      "name": "w11_t3_k1",
+      "status": 400
+    },
+    {
+      "utc": "20:12:56",
+      "name": "w12_t1_k1",
+      "status": 400
+    },
+    {
+      "utc": "20:12:57",
+      "name": "w12_t2_k1",
+      "status": 400
+    },
+    {
+      "utc": "20:12:57",
+      "name": "w12_t3_k1",
+      "status": 400
+    },
+    {
+      "utc": "20:12:58",
+      "name": "w13_t1_k1",
+      "status": 400
+    },
+    {
+      "utc": "20:12:58",
+      "name": "w13_t2_k1",
+      "status": 400
+    },
+    {
+      "utc": "20:12:59",
+      "name": "w14_t1_k1",
+      "status": 400
+    },
+    {
+      "utc": "20:12:59",
+      "name": "w13_t3_k1",
+      "status": 400
+    },
+    {
+      "utc": "20:13:00",
+      "name": "w14_t2_k1",
+      "status": 400
+    },
+    {
+      "utc": "20:13:00",
+      "name": "w14_t3_k1",
+      "status": 400
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "src": "content-raw/act2/wrong_scores.json (Scribe on each take of the wrong line, line 5 of Act II, tier 2)",
+  "rows": [
+    {
+      "take": "w04_t2_k1",
+      "wrong": "Vorrei un gelato...",
+      "heard": "povero io un gelo de frisi e",
+      "recall_wrong": 0.33
+    },
+    {
+      "take": "w04_t2_k2",
+      "wrong": "Vorrei un gelato...",
+      "heard": "vorrei un gelato e",
+      "recall_wrong": 1.0
+    },
+    {
+      "take": "w04_t2_k3",
+      "wrong": "Vorrei un gelato...",
+      "heard": "non c e luogo di mi",
+      "recall_wrong": 0.0
+    },
+    {
+      "take": "w04_t2_k4",
+      "wrong": "Vorrei un gelato...",
+      "heard": "vorrei un gelato dolce mi",
+      "recall_wrong": 1.0
+    },
+    {
+      "take": "w04_t2_k5",
+      "wrong": "Vorrei un gelato...",
+      "heard": "vorrei un gelato mi",
+      "recall_wrong": 1.0
+    }
+  ]
+}

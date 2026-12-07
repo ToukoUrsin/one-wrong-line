@@ -26,6 +26,7 @@ for (const raw of shown) {
     const ctx = s.slice(Math.max(0, m.index - 6), m.index)
     if (/(life|lives) ?$|(to|–) ?$/i.test(ctx) && +tok <= lives) continue
     if (/v$/.test(ctx) || /^\d+\.\d+\.\d+$/.test(tok)) continue
+    if (/[A-Za-z_]$/.test(ctx)) continue          // part of an identifier such as w05_t2_k1 (shown verbatim from film/data)
     if (vals.some(v => v.includes(tok))) continue
     bad.push(tok + '  in: ' + s.slice(0, 90))
   }

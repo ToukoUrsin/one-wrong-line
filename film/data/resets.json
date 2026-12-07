@@ -1,1 +1,137 @@
-[{"n":1,"life":2,"ts":"16:54:25","pre":245619,"post":25673,"work":"I was in stage 1→2: novelty searches for the candidate ideas had just come back: - Kalevala rhythm games exist (Riita, Kilpalaulanta, Kantelemania, Runo). - No …","next":"Continue per the brief: write W/requirements.md from the gathered verbatim quotes, then W/ideas.md (40+ angles, strikes, 5 kept with crazy moments and the close…"},{"n":2,"life":3,"ts":"17:23:13","pre":245190,"post":27907,"work":"I was debugging the live archive generation failure (\"alignment length 402 != 387\"): - Added `matchChars` to lib/runo.mjs. - Made server.mjs write align.json be…","next":"- Free port 8791 (kill the old node server process, or use another port such as 8792). - Restart the local server with keys and POST /api/sing for skvr06102950.…"},{"n":3,"life":4,"ts":"17:45:02","pre":248028,"post":30470,"work":"I was starting the film (stage 6). Plan: a deterministic \"film mode\" so capture with the kit's virtual clock syncs with offline-rebuilt audio. - **film.js:** a …","next":"Implement the film-mode hooks in web/app.js and the new web/film.js. Expose what's needed through window, since app.js is a module. Test locally on :8791 at 192…"},{"n":4,"life":5,"ts":"18:02:19","pre":248175,"post":30333,"work":"- Just built and screenshotted the new in-app \"The test\" page (http://localhost:8791/?t=1#test shows 30 cards correctly). - Was reading W/requirements.md and W/…","next":"1. Clarify the Test-page legend: per-card numbers are F1 over the whole song. 2. Run checknums including app.js. 3. Commit, tag v0.7 and deploy (after the foota…"},{"n":5,"life":6,"ts":"18:59:55","pre":245299,"post":22308,"work":"I had just read the new LEAD.md section and the framework files (PLAYBOOK.md, CHECKLIST.md, POSTMORTEM_TEMPLATE.md) after the orchestrator's message. I then tri…","next":"1. Inspect `globalThis.j1out` / `j2out` in full to get the R1 judge JSON. Write rounds.jsonl (round 1 + demo_bar FAIL). Log to hackpipe that the idea stage is r…"},{"n":6,"life":7,"ts":"20:04:33","pre":250626,"post":31731,"work":"I had just started the build: - created RP (git init) and the private GitHub repo ToukoUrsin/prompter; - wrote W/plan.md; - fetched the PD libretti texts for th…","next":"Per plan.md order of work, \"1 repo + acts.json + content gen Act I -> 2 game core (one act playable, judging, switch)\". - Write RP/content/acts.json for Acts I–…"},{"n":7,"life":8,"ts":"20:48:21","pre":248022,"post":28788,"work":"I had just read W/inputs.jsonl (30 inputs, written by the inputs-writer subagent, agentId acdafb21486362ff5) and was about to execute them. - Encore inputs: cur…","next":"Continue Stage 5: implement the bot-tap pattern hook in RP/web/game.js and run all 30 inputs from W/inputs.jsonl. - Encore inputs run against a local server sta…"},{"n":8,"life":9,"ts":"21:27:17","pre":245027,"post":26747,"work":"Stage 6 film. The captures were started via drun with the patched film-kit. - Results for t-act2, t-encore and t-end were read: durations 11.5 / 18.267 / 17.5 s…","next":"Continue Stage 6 as planned. - Wait for t-act3 and g-play; then run filmaudio.py on all shots (encore base URL https://hk-season-2.fly.dev/). - Make a contact s…"},{"n":9,"life":10,"ts":"21:51:55","pre":246509,"post":25257,"work":"I was setting up judge round 2 for The Prompter. I had just pulled the event URLs from requirements.md: - https://www.chromaawards.com/terms - https://www.chrom…","next":"Launch judge round 2 in parallel: - Two fresh entry judges via Agent (general-purpose), each with JUDGE.md filled with the placeholders above, writing JSON to W…"},{"n":10,"life":11,"ts":"22:18:09","pre":248756,"post":28114,"work":"I was building the v0.4 proof folder in RP. I had just copied: - the baseline inpainting evaluation (scrubbed el.py), - the recording check files, - the inputs …","next":"1. Re-run the stealth/PII scan over all of RP: `grep -rn -i -E […] excluding audio. 2. Write proof/README.md. 3. Add the M…"},{"n":11,"life":12,"ts":"23:06:54","pre":245699,"post":25512,"work":"Judge round 3 is underway: j1 is still running; j2 and both A/B runs are done. Based on j2's findings I had started on v0.4.2 and was reading RP/server.mjs (lin…","next":"Continue the v0.4.2 fixes that j2's findings call for, starting with server.mjs: - remove `proof` from .dockerignore and add a `/proof/` route with an HTML inde…"},{"n":12,"life":13,"ts":"23:24:51","pre":247032,"post":22505,"work":"Acts IV–VI generation has finished (background task b7y3eutwa completed; balance 78.26% left). Act IV is fully built and tested in the browser. I was inspecting…","next":"Fix or accept the missing act5/act6 wrong takes. One option is to rewrite the problem lines in acts.json, for example act6 line 12's tiers, \"pettinerò\" → a clea…"},{"n":13,"life":14,"ts":"23:49:41","pre":249916,"post":28542,"work":"Re-cutting the trailer from the v0.5.0 live footage. Render v3 in /tmp/c6r failed with the concat SAR mismatch. The segment filter lines are built as: ``` `[${i…","next":"Add `setsar=1` to every segment's filter chain in /tmp/c6r/fc.txt (or regenerate fc via the `segs` loop) and rerun `cd /tmp/c6r && drun -- sh render.sh`. Then c…"},{"n":14,"life":15,"ts":"00:52:12","pre":245048,"post":27597,"work":"I had just re-rendered the trailer from the v0.7.0 footage with the limiter fix. The last tool result was: ``` 28.500000 I: -14.4 LUFS LRA: 6.9 LU Peak: -2.2 dB…","next":"1. Check /tmp/c6r/qa/sheet.jpg and freeze.txt. 2. Copy the trailer to W/film/cut7/final and to W/ab/prompter/film.mp4. 3. Publish it with `./bin/publish ... --p…"},{"n":15,"life":16,"ts":"01:34:31","pre":245132,"post":27206,"work":"I was on step 5 (Review & Submit) of the draft form in the T3 preview tab. I had just typed the permissions explanation: > \"Libretti: public-domain texts by Lor…","next":"1. Check the tab's state with preview_snapshot, or reload via `ev_(\"location.href='...submit/1?id=798ec5ff-...'\")`. 2. Diff each step's fields against the expec…"}]
+[
+  {
+    "n": 1,
+    "life": 1,
+    "ts": "16:54:25",
+    "pre": 245619,
+    "post": 25673,
+    "work": "I was in stage 1→2: novelty searches for the candidate ideas had just come back: - Kalevala rhythm games exist (Riita, Kilpalaulanta, Kantelemania, Runo). - No …",
+    "next": "Continue per the brief: write W/requirements.md from the gathered verbatim quotes, then W/ideas.md (40+ angles, strikes, 5 kept with crazy moments and the close…"
+  },
+  {
+    "n": 2,
+    "life": 2,
+    "ts": "17:23:13",
+    "pre": 245190,
+    "post": 27907,
+    "work": "I was debugging the live archive generation failure (\"alignment length 402 != 387\"): - Added `matchChars` to lib/runo.mjs. - Made server.mjs write align.json be…",
+    "next": "- Free port 8791 (kill the old node server process, or use another port such as 8792). - Restart the local server with keys and POST /api/sing for skvr06102950.…"
+  },
+  {
+    "n": 3,
+    "life": 3,
+    "ts": "17:45:02",
+    "pre": 248028,
+    "post": 30470,
+    "work": "I was starting the film (stage 6). Plan: a deterministic \"film mode\" so capture with the kit's virtual clock syncs with offline-rebuilt audio. - **film.js:** a …",
+    "next": "Implement the film-mode hooks in web/app.js and the new web/film.js. Expose what's needed through window, since app.js is a module. Test locally on :8791 at 192…"
+  },
+  {
+    "n": 4,
+    "life": 4,
+    "ts": "18:02:19",
+    "pre": 248175,
+    "post": 30333,
+    "work": "- Just built and screenshotted the new in-app \"The test\" page (http://localhost:8791/?t=1#test shows 30 cards correctly). - Was reading W/requirements.md and W/…",
+    "next": "1. Clarify the Test-page legend: per-card numbers are F1 over the whole song. 2. Run checknums including app.js. 3. Commit, tag v0.7 and deploy (after the foota…"
+  },
+  {
+    "n": 5,
+    "life": 5,
+    "ts": "18:59:55",
+    "pre": 245299,
+    "post": 22308,
+    "work": "I had just read the new LEAD.md section and the framework files (PLAYBOOK.md, CHECKLIST.md, POSTMORTEM_TEMPLATE.md) after the orchestrator's message. I then tri…",
+    "next": "1. Inspect `globalThis.j1out` / `j2out` in full to get the R1 judge JSON. Write rounds.jsonl (round 1 + demo_bar FAIL). Log to hackpipe that the idea stage is r…"
+  },
+  {
+    "n": 6,
+    "life": 6,
+    "ts": "20:04:33",
+    "pre": 250626,
+    "post": 31731,
+    "work": "I had just started the build: - created RP (git init) and the private GitHub repo ToukoUrsin/prompter; - wrote W/plan.md; - fetched the PD libretti texts for th…",
+    "next": "Per plan.md order of work, \"1 repo + acts.json + content gen Act I -> 2 game core (one act playable, judging, switch)\". - Write RP/content/acts.json for Acts I–…"
+  },
+  {
+    "n": 7,
+    "life": 7,
+    "ts": "20:48:21",
+    "pre": 248022,
+    "post": 28788,
+    "work": "I had just read W/inputs.jsonl (30 inputs, written by the inputs-writer subagent, agentId acdafb21486362ff5) and was about to execute them. - Encore inputs: cur…",
+    "next": "Continue Stage 5: implement the bot-tap pattern hook in RP/web/game.js and run all 30 inputs from W/inputs.jsonl. - Encore inputs run against a local server sta…"
+  },
+  {
+    "n": 8,
+    "life": 8,
+    "ts": "21:27:17",
+    "pre": 245027,
+    "post": 26747,
+    "work": "Stage 6 film. The captures were started via drun with the patched film-kit. - Results for t-act2, t-encore and t-end were read: durations 11.5 / 18.267 / 17.5 s…",
+    "next": "Continue Stage 6 as planned. - Wait for t-act3 and g-play; then run filmaudio.py on all shots (encore base URL https://hk-season-2.fly.dev/). - Make a contact s…"
+  },
+  {
+    "n": 9,
+    "life": 9,
+    "ts": "21:51:55",
+    "pre": 246509,
+    "post": 25257,
+    "work": "I was setting up judge round 2 for The Prompter. I had just pulled the event URLs from requirements.md: - https://www.chromaawards.com/terms - https://www.chrom…",
+    "next": "Launch judge round 2 in parallel: - Two fresh entry judges via Agent (general-purpose), each with JUDGE.md filled with the placeholders above, writing JSON to W…"
+  },
+  {
+    "n": 10,
+    "life": 10,
+    "ts": "22:18:09",
+    "pre": 248756,
+    "post": 28114,
+    "work": "I was building the v0.4 proof folder in RP. I had just copied: - the baseline inpainting evaluation (scrubbed el.py), - the recording check files, - the inputs …",
+    "next": "1. Re-run the stealth/PII scan over all of RP: `grep -rn -i -E […] excluding audio. 2. Write proof/README.md. 3. Add the M…"
+  },
+  {
+    "n": 11,
+    "life": 11,
+    "ts": "23:06:54",
+    "pre": 245699,
+    "post": 25512,
+    "work": "Judge round 3 is underway: j1 is still running; j2 and both A/B runs are done. Based on j2's findings I had started on v0.4.2 and was reading RP/server.mjs (lin…",
+    "next": "Continue the v0.4.2 fixes that j2's findings call for, starting with server.mjs: - remove `proof` from .dockerignore and add a `/proof/` route with an HTML inde…"
+  },
+  {
+    "n": 12,
+    "life": 12,
+    "ts": "23:24:51",
+    "pre": 247032,
+    "post": 22505,
+    "work": "Acts IV–VI generation has finished (background task b7y3eutwa completed; balance 78.26% left). Act IV is fully built and tested in the browser. I was inspecting…",
+    "next": "Fix or accept the missing act5/act6 wrong takes. One option is to rewrite the problem lines in acts.json, for example act6 line 12's tiers, \"pettinerò\" → a clea…"
+  },
+  {
+    "n": 13,
+    "life": 13,
+    "ts": "23:49:41",
+    "pre": 249916,
+    "post": 28542,
+    "work": "Re-cutting the trailer from the v0.5.0 live footage. Render v3 in /tmp/c6r failed with the concat SAR mismatch. The segment filter lines are built as: ``` `[${i…",
+    "next": "Add `setsar=1` to every segment's filter chain in /tmp/c6r/fc.txt (or regenerate fc via the `segs` loop) and rerun `cd /tmp/c6r && drun -- sh render.sh`. Then c…"
+  },
+  {
+    "n": 14,
+    "life": 14,
+    "ts": "00:52:12",
+    "pre": 245048,
+    "post": 27597,
+    "work": "I had just re-rendered the trailer from the v0.7.0 footage with the limiter fix. The last tool result was: ``` 28.500000 I: -14.4 LUFS LRA: 6.9 LU Peak: -2.2 dB…",
+    "next": "1. Check /tmp/c6r/qa/sheet.jpg and freeze.txt. 2. Copy the trailer to W/film/cut7/final and to W/ab/prompter/film.mp4. 3. Publish it with `./bin/publish ... --p…"
+  },
+  {
+    "n": 15,
+    "life": 15,
+    "ts": "01:34:31",
+    "pre": 245132,
+    "post": 27206,
+    "work": "I was on step 5 (Review & Submit) of the draft form in the T3 preview tab. I had just typed the permissions explanation: > \"Libretti: public-domain texts by Lor…",
+    "next": "1. Check the tab's state with preview_snapshot, or reload via `ev_(\"location.href='...submit/1?id=798ec5ff-...'\")`. 2. Diff each step's fields against the expec…"
+  }
+]

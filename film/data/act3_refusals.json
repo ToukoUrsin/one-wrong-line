@@ -1,0 +1,238 @@
+{
+ "src": "lead session log, tool result of the Act III wrong-line run at 2026-12-06T20:12:22.039Z (gen.py prints FAIL name status body)",
+ "act": 3,
+ "rows": [
+  {
+   "name": "w01_t2_k1",
+   "status": 400,
+   "message": "Your composition plan appears to have violated our Terms of Service. Please try again with a different composition plan.",
+   "status_text": "bad_composition_plan",
+   "reason": "copyrighted_material_detected",
+   "request_id": "a6c30e30bacede7fb6aae177d51d17af"
+  },
+  {
+   "name": "w02_t1_k1",
+   "status": 400,
+   "message": "Your composition plan appears to have violated our Terms of Service. Please try again with a different composition plan.",
+   "status_text": "bad_composition_plan",
+   "reason": "copyrighted_material_detected",
+   "request_id": "ad580b417cec16e0a75ad09b08829d9b"
+  },
+  {
+   "name": "w02_t2_k1",
+   "status": 400,
+   "message": "Your composition plan appears to have violated our Terms of Service. Please try again with a different composition plan.",
+   "status_text": "bad_composition_plan",
+   "reason": "copyrighted_material_detected",
+   "request_id": "cefe3161bccfa860811b164b45eaf12a"
+  },
+  {
+   "name": "w04_t1_k1",
+   "status": 400,
+   "message": "Your composition plan appears to have violated our Terms of Service. Please try again with a different composition plan.",
+   "status_text": "bad_composition_plan",
+   "reason": "copyrighted_material_detected",
+   "request_id": "0bc46d74d26f5d18b0d2628b21874e4b"
+  },
+  {
+   "name": "w05_t2_k1",
+   "status": 400,
+   "message": "Your composition plan appears to have violated our Terms of Service. Please try again with a different composition plan.",
+   "status_text": "bad_composition_plan",
+   "reason": "copyrighted_material_detected",
+   "request_id": "3aeb1c2235913fd1672f0b8b4b55458e"
+  },
+  {
+   "name": "w06_t1_k1",
+   "status": 400,
+   "message": "Your composition plan appears to have violated our Terms of Service. Please try again with a different composition plan.",
+   "status_text": "bad_composition_plan",
+   "reason": "copyrighted_material_detected",
+   "request_id": "48192069db7b137d9b5a6634d9c2a4f9"
+  },
+  {
+   "name": "w06_t3_k1",
+   "status": 400,
+   "message": "Your composition plan appears to have violated our Terms of Service. Please try again with a different composition plan.",
+   "status_text": "bad_composition_plan",
+   "reason": "copyrighted_material_detected",
+   "request_id": "c89b7b210bd5334c022e6b870f1df07e"
+  },
+  {
+   "name": "w07_t3_k1",
+   "status": 400,
+   "message": "Your composition plan appears to have violated our Terms of Service. Please try again with a different composition plan.",
+   "status_text": "bad_composition_plan",
+   "reason": "copyrighted_material_detected",
+   "request_id": "26196a5ca9d682079fd61186350ff1a3"
+  },
+  {
+   "name": "w08_t1_k1",
+   "status": 400,
+   "message": "Your composition plan appears to have violated our Terms of Service. Please try again with a different composition plan.",
+   "status_text": "bad_composition_plan",
+   "reason": "copyrighted_material_detected",
+   "request_id": "ffdbd65687ce4f6c7344a496ff1946f7"
+  },
+  {
+   "name": "w08_t2_k1",
+   "status": 400,
+   "message": "Your composition plan appears to have violated our Terms of Service. Please try again with a different composition plan.",
+   "status_text": "bad_composition_plan",
+   "reason": "copyrighted_material_detected",
+   "request_id": "ed9750baf3e55278b7dafa8b26c49e70"
+  },
+  {
+   "name": "w08_t3_k1",
+   "status": 400,
+   "message": "Your composition plan appears to have violated our Terms of Service. Please try again with a different composition plan.",
+   "status_text": "bad_composition_plan",
+   "reason": "copyrighted_material_detected",
+   "request_id": "5d0475e21fc7656859df1d5139d72681"
+  },
+  {
+   "name": "w09_t1_k1",
+   "status": 400,
+   "message": "Your composition plan appears to have violated our Terms of Service. Please try again with a different composition plan.",
+   "status_text": "bad_composition_plan",
+   "reason": "copyrighted_material_detected",
+   "request_id": "12d5bff0060c62d96ab33071de426479"
+  },
+  {
+   "name": "w09_t3_k1",
+   "status": 400,
+   "message": "Your composition plan appears to have violated our Terms of Service. Please try again with a different composition plan.",
+   "status_text": "bad_composition_plan",
+   "reason": "copyrighted_material_detected",
+   "request_id": "0d05c178852a715b6588148b6d0890d8"
+  },
+  {
+   "name": "w10_t1_k1",
+   "status": 400,
+   "message": "Your composition plan appears to have violated our Terms of Service. Please try again with a different composition plan.",
+   "status_text": "bad_composition_plan",
+   "reason": "copyrighted_material_detected",
+   "request_id": "77925dba53d6949ed7e329a4ee0a75d9"
+  },
+  {
+   "name": "w10_t2_k1",
+   "status": 400,
+   "message": "Your composition plan appears to have violated our Terms of Service. Please try again with a different composition plan.",
+   "status_text": "bad_composition_plan",
+   "reason": "copyrighted_material_detected",
+   "request_id": "2e78c89fb6ec8f48b1a224966f586b6f"
+  },
+  {
+   "name": "w10_t3_k1",
+   "status": 400,
+   "message": "Your composition plan appears to have violated our Terms of Service. Please try again with a different composition plan.",
+   "status_text": "bad_composition_plan",
+   "reason": "copyrighted_material_detected",
+   "request_id": "2bd55819e9ab53000632d763aed8fec6"
+  },
+  {
+   "name": "w11_t1_k1",
+   "status": 400,
+   "message": "Your composition plan appears to have violated our Terms of Service. Please try again with a different composition plan.",
+   "status_text": "bad_composition_plan",
+   "reason": "copyrighted_material_detected",
+   "request_id": "f5e7b68d2b4d5dc879e54b68b4526c49"
+  },
+  {
+   "name": "w01_t1_k1",
+   "status": 400,
+   "message": "Your composition plan appears to have violated our Terms of Service. Please try again with a different composition plan.",
+   "status_text": "bad_composition_plan",
+   "reason": "copyrighted_material_detected",
+   "request_id": "625d57f84981d8a8d528d67938c657e0"
+  },
+  {
+   "name": "w11_t2_k1",
+   "status": 400,
+   "message": "Your composition plan appears to have violated our Terms of Service. Please try again with a different composition plan.",
+   "status_text": "bad_composition_plan",
+   "reason": "copyrighted_material_detected",
+   "request_id": "94904f79369daa0011ccba51a4097112"
+  },
+  {
+   "name": "w12_t1_k1",
+   "status": 400,
+   "message": "Your composition plan appears to have violated our Terms of Service. Please try again with a different composition plan.",
+   "status_text": "bad_composition_plan",
+   "reason": "copyrighted_material_detected",
+   "request_id": "1d8c1e16df0e8ae34d4b7e04e1fbc342"
+  },
+  {
+   "name": "w12_t2_k1",
+   "status": 400,
+   "message": "Your composition plan appears to have violated our Terms of Service. Please try again with a different composition plan.",
+   "status_text": "bad_composition_plan",
+   "reason": "copyrighted_material_detected",
+   "request_id": "ec4eb8071baac6f74195b14d97a5de8c"
+  },
+  {
+   "name": "w12_t3_k1",
+   "status": 400,
+   "message": "Your composition plan appears to have violated our Terms of Service. Please try again with a different composition plan.",
+   "status_text": "bad_composition_plan",
+   "reason": "copyrighted_material_detected",
+   "request_id": "46d5ecf5d5e0af150bff36b261617460"
+  },
+  {
+   "name": "w13_t1_k1",
+   "status": 400,
+   "message": "Your composition plan appears to have violated our Terms of Service. Please try again with a different composition plan.",
+   "status_text": "bad_composition_plan",
+   "reason": "copyrighted_material_detected",
+   "request_id": "149606b90e4707d747a51d102e27f5c0"
+  },
+  {
+   "name": "w13_t2_k1",
+   "status": 400,
+   "message": "Your composition plan appears to have violated our Terms of Service. Please try again with a different composition plan.",
+   "status_text": "bad_composition_plan",
+   "reason": "copyrighted_material_detected",
+   "request_id": "73b7e2b4af6549fc17cfaf10551b7cd6"
+  },
+  {
+   "name": "w13_t3_k1",
+   "status": 400,
+   "message": "Your composition plan appears to have violated our Terms of Service. Please try again with a different composition plan.",
+   "status_text": "bad_composition_plan",
+   "reason": "copyrighted_material_detected",
+   "request_id": "5cfbff2b411652dba2e44ad5b14aa197"
+  },
+  {
+   "name": "w14_t1_k1",
+   "status": 400,
+   "message": "Your composition plan appears to have violated our Terms of Service. Please try again with a different composition plan.",
+   "status_text": "bad_composition_plan",
+   "reason": "copyrighted_material_detected",
+   "request_id": "0c67fbf6cb8441c7e5b42ce6cb1a2301"
+  },
+  {
+   "name": "w14_t2_k1",
+   "status": 400,
+   "message": "Your composition plan appears to have violated our Terms of Service. Please try again with a different composition plan.",
+   "status_text": "bad_composition_plan",
+   "reason": "copyrighted_material_detected",
+   "request_id": "6f5a21bd2af334004a508332ae751c16"
+  },
+  {
+   "name": "w14_t3_k1",
+   "status": 400,
+   "message": "Your composition plan appears to have violated our Terms of Service. Please try again with a different composition plan.",
+   "status_text": "bad_composition_plan",
+   "reason": "copyrighted_material_detected",
+   "request_id": "641b7002d7863c35ba339e2c61975a4f"
+  },
+  {
+   "name": "w11_t3_k1",
+   "status": 400,
+   "message": "Your composition plan appears to have violated our Terms of Service. Please try again with a different composition plan.",
+   "status_text": "bad_composition_plan",
+   "reason": "copyrighted_material_detected",
+   "request_id": "773293e60c113f856ec3c0d3d4a43226"
+  }
+ ]
+}
