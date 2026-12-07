@@ -24,7 +24,7 @@ for (const raw of shown) {
   for (const m of s.matchAll(/\d[\d,.:]*\d|\d/g)) {
     const tok = m[0]
     const ctx = s.slice(Math.max(0, m.index - 6), m.index)
-    if (/LIFE ?$|Lives ?$|to ?$/.test(ctx) && +tok <= lives) continue
+    if (/(life|lives) ?$|(to|–) ?$/i.test(ctx) && +tok <= lives) continue
     if (/v$/.test(ctx) || /^\d+\.\d+\.\d+$/.test(tok)) continue
     if (vals.some(v => v.includes(tok))) continue
     bad.push(tok + '  in: ' + s.slice(0, 90))

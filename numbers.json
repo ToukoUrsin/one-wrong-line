@@ -11,7 +11,7 @@
  "resets": {
   "count": 15,
   "show": "15",
-  "lives": 16,
+  "lives": 15,
   "src": "15 rows type=system subtype=compact_boundary trigger=auto in the lead session log; each followed by a summary row 'This session is being continued from a previous conversation that ran out of context.'",
   "times": [
    "16:54",
@@ -43,7 +43,8 @@
    "pre_tokens": "245,619",
    "post_tokens": "25,673",
    "src": "resets-table.json n=1"
-  }
+  },
+  "lives_src": "LIFE k starts at reset k and runs on that reset's summary note; the stretch before reset 1 (16:40-16:54) is the brief, not counted as a life"
  },
  "tool_calls": {
   "lead": 4854,
@@ -67,7 +68,8 @@
    "5.6"
   ],
   "dropped_utc": "19:41",
-  "src": "phases.json runo phase 16:58:06-18:44:58 (106.9 min); rounds.jsonl round 1; ledger 19:41:56"
+  "src": "phases.json runo phase 16:58:06-18:44:58 (106.9 min); rounds.jsonl round 1; ledger 19:41:56",
+  "judges_kind": "AI judge agents (Claude subagents), not people"
  },
  "note": {
   "sent_utc": "18:52:51",
@@ -106,7 +108,18 @@
   "src": "game repo numbers.json with_without.after_line; bootstrap 10,000 resamples; game repo numbers.json headline[1]: before the edited line the re-render was closer in 30 of 30; cases.jsonl pre-registered in commit d60db08 19:48:43Z, results dc54756 19:59:00Z",
   "before_rr": "30 of 30",
   "prereg_utc": "19:48:43",
-  "result_utc": "19:59:00"
+  "result_utc": "19:59:00",
+  "primary": "21 of 30",
+  "primary_wins": 21,
+  "primary_with": 0.9745,
+  "primary_without": 0.9595,
+  "primary_ci95": [
+   0.0061,
+   0.0242
+  ],
+  "after": "27 of 30",
+  "before_inp": "0 of 30",
+  "primary_src": "proof/baseline/RESULT.md and stats.json: pre-registered primary metric = log-mel correlation over the whole kept region (before and after the edited line); inpainting won 21 of 30, paired mean difference 95% CI [0.0061, 0.0242]; after the line 27 of 30; before the line 0 of 30 (the full re-render was closer in 30 of 30)"
  },
  "socks": {
   "call_utc": "20:09:48",
@@ -168,7 +181,8 @@
    "v0.7.0",
    "v0.7.1",
    "v0.7.2"
-  ]
+  ],
+  "judges_kind": "AI judge agents (Claude subagents), not people"
  },
  "sung_note": {
   "text": "I forgot it all, so I read my notes",
@@ -216,22 +230,6 @@
   "line3": "Junction 2026 · 2nd overall",
   "src": "video/team.json"
  },
- "life15": {
-  "wake": "00:52:12",
-  "think": "00:52:22",
-  "grep": "00:52:24",
-  "read_fail": "00:52:28",
-  "file_mb": "268.8",
-  "limit_mb": "256",
-  "found": "00:52:36",
-  "thought": "I'll search the transcript text for \"fly deploy\" to find the command string.",
-  "src": "lead session log lines 30950-31121 (reset 14 at 00:52:12 starts life 15)",
-  "life": 15,
-  "grep_result": "nothing",
-  "deploy": "00:54:10",
-  "wake_to_deploy": "1 min 58 s",
-  "rg": "rg -o 'FLY_API_TOKEN -- fly deploy.{0,120}'"
- },
  "plan_note": {
   "utc": "20:00:52",
   "header": "survives compaction",
@@ -241,32 +239,55 @@
  },
  "lives_montage": [
   {
-   "life": 8,
+   "life": 7,
    "utc": "20:48"
   },
   {
-   "life": 9,
+   "life": 8,
    "utc": "21:27"
   },
   {
-   "life": 10,
+   "life": 9,
    "utc": "21:51"
   },
   {
-   "life": 11,
+   "life": 10,
    "utc": "22:18"
   },
   {
-   "life": 12,
+   "life": 11,
    "utc": "23:06"
   },
   {
-   "life": 13,
+   "life": 12,
    "utc": "23:24"
   },
   {
-   "life": 14,
+   "life": 13,
    "utc": "23:49"
   }
- ]
+ ],
+ "life14": {
+  "wake": "00:52:12",
+  "think": "00:52:22",
+  "grep": "00:52:24",
+  "read_fail": "00:52:28",
+  "file_mb": "268.8",
+  "limit_mb": "256",
+  "found": "00:52:36",
+  "thought": "I'll search the transcript text for \"fly deploy\" to find the command string.",
+  "src": "lead session log rows 00:52:12-00:54:10 (reset 14 at 00:52:12 starts life 14); public excerpt film/data/life15.json. The deploy ran in the REPL batch first logged 00:52:51 and logged done at 00:54:10, so the exact start is not known: under 2 minutes after waking.",
+  "life": 14,
+  "grep_result": "nothing",
+  "deploy": "00:54:10",
+  "wake_to_deploy": "under 2 minutes",
+  "rg": "rg -o 'FLY_API_TOKEN -- fly deploy.{0,120}'",
+  "deploy_window": "00:52:51 – 00:54:10"
+ },
+ "lives_montage_src": "reset times from resets.json n=7..13",
+ "film_ai": {
+  "narration": "ElevenLabs text-to-speech (voice Brian, eleven_multilingual_v2), script written by the agent (Claude)",
+  "sung": "Eleven Music (inpainting into the game's Act I) for \"I forgot it all, so I read my notes\"",
+  "roomtone": "ElevenLabs sound effects"
+ }
 }

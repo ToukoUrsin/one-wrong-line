@@ -1,7 +1,8 @@
 #!/usr/bin/env python3
 """Offline mix of the film from a cue list.
 usage: mix.py cues.json OUT.wav
-cues.json: {"total": s, "sources": {name: path}, "cues": [ {src, from, dur, at, gain_db, norm_lufs, fin, fout, env:[[t,dB]..], mutes:[[t0,t1]..]} | {clicks:[t..], gain_db} ]}
+cues.json: {"total": s, "duck_db": -10, "sources": {name: path}, "cues": [ {src, from, dur, at, gain_db, norm_lufs, fin, fout, env:[[t,dB]..], mutes:[[t0,t1]..], bus: "voice"|"bed", loop} | {clicks:[t..], gain_db} ]}
+bus "voice": narration; everything else is ducked by duck_db while it speaks. bus "bed": room tone, never ducked. loop: tile the source.
 Every time is film seconds except "from" (seconds into the source) and env times (seconds into the cue).
 Master: integrated loudness to -14 LUFS, true peak under -1 dBTP (4x oversampled peak, look-ahead limiter)."""
 import json, sys
@@ -12,7 +13,8 @@ from scipy.signal import lfilter
 SR = 48000
 cfg = json.load(open(sys.argv[1])); OUT = sys.argv[2]
 N = int(round(cfg['total'] * SR)) + SR
-mix = np.zeros((N, 2))
+mix = np.zeros((N, 2)); vmix = np.zeros((N, 2)); bed = np.zeros((N, 2))
+DUCK_DB = cfg.get('duck_db', -10.0)
 meter = pyln.Meter(SR)
 cache = {}
 def load(name):
@@ -25,7 +27,7 @@ def load(name):
         g = gcd(SR, sr); x = resample_poly(x, SR // g, sr // g, axis=0)
     cache[name] = x; return x
 def db(v): return 10 ** (v / 20)
-report = []
+report = []; voiced = []
 for c in cfg['cues']:
     if 'clicks' in c:
         rng = np.random.default_rng(7)
@@ -39,6 +41,13 @@ for c in cfg['cues']:
         report.append(('clicks', len(c['clicks']))); continue
     x = load(c['src'])
     a = int(round(c.get('from', 0) * SR)); d = int(round(c['dur'] * SR))
+    if c.get('loop'): a = a % len(x)
+    if c.get('loop') and len(x) - a < d:                     # tile with 1.5 s crossfades (room tone)
+        xf = int(1.5 * SR); y = x[a:].copy()
+        while len(y) < d:
+            r = np.linspace(0, 1, xf)[:, None]
+            y = np.vstack([y[:-xf], y[-xf:] * (1 - r) + x[:xf] * r, x[xf:]])
+        x = y; a = 0
     seg = x[a:a + d].copy()
     if len(seg) < d: seg = np.vstack([seg, np.zeros((d - len(seg), 2))])
     g = 0.0
@@ -59,9 +68,23 @@ for c in cfg['cues']:
     if fi > 0: seg[: int(fi * SR)] *= np.linspace(0, 1, int(fi * SR))[:, None]
     if fo > 0: seg[d - int(fo * SR):] *= np.linspace(1, 0, int(fo * SR))[:, None]
     i = int(round(c['at'] * SR))
-    mix[i:i + d] += seg[: max(0, N - i)]
+    bus = vmix if c.get('bus') == 'voice' else bed if c.get('bus') == 'bed' else mix
+    bus[i:i + d] += seg[: max(0, N - i)]
+    if c.get('bus') == 'voice': voiced.append((c['at'], c['at'] + c['dur']))
     report.append((c['src'], round(c['at'], 2), round(g, 1)))
+# duck music and effects under the narration (0.25 s in, 0.6 s out)
+env = np.zeros(N)
+for t0, t1 in voiced: env[int(max(0, t0 - 0.2) * SR): int((t1 + 0.15) * SR)] = 1
+k = int(0.6 * SR)                                              # moving average (twice: smooth S-shaped ramps)
+for _ in range(2):
+    cs = np.concatenate([[0], np.cumsum(env)]); h = k // 2
+    lo = np.clip(np.arange(N) - h, 0, N); hi = np.clip(np.arange(N) + h, 0, N)
+    env = (cs[hi] - cs[lo]) / k
+env = np.clip(env, 0, 1)
+mix = mix * db(DUCK_DB * env)[:, None] + vmix + bed
 mix = mix[: int(round(cfg['total'] * SR))]
+# no digital silence anywhere
+quiet = [round(s / 10, 1) for s in range(0, int(len(mix) / SR * 10)) if np.max(np.abs(mix[int(s * SR / 10): int((s + 1) * SR / 10)])) < db(-70)]
 def tp(x):
     return 20 * np.log10(np.max(np.abs(resample_poly(x, 4, 1, axis=0))) + 1e-12)
 def limit(x, thr_db=-2.4):
@@ -80,5 +103,5 @@ for it in range(4):
     mix = limit(mix)
 L = meter.integrated_loudness(mix); T = tp(mix)
 sf.write(OUT, mix.astype(np.float32), SR, subtype='PCM_24')
-json.dump({'lufs': round(L, 2), 'true_peak_db': round(T, 2), 'seconds': round(len(mix) / SR, 3), 'cues': report}, open(OUT + '.json', 'w'), indent=1)
-print(json.dumps({'lufs': round(L, 2), 'true_peak_db': round(T, 2), 'seconds': round(len(mix) / SR, 3)}))
+json.dump({'lufs': round(L, 2), 'true_peak_db': round(T, 2), 'seconds': round(len(mix) / SR, 3), 'silent_100ms_blocks_under_-70dB': quiet, 'cues': report}, open(OUT + '.json', 'w'), indent=1)
+print(json.dumps({'lufs': round(L, 2), 'true_peak_db': round(T, 2), 'seconds': round(len(mix) / SR, 3), 'silent_blocks': len(quiet)}))
