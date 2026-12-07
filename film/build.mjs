@@ -188,12 +188,8 @@ const takeOf = (shotId, line) => { const j = shot(shotId), f = JSON.parse(j.dump
   cue('memo', memoW[0].from - 0.05, memoW[0].to - memoW[0].from + 0.3, c1 - 0.05, { norm_lufs: -15, fin: 0.04, fout: 0.15, bus: 'voice' })
   img(s, 'wm1', 'w-memo1.png', c1 - 0.3, 'left:120px;top:560px;width:1680px;height:110px;z-index:5')
   playhead(s, 'pm1', 120, 552, 1680, 126, c1, memoW[0].to - memoW[0].from, C.cream)
-  const c2 = c1 + (memoW[0].to - memoW[0].from) + 0.6
-  s.tl('tl.to(["' + ['m1', 'wm1'].map(x => s.q(x)).join('","') + '"],{opacity:0,duration:0.25},' + r3(c2 - 0.35 - t) + ');')
-  s.words('m2', memoW[2].words.map(w => ({ w: w.w, t: c2 + w.s })), 'position:absolute;left:120px;top:230px;width:1680px;' + big(92, C.cream))
-  cue('memo', memoW[2].from - 0.05, memoW[2].to - memoW[2].from + 0.3, c2 - 0.05, { norm_lufs: -15, fin: 0.04, fout: 0.15, bus: 'voice' })
-  const r0 = c2 + (memoW[2].to - memoW[2].from) + 0.6
-  s.clearAt(r0); s.tl('tl.to("' + s.q('m2') + '",{opacity:0,duration:0.25},' + r3(r0 - t) + ');')
+  const r0 = c1 + (memoW[0].to - memoW[0].from) + 0.5
+  s.clearAt(r0); s.tl('tl.to(["' + ['m1', 'wm1'].map(x => s.q(x)).join('","') + '"],{opacity:0,duration:0.25},' + r3(r0 - t) + ');')
   // before: the agents' first game, with the narrator
   const vb = vo('brief', r0 + 0.3), RD = r3(vb + 0.6)
   s.video('ru', 'runo', 14.0, r0, RD, 'z-index:10;transform-origin:50% 30%')
@@ -211,15 +207,38 @@ const takeOf = (shotId, line) => { const j = shot(shotId), f = JSON.parse(j.dump
   const a0 = nEnd + 1.3
   s.clearAt(a0); s.tl('tl.to("' + s.q('nt') + '",{opacity:0,duration:0.25},' + r3(a0 - t) + ');')
   const vn = vo('note', a0 + 0.2)
-  label(s, 'l3', 'THE LEAD AGENT’S SESSION LOG · EVERY AGENT IT STARTED, 19:08 TO 19:59 UTC', a0 + 0.1)
-  const AR = D('after_note.json').rows.filter(r => r.utc >= '19:08'), half = Math.ceil(AR.length / 2), span = 3.0
-  const tk = AR.map((r, i) => r3(a0 + 0.5 + i / (AR.length - 1) * span))
-  AR.forEach((r, i) => { const hot = /K8/.test(r.agent); s.show(s.text('ag' + i, esc(r.utc + '  ' + r.tool + '  ' + r.agent), 'left:' + (120 + Math.floor(i / half) * 880) + 'px;top:' + (170 + (i % half) * 56) + 'px;width:820px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;' + mono(30, hot ? C.gold : '#E9DFCC', hot ? 'font-weight:500;' : '')), tk[i], { y: 0, d: 0.08 }) })
-  cues.push({ clicks: tk, gain_db: -21, bus: 'bed' })
-  s.show(s.text('x1', esc(RU.dropped_utc + ' UTC · Runo dropped · ' + N.ideas.ideas + ' ideas → ' + N.ideas.spikes + ' prototypes → ' + N.ideas.judges + ' AI judges'), 'left:120px;top:930px;' + mono(36, C.cream)), a0 + 0.5 + span * 0.62, { y: 4 })
-  const w0 = a0 + 0.5 + span + 0.5
-  s.show(s.text('x3', 'Prototype 8: The Prompter.', 'left:120px;top:1000px;' + big(60, C.gold, 'font-style:italic;')), w0, { y: 8 })
+  label(s, 'l3', 'THE LEAD AGENT’S SESSION LOG, ' + N.after_note.from_utc + ' TO ' + N.after_note.to_utc + ' UTC: ' + N.after_note.agents + ' AGENTS STARTED', a0 + 0.1)
+  const FL = [[RU.dropped_utc + ' UTC · Runo dropped', C.cream], [N.ideas.ideas + ' ideas → ' + N.ideas.spikes + ' prototypes → ' + N.ideas.judges + ' AI judges', C.cream]]
+  FL.forEach(([x, c], i) => s.show(s.text('fl' + i, esc(x), 'left:120px;top:' + (230 + i * 150) + 'px;' + big(96, c)), a0 + 0.6 + i * 1.6, { y: 14 }))
+  cues.push({ clicks: [r3(a0 + 0.6), r3(a0 + 2.2)], gain_db: -21, bus: 'bed' })
+  const w0 = a0 + 0.6 + 2 * 1.6 + 0.6
+  s.show(s.text('x3', 'Prototype 8: The Prompter.', 'left:120px;top:560px;' + big(120, C.gold, 'font-style:italic;')), w0, { y: 14 })
   s.fin(Math.max(w0 + 1.6, a0 + vn + 0.5) - t)
+}
+// ---------- 3p. how it plays: the game design ----------
+{
+  const s = new Scene('s03p', 0, '#000'), t = s.start, DS = N.design
+  // a real hit in Act IV: the card reaches the candle, the whisper lands as the line starts
+  const pa = vo('play_a', t + 0.2), hit = 7.9, vA = r3(hit - Math.max(pa + 0.5, 4.0)), DA = r3(hit - vA + 2.6)
+  s.video('va', 'a4-run', vA, t, DA, 'z-index:2')
+  cue('a4_run', vA, DA + 0.1, t, { norm_lufs: -19, fin: 0.1, fout: 0.15 })
+  s.hide(label(s, 'la', 'THE GAME · ACT IV, A REAL RUN', t + 0.2, { top: 150, z: 31 }), t + DA - 0.2)
+  over(s, 'oa', 'Tap one beat early: when the card reaches the candle.', t + 0.4, t + DA - 0.2, { top: 200, size: 64, w: 1500 })
+  // two slips in a row in Act I: the second wrong line is the 2nd-slip take
+  const t1 = t + DA, k1 = takeOf('a1-mont', 1), pb = vo('play_b', t1 + 0.2), vB = r3(k1.onset - Math.max(pb + 0.5, 3.0)), DB = r3(k1.onset - vB + 3.0)
+  s.video('vb', 'a1-mont', vB, t1, DB, 'z-index:3')
+  cue('a1_mont', vB, DB + 0.1, t1, { norm_lufs: -19, fin: 0.05, fout: 0.15 })
+  s.hide(label(s, 'lb', 'ACT I · ' + DS.slips + ' SLIPS IN A ROW GET ' + DS.slips + ' DIFFERENT WRONG LINES', t1 + 0.2, { top: 150, z: 31 }), t1 + DB - 0.2)
+  over(s, 'ob', '2nd slip in a row: “' + k1.tk.en + '”', t1 + (k1.onset - vB) + 0.05, t1 + DB - 0.2, { top: 200, size: 64, w: 1600, extra: 'color:' + C.gold + ';font-style:italic;' })
+  // the cues come from the recording
+  const t2 = t1 + DB, pc = vo('play_c', t2 + 0.2), DC = r3(Math.max(pc + 0.8, 4.2))
+  s.video('vc', 'a4-run', 12.0, t2, DC, 'z-index:4;opacity:0.35')
+  s.add('<div id="s03p-cb" class="k" style="left:0;top:0;width:1920px;height:1080px;background:rgba(18,13,12,.6);z-index:5"></div>')
+  s.tl('tl.set("#s03p-cb",{opacity:1},' + r3(t2 - t) + ');')
+  s.show(s.text('fa', 'Every cue is timed from the recording itself, with ElevenLabs Forced Alignment.', 'left:120px;top:300px;width:1680px;z-index:31;' + big(84, C.cream)), t2 + 0.2)
+  s.show(s.text('fm', 'Maestro level: ' + DS.maestro_cues + ' syllable cues · timing windows ' + DS.windows, 'left:120px;top:620px;z-index:31;' + mono(40, C.gold)), t2 + 1.0, { y: 4 })
+  s.drift = 1.0
+  s.fin(t2 + DC - t)
 }
 // ---------- 4. step 1: compose once, keep it ----------
 {
@@ -319,8 +338,8 @@ const takeOf = (shotId, line) => { const j = shot(shotId), f = JSON.parse(j.dump
   step(s, 4, 'Hide the drift: play the original, switch to the take only for the line.', t + 0.1)
   const v4 = vo('step4a', t + 0.2)
   const r1 = t + Math.max(v4 - 2.6, 2.4), r2 = r1 + S4.pre_s + 0.4, X = 120, W = Math.round(S4.pre_s * PPS)
-  s.show(s.text('o1', 'THE ORIGINAL, ' + S4.pre_s + ' S BEFORE THE LINE', 'left:120px;top:340px;letter-spacing:0.06em;' + mono(40, C.cream)), r1 - 0.5, { y: 4 })
-  img(s, 'ow', 'w-a2orig.png', r1 - 0.5, 'left:' + X + 'px;top:400px;width:' + W + 'px;height:150px;z-index:5')
+  s.show(s.text('o1', 'THE ORIGINAL, ' + S4.pre_s + ' S BEFORE THE LINE', 'left:120px;top:340px;letter-spacing:0.06em;' + mono(40, C.cream)), t + 0.8, { y: 4 })
+  img(s, 'ow', 'w-a2orig.png', t + 0.8, 'left:' + X + 'px;top:400px;width:' + W + 'px;height:150px;z-index:5')
   playhead(s, 'op', X, 394, W, 162, r1, S4.pre_s, C.cream)
   cue('a2_orig', S4.line_from_s - S4.pre_s, S4.pre_s, r1, { norm_lufs: -16, fin: 0.03, fout: 0.08 })
   s.show(s.text('o2', 'THE RE-SUNG TAKE, THE SAME ' + S4.pre_s + ' S: CLOSE, BUT NOT THE SAME', 'left:120px;top:600px;letter-spacing:0.06em;' + mono(40, C.gold)), r2 - 0.5, { y: 4 })
@@ -345,7 +364,7 @@ const takeOf = (shotId, line) => { const j = shot(shotId), f = JSON.parse(j.dump
   s.show(s.text('h', 'One act was flagged.', 'left:120px;top:100px;' + big(120, C.gold)), t + 0.15)
   s.show(s.text('h2', 'The game’s third act · Libiamo: Verdi and Piave, ' + R7.act3.year + ' · public domain', 'left:124px;top:240px;' + mono(40, C.cream)), t + 0.7, { y: 4 })
   const msg = refusals.rows[0].message
-  s.show(s.text('m', esc('Eleven Music: “' + msg + '”'), 'left:120px;top:320px;width:1680px;' + big(54, C.cream, 'font-style:italic;')), t + 1.6, { y: 8 })
+  s.show(s.text('m', esc('Eleven Music, ' + R7.act3.status + ' ' + R7.act3.reason + ': “' + msg + '”'), 'left:120px;top:315px;width:1680px;' + big(42, C.cream, 'font-style:italic;')), t + 1.6, { y: 8 })
   cue('act3', 0.9, 7.2, t - 0.2, { norm_lufs: -20, fin: 0.2, fout: 0.08 })
   const rows = a3calls.rows, R0 = t + 3.0, span = 3.6
   const t0 = (u) => { const [h, m, x] = u.split(':').map(Number); return h * 3600 + m * 60 + x }
@@ -413,7 +432,7 @@ const takeOf = (shotId, line) => { const j = shot(shotId), f = JSON.parse(j.dump
 {
   const s = new Scene('s11', 0, C.night), t = s.start
   s.show(s.text('b', 'Built by ' + N.team.name + ' with AI agents (Claude).', 'left:0;width:1920px;top:300px;text-align:center;' + big(72, C.cream, 'font-style:italic;')), t + 0.1)
-  s.show(s.text('e', 'Singing and score: Eleven Music · Listening: ElevenLabs Scribe · Narration: ElevenLabs text to speech · Applause, whispers and room tone: ElevenLabs Sound Effects', 'left:210px;width:1500px;top:460px;text-align:center;' + mono(40, '#C9BEAC')), t + 0.3, { y: 4 })
+  s.show(s.text('e', 'Singing and score: Eleven Music · Listening: ElevenLabs Scribe · Cue timing: ElevenLabs Forced Alignment · Narration: ElevenLabs text to speech · Applause, whispers and room tone: ElevenLabs Sound Effects', 'left:210px;width:1500px;top:460px;text-align:center;' + mono(40, '#C9BEAC')), t + 0.3, { y: 4 })
   s.show(s.text('m', 'Every number with its source: hk-season-2-bts.fly.dev', 'left:210px;width:1500px;top:700px;text-align:center;' + mono(40, '#C9BEAC')), t + 0.5, { y: 4 })
   s.fin(3.6)
 }

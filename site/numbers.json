@@ -368,5 +368,11 @@
  "act3_retry": {
   "date": "7 Dec",
   "src": "README: a single retry of one refused Act III request on 7 Dec 2026 was accepted"
+ },
+ "design": {
+  "maestro_cues": 591,
+  "windows": "±45 / 90 / 140 ms",
+  "slips": 3,
+  "src": "game repo README (Maestro: 591 syllable cues; Forced Alignment cues), web/index.html timing windows Normal ±45 / 90 / 140 ms, web/game.js lines 298-302 (missStreak tier 1-3 picks takes[tier-1]); a1-mont capture: line 0 take w00_t1, line 1 take w01_t2"
  }
 }

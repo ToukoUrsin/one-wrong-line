@@ -7,8 +7,8 @@
   "style": 0.15
  },
  "lines": {
-  "n_intro": "This is The Prompter. Miss your cue, and the opera singer sings the wrong line. AI agents made all two hundred and fifty-seven of them in one night.",
-  "n_brief": "The agents' first game, Runo, scored about six out of ten with their own AI judges. Then he sent one note.",
+  "n_intro": "This is The Prompter. AI agents made the game, and all two hundred and fifty-seven wrong lines, in one night.",
+  "n_brief": "The agents' first game, Runo, scored about six out of ten with their own AI judges. Then he wrote one note.",
   "n_note": "They dropped Runo. Six idea agents, eight quick prototypes, ten AI judges. Prototype eight won.",
   "n_how": "The hard part: changing one line inside a finished song. Step one: compose the aria once, and store it for editing.",
   "n_step2": "Step two: re-sing just that line, and keep the rest. The original. Then one line changed.",
@@ -17,6 +17,9 @@
   "n_act3": "One act was flagged. Eleven Music's copyright filter refused this public-domain Verdi aria fifty-four times. So the agents rendered that act again in full, with the same seed and the new line.",
   "n_encore": "Last, the player gets the same tool: type any line, and she sings it. Like this one, from his memo.",
   "n_step4a": "Step four. Just before the line, the music drifts. The original. Then the take.",
-  "n_step4b": "So the game switches to the take only for the line."
+  "n_step4b": "So the game switches to the take only for the line.",
+  "n_play_a": "How it plays: tap one beat early, and your whisper lands as she starts the line.",
+  "n_play_b": "Slip twice in a row, and the next wrong line is worse.",
+  "n_play_c": "Every cue is timed from the recording itself, with ElevenLabs Forced Alignment."
  }
 }

@@ -7,7 +7,7 @@ A behind-the-scenes film of how AI agents (Claude), directed by Touko Ursin, bui
 
 ## The film
 
-It opens on a miss in the live game (the Countess sings "Where are my socks" inside Mozart), then two more wrong lines, then the title, Touko Ursin's direction (two clips of his voice memo, the agents' first game Runo, the note that made them drop it, and every agent the lead agent started after it, replayed from its session log: `film/data/after_note.json`), the four steps below on the real files and sounds, Eleven Music's filter refusing Act III and two re-rendered Act III lines in the game, and last the game's Encore: Touko's own memo line, "and see what we could win", in his voice, then typed into the game and sung by the Countess, applause and the curtain. About 3:03.
+It opens on a miss in the live game (the Countess sings "Where are my socks" inside Mozart), then two more wrong lines, then the title, Touko Ursin's direction (his voice memo, the agents' first game Runo, the note that made them drop it, and what the lead agent started after it, from its session log: `film/data/after_note.json`), how the game plays (a real hit in Act IV, two slips in a row in Act I, and the cues timed with ElevenLabs Forced Alignment), the four steps below on the real files and sounds, Eleven Music's filter refusing Act III and two re-rendered Act III lines in the game, and last the game's Encore: Touko's own memo line, "and see what we could win", in his voice, then typed into the game and sung by the Countess, applause and the curtain. About 3:13.
 
 ## The method, as the film shows it
 
@@ -27,7 +27,7 @@ Every number in the film, on the site and here is in [numbers.json](numbers.json
 
 ## Human direction and what the agents did
 
-Touko Ursin gave the direction: a voice memo on 1 Dec 2026 ("A pipeline for attending all online hackathons in the world. … our library of hackathon projects that have won to set kind of the expectation … just submit to every single online hackathon and see what we could win.", as ElevenLabs Scribe heard it; three clips of it are in the film), a 33-word note at 18:52 UTC on 6 Dec that made the agents drop their first game and rework the idea, and his hackathon framework (PLAYBOOK.md), two lines of which are quoted in the film. The agents (Claude) chose the idea, wrote the code, the wrong lines and the prompts, ran the test, built and deployed the game, and made this film. The AI judge agents that scored the work during the build are Claude subagents, not people.
+Touko Ursin gave the direction: a voice memo on 1 Dec 2026 ("A pipeline for attending all online hackathons in the world. … our library of hackathon projects that have won to set kind of the expectation … just submit to every single online hackathon and see what we could win.", as ElevenLabs Scribe heard it; two clips of it are in the film), a 33-word note at 18:52 UTC on 6 Dec that made the agents drop their first game and rework the idea, and his hackathon framework (PLAYBOOK.md), two lines of which are quoted in the film. The agents (Claude) chose the idea, wrote the code, the wrong lines and the prompts, ran the test, built and deployed the game, and made this film. The AI judge agents that scored the work during the build are Claude subagents, not people.
 
 ## How the film is made
 
