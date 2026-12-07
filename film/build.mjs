@@ -146,19 +146,19 @@ const vo = (k, at) => { const d = r3(VOJ(k).end.at(-1) + 0.15); cue('vo_n_' + k,
 const takeOf = (shotId, line) => { const j = shot(shotId), f = JSON.parse(j.dumps.film), go = j.marks.find(m => m.label === 'go').t; const e = f.log.find(e => e.kind === 'take' && e.line === line); const act = +e.act.replace('act', ''); const L = GA[act].lines[line]; const tk = L.takes.find(x => x && e.file.endsWith('/' + x.file)); return { act, L, tk, onset: r3(go + e.sw - f.mark + (L.onset_ms - tk.start_ms) / 1000), back: r3(go + e.back - f.mark), opera: GA[act].source_ref.opera.split(',')[0] } }
 {
   const s = new Scene('s01', 0, '#000'), t = s.start
-  const M = [['a1-mont', 0, 'a1_mont'], ['a4-mont', 0, 'a4_mont'], ['a6-mont', 0, 'a6_mont'], ['a3-nonna', 1, 'a3_nonna']]
+  const M = [['open-a1', 0, 'open_a1'], ['a4-mont', 0, 'a4_mont'], ['a6-mont', 0, 'a6_mont'], ['a3-nonna', 1, 'a3_nonna']]
   s.add('<div style="position:absolute;left:0;top:640px;width:1920px;height:440px;background:linear-gradient(180deg,rgba(0,0,0,0),rgba(10,6,6,.86) 45%);z-index:25"></div>')
   let at = t, M0end = t
   M.forEach(([id, line, wav], i) => {
-    const k = takeOf(id, line), D = r3(Math.min(3.1, k.back - k.onset + 0.1)), from = r3(k.onset - 0.3)
+    const k = takeOf(id, line), pre = i === 0 ? 3.4 : 0.3, D = r3(i === 0 ? k.back - k.onset + pre + 0.3 : Math.min(3.1, k.back - k.onset + 0.1)), from = r3(k.onset - pre)
     s.video('v' + i, id, from, at, D, 'z-index:' + (2 + i) + ';transform-origin:50% 42%')
     s.tl('tl.fromTo("' + s.q('v' + i) + '",{scale:1.16},{scale:1.22,duration:' + D + ',ease:"none"},' + r3(at - t) + ');')
     cue(wav, from, D + 0.06, at, { norm_lufs: -15, fin: 0.01, fout: 0.06 })
     const op = s.text('o' + i, esc(k.opera), 'left:120px;top:690px;z-index:30;letter-spacing:0.04em;' + mono(36, C.gold))
     const or = s.text('r' + i, esc(k.L.en), 'left:120px;top:752px;width:1680px;z-index:30;text-decoration:line-through;text-decoration-thickness:3px;' + big(52, 'rgba(246,240,228,.62)'))
     const wr = s.text('w' + i, esc(k.tk.en), 'left:120px;top:830px;width:1680px;z-index:30;' + big(fit(k.tk.en, 108, 1680), C.gold, 'font-style:italic;font-weight:500;'))
-    s.tl('tl.set(["' + op + '","' + or + '"],{opacity:1},' + r3(at - t) + ');')
-    s.show(wr, at + 0.35, { y: 18, d: 0.3 })
+    s.tl('tl.set(["' + op + '","' + or + '"],{opacity:1},' + r3(at - t + pre - 0.3) + ');')
+    s.show(wr, at + pre + 0.05, { y: 18, d: 0.3 })
     s.tl('tl.set(["' + op + '","' + or + '","' + wr + '"],{opacity:0},' + r3(at + D - t) + ');')
     at = r3(at + D); if (i === 1) M0end = at
   })
@@ -207,7 +207,7 @@ const takeOf = (shotId, line) => { const j = shot(shotId), f = JSON.parse(j.dump
   const a0 = nEnd + 2.0
   s.clearAt(a0); s.tl('tl.to("' + s.q('nt') + '",{opacity:0,duration:0.25},' + r3(a0 - t) + ');')
   const vn = vo('note', a0 + 0.2)
-  label(s, 'l3', 'THE LEAD AGENT’S SESSION LOG AFTER THE NOTE · EVERY AGENT IT STARTED', a0 + 0.1)
+  label(s, 'l3', 'THE LEAD AGENT’S SESSION LOG · EVERY AGENT IT STARTED, 19:08 TO 19:59 UTC', a0 + 0.1)
   const AR = D('after_note.json').rows.filter(r => r.utc >= '19:08'), half = Math.ceil(AR.length / 2), span = 5.6
   const tk = AR.map((r, i) => r3(a0 + 0.5 + i / (AR.length - 1) * span))
   AR.forEach((r, i) => { const hot = /K8/.test(r.agent); s.show(s.text('ag' + i, esc(r.utc + '  ' + r.tool + '  ' + r.agent), 'left:' + (120 + Math.floor(i / half) * 860) + 'px;top:' + (170 + (i % half) * 56) + 'px;white-space:nowrap;' + mono(34, hot ? C.gold : '#E9DFCC', hot ? 'font-weight:500;' : '')), tk[i], { y: 0, d: 0.08 }) })
@@ -257,7 +257,9 @@ const takeOf = (shotId, line) => { const j = shot(shotId), f = JSON.parse(j.dump
   })
   const sk = A1.lines[0].takes[0]
   s.show(s.text('nw', esc('new words: “' + sk.it + '” (' + sk.en + ')'), 'left:120px;top:560px;' + big(60, C.gold, 'font-style:italic;')), t + 1.5)
-  s.show(s.text('src', 'the real request, plan_w00_t1_k1.json · answered in ' + N.socks.secs + ' s', 'left:120px;top:680px;' + mono(38, '#C9BEAC')), t + 1.7, { y: 4 })
+  s.show(s.text('src', 'the real request, plan_w00_t1_k1.json · answered in ' + N.socks.secs + ' s', 'left:120px;top:650px;' + mono(34, '#C9BEAC')), t + 1.7, { y: 4 })
+  s.video('tp', 'term-plan', 0, t + 2.0, 2.9, 'left:120px;top:710px;width:1680px;height:330px;object-fit:cover;object-position:0 0;z-index:3')
+  s.tl('tl.fromTo("' + s.q('tp') + '",{opacity:0},{opacity:1,duration:0.2},2.0);')
   const L0 = t + Math.max(5.1, v2 - 1.0)
   s.clearAt(L0); s.tl('tl.to(["#s05-b0","#s05-b1","#s05-b2"],{opacity:0,duration:0.25},' + r3(L0 - t) + ');')
   const row = (k, y, lab, png, txt, at) => {
@@ -339,8 +341,8 @@ const takeOf = (shotId, line) => { const j = shot(shotId), f = JSON.parse(j.dump
   s.show(s.text('h', 'Then the player gets the same tool: type a wrong line, and she sings it.', 'left:120px;top:110px;width:1680px;' + big(80, C.cream)), t + 0.15)
   const tries = N.encore.tries
   label(s, 'l', '7 DEC, AFTER THE BUILD · TOUKO URSIN’S MEMO LINE, TYPED INTO THE ENCORE', t + 1.0, { top: 340, size: 34 })
-  ;[0, 1].forEach(i => s.show(s.text('y' + i, esc('try ' + (i + 1) + ', ' + tries[i].utc + ' UTC · Scribe heard “' + tries[i].heard + '”'), 'left:120px;top:' + (420 + i * 80) + 'px;' + mono(42, '#E9DFCC')), t + 1.4 + i * 0.7, { y: 4 }))
-  const vAt = t + 3.6, vFrom = 5.4, playV = N.encore.capture.play_at_s
+  ;[].forEach(i => s.show(s.text('y' + i, esc('try ' + (i + 1) + ', ' + tries[i].utc + ' UTC · Scribe heard “' + tries[i].heard + '”'), 'left:120px;top:' + (420 + i * 80) + 'px;' + mono(42, '#E9DFCC')), t + 1.4 + i * 0.7, { y: 4 }))
+  const vAt = t + 2.2, vFrom = 5.6, playV = N.encore.capture.play_at_s
   const on = vAt + (playV - vFrom) + 3.58, done = on + 2.9
   const D = done + 1.8 - t
   s.video('v', 'enc-memo2-4k', vFrom, vAt, t + D - vAt, 'z-index:20;transform-origin:0 0')
@@ -382,28 +384,28 @@ const takeOf = (shotId, line) => { const j = shot(shotId), f = JSON.parse(j.dump
   s.show(s.text('f', 'So the agents composed the whole act again, changing only the line.', 'left:120px;top:340px;width:1680px;' + big(90, C.cream)), F + 0.1)
   s.fin(Math.max(F + 3.2, t + va + 0.8) - t)
 }
-// ---------- 8b. the re-render, in the game ----------
+// ---------- 8b. finale: the re-render in the game, then the curtain ----------
 {
   const s = new Scene('s08b', 0, '#000'), t = s.start
-  const vFrom = 5.4, D = 6.6
+  const k0 = takeOf('a3-nonna', 0), k1 = takeOf('a3-nonna', 1), vFrom = r3(k0.onset - 1.2), PLAY = r3(k1.back - vFrom + 0.8), D = r3(PLAY + 4.6)
   s.video('v', 'a3-nonna', vFrom, t, D, 'z-index:2;transform-origin:50% 40%')
-  s.tl('tl.fromTo("' + s.q('v') + '",{scale:1.12},{scale:1.18,duration:' + D + ',ease:"none"},0);')
-  cue('a3_nonna', vFrom, D + 0.6, t - 0.2, { norm_lufs: -15, fin: 0.2, fout: 0.6 })
-  s.show(s.text('tg', esc(R7.act3.rerender + ' of the ' + R7.act3.of + ' Act III wrong lines are made this way. This one, “that grandma cooks”, was refused first.'), 'left:120px;top:780px;width:1100px;padding:18px 26px;background:rgba(18,13,12,.86);z-index:30;' + big(46, C.cream)), t + 0.6, { y: 6 })
+  s.tl('tl.fromTo("' + s.q('v') + '",{scale:1.1},{scale:1.2,duration:' + D + ',ease:"none"},0);')
+  cue('a3_nonna', vFrom, PLAY + 1.2, t - 0.1, { norm_lufs: -15, fin: 0.1, fout: 1.2 })
+  s.show(s.text('tg', esc(R7.act3.rerender + ' of the ' + R7.act3.of + ' Act III wrong lines are made this way. This one, “that grandma cooks”, was refused first.'), 'left:120px;top:60px;width:1100px;padding:18px 26px;background:rgba(18,13,12,.86);z-index:30;' + big(46, C.cream)), t + 0.4, { y: 6 })
+  s.hide(s.q('tg'), t + 4.6)
+  cue('sfx_applause', 0, 5.6, t + PLAY - 0.6, { gain_db: -9, fin: 0.3, fout: 2.2 })
+  s.curtain(t + PLAY, null, 'The Prompter', 'Play it: hk-season-2.fly.dev', { close: 0.9, lineSize: 52 })
   s.drift = 1.0
   s.fin(D)
 }
-// ---------- 11. end ----------
+// ---------- 11. credits ----------
 {
   const s = new Scene('s11', 0, C.night), t = s.start
-  s.show(s.text('t', 'The Prompter', 'left:0;width:1920px;top:190px;text-align:center;' + big(170, C.cream)), t + 0.1, { y: 30 })
-  s.show(s.text('u', 'Play it: hk-season-2.fly.dev', 'left:0;width:1920px;top:410px;text-align:center;' + mono(56, C.gold)), t + 0.5, { y: 6 })
-  s.show(s.text('b', 'Built by ' + N.team.name + ' with AI agents (Claude).', 'left:0;width:1920px;top:540px;text-align:center;' + big(72, C.cream, 'font-style:italic;')), t + 0.9)
-  s.show(s.text('e', 'Singing and score: Eleven Music · Listening: ElevenLabs Scribe · Narration: ElevenLabs text to speech · Applause and whispers: ElevenLabs Sound Effects', 'left:210px;width:1500px;top:680px;text-align:center;' + mono(40, '#C9BEAC')), t + 1.3, { y: 4 })
-  s.show(s.text('m', 'Every number with its source: hk-season-2-bts.fly.dev', 'left:210px;width:1500px;top:860px;text-align:center;' + mono(40, '#C9BEAC')), t + 1.7, { y: 4 })
-  cue('sfx_applause', 0, 5.0, t - 0.4, { gain_db: -13, fin: 0.4, fout: 2.0 })
-  cue('act1', 39.0, 7.6, t - 0.2, { norm_lufs: -21, fin: 0.5, fout: 2.5 })
-  s.fin(6.2)
+  s.show(s.text('b', 'Built by ' + N.team.name + ' with AI agents (Claude).', 'left:0;width:1920px;top:300px;text-align:center;' + big(72, C.cream, 'font-style:italic;')), t + 0.1)
+  s.show(s.text('e', 'Singing and score: Eleven Music · Listening: ElevenLabs Scribe · Narration: ElevenLabs text to speech · Applause and whispers: ElevenLabs Sound Effects', 'left:210px;width:1500px;top:460px;text-align:center;' + mono(40, '#C9BEAC')), t + 0.3, { y: 4 })
+  s.show(s.text('m', 'Every number with its source: hk-season-2-bts.fly.dev', 'left:210px;width:1500px;top:700px;text-align:center;' + mono(40, '#C9BEAC')), t + 0.5, { y: 4 })
+  cue('act1', 39.0, 5.6, t - 0.6, { norm_lufs: -21, fin: 0.5, fout: 2.5 })
+  s.fin(5.0)
 }
 
 // the score: one Eleven Music instrumental under the whole film from the title on, ducked under every foreground sound

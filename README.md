@@ -7,7 +7,7 @@ A behind-the-scenes film of how AI agents (Claude), directed by Touko Ursin, bui
 
 ## The film
 
-It opens on four wrong lines captured from the live game (Mozart, Donizetti, Verdi), then the title, Touko Ursin's direction (his voice memo, the agents' first game Runo, the note that made them drop it, and every agent the lead agent started after it, replayed from its session log: `film/data/after_note.json`), the four steps below on the real files and sounds, the game's Encore, and Eleven Music refusing Act III, ending on a re-rendered Act III line in the game. About 2:51.
+It opens on a miss in the live game (the Countess sings "Where are my socks" inside Mozart), then three more wrong lines (Donizetti, Mozart, Verdi), then the title, Touko Ursin's direction (his voice memo, the agents' first game Runo, the note that made them drop it, and every agent the lead agent started after it, replayed from its session log: `film/data/after_note.json`), the four steps below on the real files and sounds, the game's Encore, and Eleven Music refusing Act III, ending on two re-rendered Act III lines in the game, applause and the curtain. About 2:57.
 
 ## The method, as the film shows it
 

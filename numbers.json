@@ -352,5 +352,11 @@
   "line_from_s": 18.4,
   "line_to_s": 22,
   "src": "game web/audio/act2/orig.mp3 and content-raw/act2/w04_t2_k2.mp3 (plan keeps 0-18,400 ms, sings 3,600 ms); the same 2.5 s before the line from each"
+ },
+ "after_note": {
+  "from_utc": "19:08",
+  "to_utc": "19:59",
+  "agents": 25,
+  "src": "film/data/after_note.json: Agent tool calls in the lead session log, 19:08:15 (six ideators) to 19:59:12 (baseline test K8)"
  }
 }
