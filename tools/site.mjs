@@ -12,7 +12,7 @@ const rows = [
   ['Tokens at each reset / kept after it', N.resets.show_trigger + ' / ' + N.resets.show_kept, 'compact_boundary rows (preTokens ' + N.resets.at_tokens_min + '–' + N.resets.at_tokens_max + ', postTokens ' + N.resets.kept_tokens_min + '–' + N.resets.kept_tokens_max + ')'],
   ['Lead agent tool calls', N.tool_calls.show + ' in ' + N.tool_calls.minutes + ' min', 'film/data/timeline.json: rows that are not Poll waits'],
   ['Subagents started by the lead', N.subagents.show, N.subagents.src],
-  ['RUNO (lives 1–5)', N.runo.show_calls + ' tool calls in ' + N.runo.show_min + ' min; judges ' + N.runo.judges_r1.join(' and ') + '; dropped ' + N.runo.dropped_utc, 'film/data/timeline.json rows 16:58:06–18:44:58; judges: rounds.jsonl round 1'],
+  ['RUNO (lives 2–5)', N.runo.show_calls + ' tool calls in ' + N.runo.show_min + ' min; judges ' + N.runo.judges_r1.join(' and ') + '; dropped ' + N.runo.dropped_utc, 'film/data/timeline.json rows from 16:58:06 up to (not including) 18:44:58; judges: rounds.jsonl round 1'],
   ['The 18:52 note', N.note.words + ' words, typed ' + N.note.sent_utc + ', reached the lead ' + N.note.arrived_utc + ' (' + N.note.relay + '), acted on ' + N.note.react_s + ' s later', N.note.src],
   ['Ideas', N.ideas.ideas + ' ideas from ' + N.ideas.ideators + ' ideators, ' + N.ideas.spikes + ' spikes, ' + N.ideas.judges + ' judges', N.ideas.src],
   ['The one test before building', N.baseline.show + ' (log-mel ' + N.baseline.after_with + ' vs ' + N.baseline.after_without + '; before the changed line the re-render was closer in ' + N.baseline.before_rr + ')', 'proof/baseline in the repo: cases.jsonl (blob 53de8f99, committed d60db08 19:48:43 UTC), results dc54756 19:59:00'],

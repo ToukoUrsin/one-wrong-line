@@ -5,7 +5,7 @@ The lead log holds keys and account data: only short, scrubbed excerpts leave it
 import json, sys, re, os
 LS, F1, GAME, MEMO, RT, OUT = sys.argv[1:7]
 BAN = re.compile(r'helios|hsec|token|secret|passw|api[_-]?key|@|bearer|authorization|cookie|veikka|marc|samu|victor|kip|jakub|ursin|touko|/home/|/bulk|oy\b', re.I)
-REDACT = re.compile(r'\S*/tmp/claude\S*|helios\S*|hsec\S*|\S*/home/\S*|\S*/bulk\S*|\S*@\S*|[\w.-]*secret\w*|\btoken=\S*', re.I)
+REDACT = re.compile(r'~/\S*|\S*127\.0\.0\.1\S*|\S*localhost:\d+\S*|sks190\S*|\S*-home-ubuntu\S*|\S*/tmp/claude\S*|helios\S*|hsec\S*|\S*/home/\S*|\S*/bulk\S*|\S*@\S*|[\w.-]*secret\w*|\btoken=\S*', re.I)
 def clean(s, n=88):
     s = REDACT.sub('[…]', ' '.join(str(s).split()))
     return s[:n] + ('…' if len(s) > n else '')

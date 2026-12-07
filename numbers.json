@@ -48,8 +48,8 @@
  "tool_calls": {
   "lead": 4854,
   "show": "4,854",
-  "minutes": 538,
-  "src": "lead-timeline.jsonl rows minus Poll waits (spikes/log-is-the-score/phases.json)"
+  "minutes": 537,
+  "src": "film/data/timeline.json (lead-timeline.jsonl): 5,798 rows, 4,854 not Poll waits, 16:40:55-01:37:53 (537 min)"
  },
  "subagents": {
   "count": 69,
