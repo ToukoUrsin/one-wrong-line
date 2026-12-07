@@ -291,7 +291,8 @@
  "film_ai": {
   "score": "Eleven Music instrumental generated for this film (POST /v1/music, music_v2_5, 140 s; request in film/score.json), under the cards",
   "applause": "the game's own applause sound (ElevenLabs sound effects)",
-  "roomtone": "ElevenLabs sound effects"
+  "roomtone": "ElevenLabs sound effects",
+  "narration": "ElevenLabs text to speech (premade voice, eleven_multilingual_v2; script and settings in film/vo.json, made by tools/vo.py); labelled on screen as an AI voice"
  },
  "recipe": {
   "compose": {

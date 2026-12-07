@@ -47,7 +47,7 @@ Game footage is captured from the live game in its film mode (`?film=1`: the rea
 ## What is real, what is made, what is simulated
 
 - **Real:** the game footage, every sung take you hear (the files the game plays, from logged Eleven Music calls), the waveforms (drawn from those files), the request bodies, error messages, log rows and timestamps, Touko Ursin's voice memo and note, the Encore try (a live call to the deployed game).
-- **Made for the film:** layout, type, the step diagrams, the mix, and the score under the cards (one Eleven Music instrumental generated for this film; request in `film/score.json`). No narrator, no text-to-speech, no generated video.
+- **Made for the film:** layout, type, the step diagrams, the mix, and the score under the cards (one Eleven Music instrumental generated for this film; request in `film/score.json`). The narration: an ElevenLabs text-to-speech voice (premade voice, `eleven_multilingual_v2`) reading a script written for this film; script and settings in `film/vo.json`, made with `tools/vo.py`, labelled on screen as an AI voice. Whispers, applause and room tone: ElevenLabs Sound Effects. No generated video.
 - **Simulated:** nothing.
 
 ## Limits

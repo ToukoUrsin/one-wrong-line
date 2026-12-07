@@ -1,0 +1,23 @@
+{
+ "voice_id": "JBFqnCBsd6RMkjVDRZzb",
+ "model_id": "eleven_multilingual_v2",
+ "voice_settings": {
+  "stability": 0.5,
+  "similarity_boost": 0.75,
+  "style": 0.15
+ },
+ "lines": {
+  "n_intro": "This is The Prompter. Miss your cue, and the opera singer sings the wrong line. Two hundred and fifty-seven of them, made by AI agents in one night.",
+  "n_brief": "That was Touko Ursin's brief. On the night, the agents' first game, Runo, scored about six out of ten with their own AI judges. At 18:52, Touko sent one note.",
+  "n_note": "They dropped Runo, and picked a new idea out of a hundred and fifty.",
+  "n_how": "The hard part: changing one line inside a finished song. Step one: compose the aria once, and store it for editing.",
+  "n_step2": "Step two: re-sing just that line, and keep the rest. The original. Then one line changed.",
+  "n_test": "Tested on thirty lines before building: changing one line beat re-singing the whole song in twenty-one.",
+  "n_step3a": "Step three: Scribe listens. This take, it couldn't make out.",
+  "n_step3b": "This one, word for word.",
+  "n_step4a": "Step four. Just before the line, the music drifts. The original. Then the take.",
+  "n_step4b": "So the game switches to the take only for the line.",
+  "n_act3": "One act fought back. Verdi's public-domain libretto was refused fifty-four times as copyrighted. So the agents composed that whole act again.",
+  "n_encore": "The last wrong line is yours. Touko typed his own."
+ }
+}
