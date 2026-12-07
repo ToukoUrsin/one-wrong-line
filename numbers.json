@@ -286,7 +286,7 @@
  },
  "lives_montage_src": "reset times from resets.json n=7..13",
  "film_ai": {
-  "score": "Eleven Music: the instrumental take of the game's Act I (night's file orig_3101_instrumental.mp3) under the direction and step scenes",
+  "score": "Eleven Music instrumental generated for this film (POST /v1/music, music_v2_5, 140 s; request in film/score.json), under the cards",
   "applause": "the game's own applause sound (ElevenLabs sound effects)",
   "roomtone": "ElevenLabs sound effects"
  },
@@ -331,5 +331,16 @@
    "src": "film/data/act3_calls.json (status-400 rows of content-raw/calls.jsonl), film/data/act3_refusals.json (response bodies), film/data/takes.json (act 3: 38 rerender of 46 kept)",
    "status": 400
   }
+ },
+ "operas": {
+  "show": {
+   "act1": "Le nozze di Figaro (1786)",
+   "act2": "Don Giovanni (1787)",
+   "act3": "La traviata (1853)",
+   "act4": "L'elisir d'amore (1832)",
+   "act5": "Il barbiere di Siviglia (1816)",
+   "act6": "Don Giovanni (1787)"
+  },
+  "src": "game repo web/data/actN.json source_ref.opera (public-domain libretti)"
  }
 }

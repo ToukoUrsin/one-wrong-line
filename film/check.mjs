@@ -20,6 +20,7 @@ const bad = []
 for (const raw of shown) {
   const s = strip(raw)
   if (data.includes(JSON.stringify(s).slice(1, -1))) continue          // verbatim excerpt of a real file
+  const parts = s.split(/\s{2,}/); if (parts.length > 2 && parts.every(p => data.includes(JSON.stringify(p)) || (/^\d+$/.test(p) && new RegExp(':\\s*' + p + '[,}\\s]').test(data)))) continue   // a row of a real file, fields shown verbatim
   const im = s.match(/^(\d+)\. (.+)$/); if (im && ideas.some(i => i.n === +im[1] && i.title === im[2])) continue   // a row of the 150-idea list
   for (const m of s.matchAll(/\d[\d,.:]*\d|\d/g)) {
     const tok = m[0]

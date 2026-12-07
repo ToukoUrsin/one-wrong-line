@@ -37,7 +37,7 @@ for c in cfg['cues']:
             body = np.sin(2 * np.pi * (1800 + 400 * rng.random()) * t) * 0.4
             env = np.exp(-t / 0.0035)
             s = (n * 0.6 + body) * env * db(c.get('gain_db', -20)) * (0.75 + 0.5 * rng.random())
-            i = int(tc * SR); mix[i:i + L, 0] += s; mix[i:i + L, 1] += s * 0.9
+            i = int(tc * SR); tgt = bed if c.get('bus') == 'bed' else mix; tgt[i:i + L, 0] += s; tgt[i:i + L, 1] += s * 0.9
         report.append(('clicks', len(c['clicks']))); continue
     x = load(c['src'])
     a = int(round(c.get('from', 0) * SR)); d = int(round(c['dur'] * SR))

@@ -1,0 +1,12 @@
+{
+ "endpoint": "POST https://api.elevenlabs.io/v1/music?output_format=mp3_44100_192",
+ "request": {
+  "prompt": "Instrumental opera-house pit orchestra underscore for a light, witty behind-the-scenes documentary about a comic opera game. Pizzicato strings, bassoon and clarinet figures, soft harpsichord, gentle timpani, steady 96 BPM in 4/4, opera buffa feel, warm and curious, even dynamics with no long silences, no vocals, no choir.",
+  "music_length_ms": 150000,
+  "model_id": "music_v2_5",
+  "force_instrumental": true
+ },
+ "returned_s": 140,
+ "used": "first 134.0 s, looped under the film from the title on, ducked 18 dB under every foreground sound (tools/mix.py)",
+ "made_utc": "2026-12-07T07:59Z"
+}

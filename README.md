@@ -5,12 +5,16 @@ A behind-the-scenes film of how AI agents (Claude), directed by Touko Ursin, bui
 - Film and every number with its source: https://hk-season-2-bts.fly.dev
 - The game: https://hk-season-2.fly.dev (code: github.com/ToukoUrsin/prompter)
 
+## The film
+
+It opens on six wrong lines from six arias, captured from the live game (Mozart, Donizetti, Rossini, Verdi), then shows Touko Ursin's direction, the four steps below on the real files and sounds, Eleven Music refusing Act III, one card on the night, and the game's Encore.
+
 ## The method, as the film shows it
 
 1. **Compose the aria once, and keep it editable.** `POST /v1/music/detailed` with `model_id: music_v2_5`, a composition plan (a 6,000 ms intro, then one 5,000 ms chunk per line of a public-domain libretto) and `store_for_inpainting: true`.
 2. **Ask for one line again, keep the rest.** A plan of three chunks: the stored song from 0 to 6.0 s, 5.0 s of new words, the stored song from 11.0 to 51.0 s (`plan_w00_t1_k1.json`, the first wrong line of the night, "Dove sono i miei calzini?", answered in 3.7 s).
 3. **Let Scribe listen.** Each take goes through ElevenLabs Scribe; a take is kept only if Scribe hears at least 60% of the wrong line's words. The film plays two takes of "Vorrei un gelato...": take 1 was heard as "povero io un gelo de frisi e" (33%, thrown away), take 2 as "vorrei un gelato e" (100%, kept). 257 of 264 wrong lines are in the game.
-4. **Switch on the beat.** On a miss the game crossfades to the wrong take in 40 ms on the line's downbeat and back when the line ends (`web/game.js` line 67 in the game repo).
+4. **Switch on the beat.** The game plays the original recording and, on a miss, crossfades to the wrong take in 40 ms on the line's downbeat and back when the line ends (`web/game.js` line 67 in the game repo). A re-sung take drifts from the original just before the line (0 of 30 below), and this is why that part of the take is never played.
 
 ## The measured numbers
 
@@ -19,7 +23,7 @@ Every number in the film, on the site and here is in [numbers.json](numbers.json
 - **21 of 30 on the pre-registered measure (27 of 30 just after the line, 0 of 30 just before it).** The one test before building: re-sing one line (step 2) vs sing the whole song again with one line changed, 30 cases fixed in git first. On the primary measure (log-mel correlation over all the kept music) re-singing one line was closer in 21 of 30 (0.9745 vs 0.9595, 95% CI of the paired difference [0.0061, 0.0242]). Just after the changed line it won 27 of 30; just before it, it lost all 30. Files in [proof/baseline](proof/baseline): `RESULT.md`, `stats.json`, `cases.jsonl` (blob 53de8f99, committed in d60db08 at 19:48:43 UTC, before any generation; results in dc54756 at 19:59:00).
 - **Act III: 54 refusals.** Eleven Music answered 54 inpainting requests on the Act III recording (Verdi and Piave, 1853, public domain) with status 400 `copyrighted_material_detected` between 20:10:04 and 20:13:00 UTC. The way round was a same-seed re-render of the whole act with only that line changed; 38 of the 46 Act III wrong lines in the game are made that way. Rows: `film/data/act3_calls.json` (the 400 rows of the night's Eleven Music call log) and `film/data/act3_refusals.json` (the response bodies). A single retry of one refused request on 7 Dec was accepted, so the filter is not fixed.
 - **The night.** 16:40 to 01:37 UTC, 4,854 lead tool calls (`jq '[.[]|select(.[1]!="Poll")]|length' film/data/timeline.json`), 69 subagents, 15 memory resets (`jq length film/data/resets.json`).
-- **Encore, live.** The film ends on a real call to the game's Encore (POST `/api/encore`): the third try sang Touko's memo line "And see what we could win." The first two came back as "See what we could have been." and "and see what we could be." Anyone can try it on the game's Encore screen.
+- **Encore, live, after the build.** On 7 Dec (03:36, 03:49 and 03:51 UTC) Touko's memo line was typed into the game's Encore (POST `/api/encore`) three times. Scribe heard the first two as "See what we could have been." and "and see what we could be."; the third sang "And see what we could win." The film shows all three and plays the third. Anyone can try it on the game's Encore screen.
 
 ## Human direction and what the agents did
 
@@ -43,7 +47,7 @@ Game footage is captured from the live game in its film mode (`?film=1`: the rea
 ## What is real, what is made, what is simulated
 
 - **Real:** the game footage, every sung take you hear (the files the game plays, from logged Eleven Music calls), the waveforms (drawn from those files), the request bodies, error messages, log rows and timestamps, Touko Ursin's voice memo and note, the Encore try (a live call to the deployed game).
-- **Made for the film:** layout, type, the step diagrams, the mix. No narrator, no text-to-speech, no generated video.
+- **Made for the film:** layout, type, the step diagrams, the mix, and the score under the cards (one Eleven Music instrumental generated for this film; request in `film/score.json`). No narrator, no text-to-speech, no generated video.
 - **Simulated:** nothing.
 
 ## Limits

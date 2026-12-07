@@ -18,6 +18,7 @@ const rows = [
   ['Step 4: the switch', R7.switch.xf_ms + ' ms equal-power crossfade on the line’s downbeat, back when the line ends', R7.switch.src],
   ['Act III refusals', R7.act3.refused + ' requests refused with ' + R7.act3.reason + ', ' + R7.act3.first_utc + '–' + R7.act3.last_utc + ' UTC; ' + R7.act3.rerender + ' of ' + R7.act3.of + ' Act III wrong lines are same-seed re-renders', R7.act3.src],
   ['The night', N.session.show_start + '–' + N.session.show_end + ' UTC; ' + N.tool_calls.show + ' lead tool calls; ' + N.subagents.show + ' subagents; ' + N.resets.show + ' memory resets', N.tool_calls.src + '; ' + N.subagents.src + '; ' + N.resets.src],
+  ['Film score', N.film_ai.score, 'film/score.json'],
   ['Encore, three live tries', N.encore.tries.map(t => t.utc + ' UTC heard “' + t.heard + '” (' + t.sung_s + ' s)').join('; ') + '; the film shows the third', N.encore.src],
 ]
 const html = `<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
@@ -44,7 +45,7 @@ h2{font-size:30px;font-weight:500;margin:44px 0 8px}
 <h2>Every number, with its source</h2>
 <table>${rows.map(r => '<tr><td>' + esc(r[0]) + '</td><td>' + esc(r[1]) + '</td><td>' + esc(r[2]) + '</td></tr>').join('')}</table>
 <h2>What is real, what is not</h2>
-<p>Real: the game footage (captured from the live game, its sound rebuilt from the game's own sound log), every sung take you hear (logged Eleven Music calls, the files the game plays), the waveforms (drawn from those audio files), the request bodies, log lines, error messages and timestamps, Touko Ursin's voice memo and note, and the Encore try (a live call to the game). Made for this film: layout, type, the step diagrams and the mix. No narrator, no text-to-speech, no generated video. The AI judge agents that scored our work during the build are Claude subagents, not people; no person listened to the game's final mix during the build.</p>
+<p>Real: the game footage (captured from the live game, its sound rebuilt from the game's own sound log), every sung take you hear (logged Eleven Music calls, the files the game plays), the waveforms (drawn from those audio files), the request bodies, log lines, error messages and timestamps, Touko Ursin's voice memo and note, and the Encore try (a live call to the game). Made for this film: layout, type, the step diagrams, the mix and the score under the cards (one Eleven Music instrumental made for this film). No narrator, no text-to-speech, no generated video. The AI judge agents that scored our work during the build are Claude subagents, not people; no person listened to the game's final mix during the build.</p>
 <p>Built by ${N.team.name} with AI agents (Claude).</p>
 </main></body></html>`
 fs.mkdirSync(path.join(ROOT, 'site'), { recursive: true })
