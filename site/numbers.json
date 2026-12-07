@@ -224,7 +224,7 @@
  "memo": {
   "date": "1 Dec 2026",
   "seconds": "65.8",
-  "src": "Apple Watch voice memo 2026-12-01T12:04:27Z, Touko Ursin's own voice; clips 0.44-5.32 s and 56.78-64.38 s; words as ElevenLabs Scribe heard them (film/data/memo_words.json)"
+  "src": "Apple Watch voice memo 2026-12-01T12:04:27Z, Touko Ursin's own voice; clips 0.44-5.32 s, 10.89-18.02 s and 56.78-64.38 s; words as ElevenLabs Scribe heard them (film/data/memo_words.json)"
  },
  "team": {
   "name": "Touko Ursin",
@@ -358,5 +358,15 @@
   "to_utc": "19:59",
   "agents": 25,
   "src": "film/data/after_note.json: Agent tool calls in the lead session log, 19:08:15 (six ideators) to 19:59:12 (baseline test K8)"
+ },
+ "takes_kind": {
+  "inpaint": 208,
+  "rerender": 49,
+  "of": 257,
+  "src": "film/data/takes.json grouped by kind (act 1-6: inpaint 24/41/8/34/45/56, rerender 0/2/38/3/3/3)"
+ },
+ "act3_retry": {
+  "date": "7 Dec",
+  "src": "README: a single retry of one refused Act III request on 7 Dec 2026 was accepted"
  }
 }
