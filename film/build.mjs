@@ -162,7 +162,7 @@ const takeOf = (shotId, line) => { const j = shot(shotId), f = JSON.parse(j.dump
     s.tl('tl.set(["' + op + '","' + or + '","' + wr + '"],{opacity:0},' + r3(at + D - t) + ');')
     at = r3(at + D); if (i === 1) M0end = at
   })
-  s.add('<div id="s01-pg" class="k" style="left:0;top:0;width:1920px;height:260px;background:linear-gradient(180deg,rgba(10,6,6,.9),rgba(10,6,6,0));z-index:28"></div>')
+  s.add('<div id="s01-pg" class="k" style="left:0;top:0;width:1920px;height:300px;background:linear-gradient(180deg,rgba(10,6,6,.98) 0,rgba(10,6,6,.98) 66%,rgba(10,6,6,0));z-index:28"></div>')
   const pr = s.text('pr', 'An opera game AI agents made in one night. Miss your cue, and she sings the wrong line.', 'left:160px;width:1600px;top:40px;text-align:center;z-index:30;' + big(72, C.cream))
   s.tl('tl.set(["' + s.q('pg') + '","' + pr + '"],{opacity:1},0.15);tl.to("' + pr + '",{opacity:0,duration:0.3},' + r3(M0end - t - 0.3) + ');')
   s.drift = 1.0
