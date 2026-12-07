@@ -224,7 +224,7 @@
  "memo": {
   "date": "1 Dec 2026",
   "seconds": "65.8",
-  "src": "Apple Watch voice memo 2026-12-01T12:04:27Z, Touko Ursin's own voice; clips 0.44-5.32 s, 10.89-18.02 s and 56.78-64.38 s; words as ElevenLabs Scribe heard them (film/data/memo_words.json)"
+  "src": "Apple Watch voice memo 2026-12-01T12:04:27Z, Touko Ursin's own voice; clips 0.44-5.32 s and 56.78-64.38 s; words as ElevenLabs Scribe heard them (film/data/memo_words.json)"
  },
  "team": {
   "name": "Touko Ursin",
@@ -373,6 +373,9 @@
   "maestro_cues": 591,
   "windows": "±45 / 90 / 140 ms",
   "slips": 3,
-  "src": "game repo README (Maestro: 591 syllable cues; Forced Alignment cues), web/index.html timing windows Normal ±45 / 90 / 140 ms, web/game.js lines 298-302 (missStreak tier 1-3 picks takes[tier-1]); a1-mont capture: line 0 take w00_t1, line 1 take w01_t2"
+  "src": "game repo README (Maestro: 591 syllable cues; Forced Alignment cues), web/index.html timing windows Normal ±45 / 90 / 140 ms, web/game.js lines 298-302 (missStreak tier 1-3 picks takes[tier-1]); a1-mont capture: line 0 take w00_t1, line 1 take w01_t2; game repo numbers.json onsets: 88 line onsets, 86 from Forced Alignment, 2 from Scribe",
+  "onsets": 88,
+  "fa_lines": 86,
+  "scribe_lines": 2
  }
 }
