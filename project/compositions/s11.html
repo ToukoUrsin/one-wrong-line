@@ -1,0 +1,48 @@
+<template>
+<style>
+@font-face{font-family:"Garamond";src:url("assets/fonts/garamond.woff2") format("woff2");font-style:normal;font-weight:400 800}@font-face{font-family:"Garamond";src:url("assets/fonts/garamond-italic.woff2") format("woff2");font-style:italic;font-weight:400 800}@font-face{font-family:"Plex Mono";src:url("assets/fonts/IBMPlexMono-Medium.ttf") format("truetype");font-weight:500}@font-face{font-family:"Plex Mono";src:url("assets/fonts/IBMPlexMono-Regular.ttf") format("truetype");font-weight:400}
+#root{position:absolute;inset:0;overflow:hidden;background:#120D0C;color:#1D1915}
+.k{position:absolute;opacity:0}.w{display:inline-block;opacity:0}.ch{opacity:0}
+.cur{position:absolute;top:0;width:962px;height:1080px;z-index:40;background:repeating-linear-gradient(90deg,#5e0c16 0 26px,#86151f 26px 54px,#6c0f19 54px 80px);box-shadow:inset 0 -120px 160px rgba(0,0,0,.45)}
+.curL{left:0;box-shadow:inset -40px 0 70px rgba(0,0,0,.55),inset 0 -120px 160px rgba(0,0,0,.45)}.curR{right:0;box-shadow:inset 40px 0 70px rgba(0,0,0,.55),inset 0 -120px 160px rgba(0,0,0,.45)}
+.sur{position:absolute;left:0;bottom:0;width:1920px;height:170px;background:#241012F2;opacity:0;z-index:45;text-align:center;padding-top:30px;box-sizing:border-box}
+.sur i{display:block;font:italic 500 66px/1.05 Garamond;color:#E2C07A}.sur span{display:block;margin-top:10px;font:400 30px/1 Garamond;color:#E9DFCC}
+.mono{font-family:"Plex Mono",monospace}
+
+</style>
+<div id="root" data-composition-id="s11" data-width="1920" data-height="1080">
+<div id="s11-cam" style="position:absolute;left:0;top:0;width:1920px;height:1080px;transform-origin:50% 50%">
+<div id="s11-cl1" class="cur curL"></div><div id="s11-cr1" class="cur curR"></div>
+<div id="s11-cb1" class="k " style="left:0;width:1920px;top:440px;text-align:center;font:500 120px/1 Garamond;color:#E2C07A;letter-spacing:0.04em;z-index:41">LIFE 15 · 00:52:12</div>
+<div id="s11-a" class="k " style="left:120px;top:120px;width:1700px;font:400 34px/1.35 'Plex Mono',monospace;color:#CFC4B2;">00:52:22  thinking: I'll search the transcript text for &quot;fly deploy&quot; to find the command string.</div>
+<div id="s11-b" class="k " style="left:120px;top:230px;width:1700px;font:400 34px/1.35 'Plex Mono',monospace;color:#F6F0E4;">00:52:24  $ grep -o 'fly deploy…' its-own-session.jsonl   → nothing</div>
+<div id="s11-c" class="k " style="left:120px;top:300px;width:1700px;font:400 34px/1.35 'Plex Mono',monospace;color:#F6F0E4;">00:52:28  read its-own-session.jsonl</div>
+<div id="s11-d" class="k " style="left:120px;top:370px;width:1700px;font:400 34px/1.35 'Plex Mono',monospace;color:#FF6B6B;">File content (268.8MB) exceeds maximum allowed size (256MB).</div>
+<div id="s11-e" class="k " style="left:120px;top:500px;width:1680px;font:400 100px/1.08 Garamond;color:#E2C07A;">Its own memory was too big for it to read.</div>
+<div id="s11-f" class="k " style="left:120px;top:760px;width:1700px;font:400 34px/1.35 'Plex Mono',monospace;color:#F6F0E4;">00:52:36  $ rg -o 'FLY_API_TOKEN -- fly deploy.{0,120}' its-own-session.jsonl   → found</div>
+<div id="s11-g" class="k " style="left:120px;top:830px;width:1700px;font:400 34px/1.35 'Plex Mono',monospace;color:#F6F0E4;">00:54:10  $ fly deploy --remote-only -a hk-season-2</div>
+<div id="s11-h" class="k " style="left:120px;top:930px;font:400 76px/1.08 Garamond;color:#F6F0E4;">1 min 58 s from waking up to a deploy.</div>
+</div>
+</div>
+<script>
+(function(){
+const tl = gsap.timeline({ paused: true });
+tl.fromTo("#s11-cam",{scale:1},{scale:1.025,duration:22,ease:"none"},0);
+tl.set("#s11-cl1",{xPercent:-101},0);tl.set("#s11-cr1",{xPercent:101},0);
+tl.set("#s11-cl1",{xPercent:0},0);tl.set("#s11-cr1",{xPercent:0},0);
+tl.fromTo("#s11-cb1",{opacity:0,y:10},{opacity:1,y:0,duration:0.25,ease:"power3.out"},0.02);
+tl.to("#s11-cb1",{opacity:0,duration:0.12,ease:"power1.in"},1.28);
+tl.to("#s11-cl1",{xPercent:-101,duration:0.5,ease:"power2.inOut"},1.4);tl.to("#s11-cr1",{xPercent:101,duration:0.5,ease:"power2.inOut"},1.4);
+tl.fromTo("#s11-a",{opacity:0,y:0},{opacity:1,y:0,duration:0.2,ease:"power3.out"},1.9);
+tl.fromTo("#s11-b",{opacity:0,y:0},{opacity:1,y:0,duration:0.2,ease:"power3.out"},4);
+tl.fromTo("#s11-c",{opacity:0,y:0},{opacity:1,y:0,duration:0.2,ease:"power3.out"},6);
+tl.fromTo("#s11-d",{opacity:0,y:0},{opacity:1,y:0,duration:0.2,ease:"power3.out"},7);
+tl.fromTo("#s11-e",{opacity:0,y:26},{opacity:1,y:0,duration:0.5,ease:"power3.out"},8.6);
+tl.fromTo("#s11-f",{opacity:0,y:0},{opacity:1,y:0,duration:0.2,ease:"power3.out"},13.4);
+tl.fromTo("#s11-g",{opacity:0,y:0},{opacity:1,y:0,duration:0.2,ease:"power3.out"},15.6);
+tl.fromTo("#s11-h",{opacity:0,y:26},{opacity:1,y:0,duration:0.5,ease:"power3.out"},17.4);
+tl.set({}, {}, 22);
+window.__timelines["s11"] = tl;
+})();
+</script>
+</template>

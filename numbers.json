@@ -1,0 +1,272 @@
+{
+ "_about": "Every number shown in the film, the site and the README comes from this file. Each entry has the value as shown and its source. Sources: the lead agent's session log of the first entry (Claude Code JSONL, private: it holds keys and account data), the first entry's work dir, the game repo (github.com/ToukoUrsin/prompter), and live calls to https://hk-season-2.fly.dev.",
+ "session": {
+  "start_utc": "2026-12-06T16:40:53Z",
+  "end_utc": "2026-12-07T01:37:54Z",
+  "show_start": "16:40",
+  "show_end": "01:37",
+  "hours": "8 h 57 min",
+  "src": "lead session log, first and last row timestamps (spikes/fifteen-lives/lives.json)"
+ },
+ "resets": {
+  "count": 15,
+  "show": "15",
+  "lives": 16,
+  "src": "15 rows type=system subtype=compact_boundary trigger=auto in the lead session log; each followed by a summary row 'This session is being continued from a previous conversation that ran out of context.'",
+  "times": [
+   "16:54",
+   "17:23",
+   "17:45",
+   "18:02",
+   "18:59",
+   "20:04",
+   "20:48",
+   "21:27",
+   "21:51",
+   "22:18",
+   "23:06",
+   "23:24",
+   "23:49",
+   "00:52",
+   "01:34"
+  ],
+  "at_tokens_min": 245027,
+  "at_tokens_max": 250626,
+  "kept_tokens_min": 22308,
+  "kept_tokens_max": 31731,
+  "show_trigger": "about 250,000 tokens",
+  "show_kept": "about 25,000 tokens",
+  "summary_string": "This session is being continued from a previous conversation that ran out of context.",
+  "kept_note": "25,673",
+  "first": {
+   "utc": "16:54:25",
+   "pre_tokens": "245,619",
+   "post_tokens": "25,673",
+   "src": "resets-table.json n=1"
+  }
+ },
+ "tool_calls": {
+  "lead": 4854,
+  "show": "4,854",
+  "minutes": 538,
+  "src": "lead-timeline.jsonl rows minus Poll waits (spikes/log-is-the-score/phases.json)"
+ },
+ "subagents": {
+  "count": 69,
+  "show": "69",
+  "src": "Agent tool calls in the lead session log"
+ },
+ "runo": {
+  "calls": 1232,
+  "show_calls": "1,232",
+  "minutes": 107,
+  "show_min": "107",
+  "commits": 13,
+  "judges_r1": [
+   "6.0",
+   "5.6"
+  ],
+  "dropped_utc": "19:41",
+  "src": "phases.json runo phase 16:58:06-18:44:58 (106.9 min); rounds.jsonl round 1; ledger 19:41:56"
+ },
+ "note": {
+  "sent_utc": "18:52:51",
+  "words": 33,
+  "arrived_utc": "18:58:39",
+  "acted_utc": "18:58:43",
+  "relay": "5 min 48 s",
+  "react_s": 4,
+  "text": "for hackathons put more effort I think on the idea to get it super good but also creative and winning and also put my hackathon framework in there but maybe not three competeing",
+  "src": "Touko's chat message 2026-12-06T18:52:51Z (session 653a1ac8, clause only); relay via orchestrator; lead log queued_command 18:58:39.250Z; first tool call 18:58:43.097Z"
+ },
+ "ideas": {
+  "ideas": 150,
+  "ideators": 6,
+  "spikes": 8,
+  "judges": 10,
+  "src": "first entry ideas.md, pick.md"
+ },
+ "quiet": {
+  "minutes": 18,
+  "calls": 6,
+  "from": "19:41",
+  "to": "19:59",
+  "src": "phases.json baseline phase 19:41:56-19:59:43, 17.8 min, 6 lead tool calls"
+ },
+ "baseline": {
+  "wins": 27,
+  "n": 30,
+  "show": "27 of 30",
+  "ci95": [
+   0.8,
+   1
+  ],
+  "after_with": 0.9743,
+  "after_without": 0.9187,
+  "src": "game repo numbers.json with_without.after_line; bootstrap 10,000 resamples; game repo numbers.json headline[1]: before the edited line the re-render was closer in 30 of 30; cases.jsonl pre-registered in commit d60db08 19:48:43Z, results dc54756 19:59:00Z",
+  "before_rr": "30 of 30",
+  "prereg_utc": "19:48:43",
+  "result_utc": "19:59:00"
+ },
+ "socks": {
+  "call_utc": "20:09:48",
+  "secs": "3.7",
+  "it": "Dove sono i miei calzini?",
+  "en": "Where are my socks?",
+  "src": "first entry content-raw/calls.jsonl line 50; act1/w00_t1_k1.json",
+  "heard": "dove sono i miei calzini",
+  "recall": "1.0",
+  "plan": {
+   "before": "0 – 6,000 ms",
+   "line": "5,000 ms",
+   "after": "11,000 – 51,000 ms",
+   "src": "first entry content-raw/act1/plan_w00_t1_k1.json (AudioRef [0,6000), 5,000 ms chunk, AudioRef [11000,51000))"
+  }
+ },
+ "first_commit": {
+  "utc": "20:36:18",
+  "sha": "c83484c",
+  "src": "git log of the game repo",
+  "msg": "The Prompter: content pipeline, three acts, game core, encore server"
+ },
+ "takes": {
+  "kept": 257,
+  "made": 264,
+  "show": "257 of 264",
+  "src": "game repo numbers.json headline[2] (label)",
+  "rule": "kept only if Scribe heard at least 60% of the wrong line's words"
+ },
+ "api_calls": {
+  "elevenlabs": 1149,
+  "show": "1,149",
+  "src": "first entry content-raw/calls.jsonl"
+ },
+ "sound": {
+  "tags": 15,
+  "blob": "36fdbbcc",
+  "scores": [
+   6,
+   6,
+   6,
+   6,
+   6
+  ],
+  "src": "git ls-tree <tag> web/audio/act1/orig.mp3 for all 15 tags; rounds.jsonl rounds 2-6 Sound score from both judges",
+  "tag_list": [
+   "v0.1.0",
+   "v0.1.1",
+   "v0.1.2",
+   "v0.2.0",
+   "v0.3.0",
+   "v0.3.1",
+   "v0.4.0",
+   "v0.4.1",
+   "v0.5.0",
+   "v0.6.0",
+   "v0.6.1",
+   "v0.6.2",
+   "v0.7.0",
+   "v0.7.1",
+   "v0.7.2"
+  ]
+ },
+ "sung_note": {
+  "text": "I forgot it all, so I read my notes",
+  "words_heard": 9,
+  "words": 9,
+  "secs": "3.8",
+  "src": "spikes/sung-making-of: Eleven Music inpainting call on Act I line 2, transcribe readback"
+ },
+ "encore": {
+  "tries": [
+   {
+    "utc": "03:36",
+    "text": "see what we could win",
+    "heard": "See what we could have been.",
+    "sung_s": "4.4"
+   },
+   {
+    "utc": "03:49",
+    "text": "and see what we could win",
+    "heard": "and see what we could be.",
+    "sung_s": "3.6"
+   },
+   {
+    "utc": "03:51",
+    "text": "And see what we could win.",
+    "heard": "And see what we could win.",
+    "sung_s": "2.9"
+   }
+  ],
+  "src": "POST https://hk-season-2.fly.dev/api/encore responses (sung_ms 4430, 3598, 2864), 2026-12-07",
+  "capture": {
+   "play_at_s": 8.4,
+   "note": "enc-memo2 capture: result shown and clip started at video t=8.4 s (frame step), surtitle at 11.98 s = play + (36.58 - 33.0)"
+  }
+ },
+ "memo": {
+  "date": "1 Dec 2026",
+  "seconds": "65.8",
+  "src": "Apple Watch voice memo 2026-12-01T12:04:27Z, Touko Ursin's own voice; clips 46.98-52.30 s and 61.96-64.38 s"
+ },
+ "team": {
+  "name": "Touko Ursin",
+  "place": "Helsinki, Finland",
+  "line2": "14 hackathon wins",
+  "line3": "Junction 2026 · 2nd overall",
+  "src": "video/team.json"
+ },
+ "life15": {
+  "wake": "00:52:12",
+  "think": "00:52:22",
+  "grep": "00:52:24",
+  "read_fail": "00:52:28",
+  "file_mb": "268.8",
+  "limit_mb": "256",
+  "found": "00:52:36",
+  "thought": "I'll search the transcript text for \"fly deploy\" to find the command string.",
+  "src": "lead session log lines 30950-31121 (reset 14 at 00:52:12 starts life 15)",
+  "life": 15,
+  "grep_result": "nothing",
+  "deploy": "00:54:10",
+  "wake_to_deploy": "1 min 58 s",
+  "rg": "rg -o 'FLY_API_TOKEN -- fly deploy.{0,120}'"
+ },
+ "plan_note": {
+  "utc": "20:00:52",
+  "header": "survives compaction",
+  "reset_utc": "20:04:33",
+  "gap": "3 min 41 s",
+  "src": "lead-timeline.jsonl row 2026-12-06T20:00:52.333Z (Write plan.md); compact_boundary 20:04:33.576Z"
+ },
+ "lives_montage": [
+  {
+   "life": 8,
+   "utc": "20:48"
+  },
+  {
+   "life": 9,
+   "utc": "21:27"
+  },
+  {
+   "life": 10,
+   "utc": "21:51"
+  },
+  {
+   "life": 11,
+   "utc": "22:18"
+  },
+  {
+   "life": 12,
+   "utc": "23:06"
+  },
+  {
+   "life": 13,
+   "utc": "23:24"
+  },
+  {
+   "life": 14,
+   "utc": "23:49"
+  }
+ ]
+}
