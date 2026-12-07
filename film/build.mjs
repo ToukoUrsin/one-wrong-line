@@ -168,28 +168,11 @@ const takeOf = (shotId, line) => { const j = shot(shotId), f = JSON.parse(j.dump
   s.drift = 1.0
   s.fin(at - t)
 }
-// ---------- 1b. the wall: every wrong line in the game ----------
-{
-  const s = new Scene('s01w', 0, C.night), t = s.start, vd = vo('intro', t + 0.5), D = r3(vd + 1.1)
-  const all = []; for (const a of [1, 2, 3, 4, 5, 6]) for (const L of GA[a].lines) for (const tk of L.takes) if (tk) all.push(tk.en)
-  const COLS = 12, ROWS = Math.ceil(all.length / COLS), W = 154, H = 45
-  s.add('<div id="s01w-wall" data-layout-allow-overlap style="position:absolute;left:' + ((1920 - COLS * W) / 2) + 'px;top:' + ((1080 - ROWS * H) / 2) + 'px;width:' + (COLS * W) + 'px">' + Array.from({ length: ROWS }, (_, r) => '<div id="s01w-r' + r + '" class="k" style="position:relative;display:flex;height:' + H + 'px">' + all.slice(r * COLS, r * COLS + COLS).map(x => '<div style="width:' + (W - 6) + 'px;height:' + (H - 6) + 'px;margin:3px;background:#2a1416;color:#E9DFCC;font:italic 400 13px/1.15 Garamond;padding:4px 6px;box-sizing:border-box;overflow:hidden">' + esc(x) + '</div>').join('') + '</div>').join('') + '</div>')
-  const ticks = []
-  for (let r = 0; r < ROWS; r++) { const a = r3(t + 0.1 + r * 0.06); s.tl('tl.fromTo("#s01w-r' + r + '",{opacity:0},{opacity:1,duration:0.12},' + r3(a - t) + ');'); ticks.push(a) }
-  cues.push({ clicks: ticks, gain_db: -24, bus: 'bed' })
-  s.tl('tl.fromTo("#s01w-wall",{scale:1},{scale:1.07,duration:' + D + ',ease:"none"},0);')
-  s.add('<div id="s01w-band" class="k" style="left:0;top:330px;width:1920px;height:420px;background:rgba(18,13,12,.86);z-index:20"></div>')
-  s.show('#s01w-band', t + 1.7, { y: 0, d: 0.3 })
-  s.show(s.text('a', all.length + ' wrong lines in six arias.', 'left:0;width:1920px;top:380px;text-align:center;z-index:30;' + big(110, C.gold)), t + 1.8, { y: 18 })
-  s.show(s.text('b', 'Narration: an ElevenLabs AI voice', 'left:0;width:1920px;top:600px;text-align:center;z-index:30;letter-spacing:0.05em;' + mono(34, '#C9BEAC')), t + 0.6, { y: 4 })
-  s.tl('tl.to("' + s.q('b') + '",{opacity:0,duration:0.3},5.0);')
-  s.drift = 1.0
-  s.fin(D)
-}
 // ---------- 2. title over the game ----------
 {
-  const s = new Scene('s02', 0, '#000'), t = s.start, D = 5.4
+  const s = new Scene('s02', 0, '#000'), t = s.start, vd = vo('intro', t + 0.4), D = r3(Math.max(vd + 0.9, 6))
   s.video('bg', 'a4-run', 12.0, t, D, 'opacity:0.42;z-index:0')
+  s.show(s.text('nl', 'Narration: an ElevenLabs AI voice', 'left:0;width:1920px;top:960px;text-align:center;z-index:30;letter-spacing:0.05em;' + mono(32, '#C9BEAC')), t + 0.6, { y: 4 })
   s.add('<div style="position:absolute;inset:0;background:rgba(18,13,12,.55);z-index:1"></div>')
   s.show(s.text('t', 'One Wrong Line', 'left:0;width:1920px;top:280px;text-align:center;z-index:30;' + big(176, C.cream)), t + 0.1, { y: 30 })
   s.show(s.text('b', 'How AI agents (Claude) built The Prompter in one night, and how ' + N.team.name + ' directed them.', 'left:260px;width:1400px;top:560px;text-align:center;z-index:30;' + big(58, C.gold, 'font-style:italic;')), t + 0.8)
@@ -218,9 +201,9 @@ const takeOf = (shotId, line) => { const j = shot(shotId), f = JSON.parse(j.dump
   const n0 = r0 + RD
   s.clearAt(n0); s.tl('tl.set("' + s.q('ru') + '",{opacity:0},' + r3(n0 - t) + ');')
   label(s, 'l2', '6 DECEMBER · ' + N.note.sent_utc + ' UTC · HIS MESSAGE TO THE AGENTS, AS TYPED', n0 + 0.1)
-  const times = s.type('nt', N.note.text.replace('competeing', 'competeing [sic]') + ' […]', n0 + 0.4, 60, 'position:absolute;left:120px;top:200px;width:1680px;' + big(76, C.cream))
+  const times = s.type('nt', N.note.text.replace('competeing', 'competeing [sic]') + ' […]', n0 + 0.4, 95, 'position:absolute;left:120px;top:200px;width:1680px;' + big(76, C.cream))
   const nEnd = times[times.length - 1]
-  const a0 = nEnd + 3.4
+  const a0 = nEnd + 2.0
   s.clearAt(a0); s.tl('tl.to("' + s.q('nt') + '",{opacity:0,duration:0.25},' + r3(a0 - t) + ');')
   const vn = vo('note', a0 + 0.2)
   label(s, 'l3', 'AFTER THE NOTE', a0 + 0.1)
@@ -233,10 +216,8 @@ const takeOf = (shotId, line) => { const j = shot(shotId), f = JSON.parse(j.dump
 {
   const s = new Scene('s04', 0, C.night), t = s.start
   const vh = vo('how', t + 0.2)
-  label(s, 'pb', 'FROM HIS HACKATHON FRAMEWORK (PLAYBOOK.md)', t + 0.1)
-  s.show(s.text('pq', '“make the hard part visible in the demo”', 'left:120px;top:300px;width:1680px;' + big(104, C.gold, 'font-style:italic;')), t + 0.3)
-  const s1 = t + 4.3
-  s.clearAt(s1); s.tl('tl.to(["' + s.q('pq') + '","' + s.q('pb') + '"],{opacity:0,duration:0.25},' + r3(s1 - 0.3 - t) + ');')
+  const s1 = t + 0.1
+  label(s, 'pb', 'HIS HACKATHON FRAMEWORK (PLAYBOOK.md): “MAKE THE HARD PART VISIBLE IN THE DEMO”', t + 0.3, { top: 990, size: 30, color: '#C9BEAC' })
   step(s, 1, 'Compose the aria once, and keep it editable.', s1)
   const js = [
     ['POST /v1/music/detailed', C.gold],
@@ -250,7 +231,7 @@ const takeOf = (shotId, line) => { const j = shot(shotId), f = JSON.parse(j.dump
   js.forEach(([l, c], i) => s.show(s.text('j' + i, esc(l), 'left:120px;top:' + (280 + i * 60) + 'px;white-space:pre;' + mono(38, c)), s1 + 0.4 + i * 0.1, { y: 6, d: 0.3 }))
   img(s, 'wf', 'w-orig-full.png', s1 + 0.6, 'left:120px;top:760px;width:1680px;height:150px;z-index:5')
   s.show(s.text('wl', 'Act I: ' + R7.compose.act_s + ' s of new music · words: ' + R7.compose.words + ', public domain', 'left:120px;top:935px;' + mono(36, '#C9BEAC')), s1 + 0.8, { y: 4 })
-  const a0 = t + vh + 0.2, dur = 7.4
+  const a0 = t + vh - 0.8, dur = 5.0
   const sk0 = 1.6   // the first 1.6 s of the act are near silence
   cue('act1', sk0, dur - sk0 + 0.9, a0, { norm_lufs: -17, fin: 0.15, fout: 0.8 })
   playhead(s, 'ph', 120 + 1680 * sk0 / R7.compose.act_s, 750, 1680 * (dur - sk0) / R7.compose.act_s, 170, a0, dur - sk0)
@@ -293,7 +274,9 @@ const takeOf = (shotId, line) => { const j = shot(shotId), f = JSON.parse(j.dump
   const s = new Scene('s05b', 0, C.night), t = s.start
   const vt = vo('test', t + 0.2)
   s.show(s.text('q', 'Change one line, or sing the whole song again?', 'left:120px;top:130px;width:1680px;' + big(76, C.cream)), t + 0.1)
-  s.show(s.text('q2', '30 lines, fixed in git before any music was made', 'left:120px;top:250px;' + mono(40, '#C9BEAC')), t + 1.6, { y: 4 })
+  s.show(s.text('q2', '30 lines, fixed in git before any music was made', 'left:120px;top:250px;' + mono(40, '#C9BEAC')), t + 1.0, { y: 4 })
+  s.video('tm', 'term-prereg', 0, t + 1.2, 3.3, 'left:120px;top:330px;width:1680px;height:300px;object-fit:cover;object-position:0 0;z-index:3')
+  s.tl('tl.fromTo("' + s.q('tm') + '",{opacity:0},{opacity:1,duration:0.2},1.2);tl.to("' + s.q('tm') + '",{opacity:0,duration:0.2},4.3);')
   s.show(s.text('n', N.baseline.primary, 'left:0;width:1920px;top:380px;text-align:center;' + big(220, C.gold, 'font-weight:600;')), t + 4.6, { y: 20 })
   s.show(s.text('d', 'changing one line was closer to the original', 'left:0;width:1920px;top:660px;text-align:center;' + big(60, C.cream)), t + 5.0, { y: 8 })
   s.fin(Math.max(vt + 1.6, 8.8))
@@ -316,34 +299,48 @@ const takeOf = (shotId, line) => { const j = shot(shotId), f = JSON.parse(j.dump
     s.show(s.text('tv' + k, esc(pct + ' · ' + verdict), 'right:120px;top:' + (y + 216) + 'px;text-align:right;' + big(60, color, 'font-weight:600;')), at + 5.3, { y: 6 })
   }
   row(0, 390, 'w-gel1.png', A, g1.heard, R7.gate.take1_pct, 'thrown away', '#ff6b6b', 'gel1')
-  const vb3 = vo('step3b', A + 5.7)
-  row(1, 690, 'w-gel2.png', A + 5.7 + vb3 + 0.3, g2.heard, R7.gate.take2_pct, 'kept', '#9fd9a0', 'gel2')
-  s.fin(A + 5.7 + vb3 + 0.3 + 6.6 - t)
+  row(1, 690, 'w-gel2.png', A + 6.4, g2.heard, R7.gate.take2_pct, 'kept', '#9fd9a0', 'gel2')
+  s.fin(A + 6.4 + 6.4 - t)
 }
-// ---------- 7. step 4: hear the drift, then the switch ----------
+// ---------- 7. step 4: the switch, in the game ----------
 {
-  const s = new Scene('s07', 0, C.night), t = s.start, S4 = N.step4, PPS = 1680 / (S4.pre_s + S4.line_to_s - S4.line_from_s)
-  step(s, 4, 'Hide the drift: play the original, and switch to the take only for the line.', t + 0.1)
-  const v4 = vo('step4a', t + 0.2)
-  const r1 = t + v4 + 0.5, r2 = r1 + S4.pre_s + 0.7, d2 = S4.pre_s + S4.line_to_s - S4.line_from_s, X = 120
-  s.show(s.text('o1', 'THE ORIGINAL, ' + S4.pre_s + ' S BEFORE THE LINE', 'left:120px;top:340px;letter-spacing:0.06em;' + mono(40, C.cream)), r1 - 0.5, { y: 4 })
-  img(s, 'ow', 'w-a2orig.png', r1 - 0.5, 'left:' + X + 'px;top:400px;width:' + Math.round(S4.pre_s * PPS) + 'px;height:150px;z-index:5')
-  playhead(s, 'op', X, 394, Math.round(S4.pre_s * PPS), 162, r1, S4.pre_s, C.cream)
-  cue('a2_orig', S4.line_from_s - S4.pre_s, S4.pre_s, r1, { norm_lufs: -16, fin: 0.03, fout: 0.08 })
-  s.show(s.text('o2', 'THE RE-SUNG TAKE ON ITS OWN: THE SAME ' + S4.pre_s + ' S, THEN THE LINE', 'left:120px;top:600px;letter-spacing:0.06em;' + mono(40, C.gold)), r2 - 0.5, { y: 4 })
-  img(s, 'tw', 'w-a2take.png', r2 - 0.5, 'left:' + X + 'px;top:660px;width:1680px;height:150px;z-index:5')
-  playhead(s, 'tp', X, 654, 1680, 162, r2, d2, C.gold)
-  cue('a2_take', S4.line_from_s - S4.pre_s, d2, r2, { norm_lufs: -16, fin: 0.03, fout: 0.15 })
-  s.show(s.text('dn', 'Close, but not the same music. Measured on 30 lines: just before the line, singing it all again was closer in ' + N.baseline.before_rr_show + '.', 'left:120px;top:850px;width:1680px;' + big(52, C.cream, 'font-style:italic;')), r2 + S4.pre_s, { y: 6 })
-  const v4b = vo('step4b', r2 + d2 + 0.3)
-  const g0 = r2 + d2 + 0.3 + v4b + 0.2, vFrom = 5.6, GD = 6.6
-  s.clearAt(g0); s.tl('tl.to(["' + ['ow', 'op', 'tw', 'tp', 'o1', 'o2', 'dn'].map(x => s.q(x)).join('","') + '"],{opacity:0,duration:0.25},' + r3(g0 - 0.3 - t) + ');')
-  s.video('v', 'a2-gelato', vFrom, g0, GD, 'z-index:2;transform-origin:50% 40%')
-  s.tl('tl.fromTo("' + s.q('v') + '",{opacity:0},{opacity:1,duration:0.3},' + r3(g0 - t) + ');tl.fromTo("' + s.q('v') + '",{scale:1.12},{scale:1.18,duration:' + GD + ',ease:"none"},' + r3(g0 - t) + ');')
-  cue('a2_gelato', vFrom, GD + 0.4, g0 - 0.1, { norm_lufs: -15, fin: 0.1, fout: 0.6 })
-  s.show(s.text('tg', esc('IN THE GAME: the original plays, then a ' + R7.switch.xf_ms + ' ms crossfade into the take on the line’s downbeat, and back when it ends.'), 'left:0;top:820px;width:1920px;padding:22px 120px;box-sizing:border-box;background:rgba(18,13,12,.9);z-index:30;' + big(50, C.cream)), g0 + 0.4, { y: 6 })
+  const s = new Scene('s07', 0, '#000'), t = s.start
+  const v4 = vo('step4', t + 0.3), GD = r3(Math.max(v4 + 1.6, 9.0)), vFrom = r3(12.2 - GD)
+  s.video('v', 'a2-gelato', vFrom, t, GD, 'z-index:2;transform-origin:50% 40%')
+  s.tl('tl.fromTo("' + s.q('v') + '",{scale:1.1},{scale:1.18,duration:' + GD + ',ease:"none"},0);')
+  cue('a2_gelato', vFrom, GD + 0.4, t - 0.1, { norm_lufs: -15, fin: 0.1, fout: 0.6 })
+  s.add('<div style="position:absolute;left:0;top:0;width:1920px;height:300px;background:linear-gradient(180deg,rgba(10,6,6,.92),rgba(10,6,6,0));z-index:20"></div>')
+  step(s, 4, 'Hide the drift: play the original, switch to the take only for the line.', t + 0.1)
+  s.show(s.text('tg', esc('IN THE GAME: a ' + R7.switch.xf_ms + ' ms crossfade into the take on the line’s downbeat, and back when it ends.'), 'left:0;top:860px;width:1920px;padding:22px 120px;box-sizing:border-box;background:rgba(18,13,12,.9);z-index:30;' + big(48, C.cream)), t + 3.0, { y: 6 })
   s.drift = 1.0
-  s.fin(g0 + GD - t)
+  s.fin(GD)
+}
+// ---------- 10. encore: the player's line ----------
+{
+  const s = new Scene('s10', 0, C.maroon), t = s.start
+  const ve = vo('encore', t + 0.2)
+  s.show(s.text('h', 'Then the player gets the same tool: type a wrong line, and she sings it.', 'left:120px;top:110px;width:1680px;' + big(80, C.cream)), t + 0.15)
+  const tries = N.encore.tries
+  label(s, 'l', '7 DEC, AFTER THE BUILD · TOUKO URSIN’S MEMO LINE, TYPED INTO THE ENCORE', t + 1.0, { top: 340, size: 34 })
+  ;[0, 1].forEach(i => s.show(s.text('y' + i, esc('try ' + (i + 1) + ', ' + tries[i].utc + ' UTC · Scribe heard “' + tries[i].heard + '”'), 'left:120px;top:' + (420 + i * 80) + 'px;' + mono(42, '#E9DFCC')), t + 1.4 + i * 0.7, { y: 4 }))
+  const vAt = t + 3.6, vFrom = 5.4, playV = N.encore.capture.play_at_s
+  const on = vAt + (playV - vFrom) + 3.58, done = on + 2.9
+  const D = done + 1.8 - t
+  s.video('v', 'enc-memo2-4k', vFrom, vAt, t + D - vAt, 'z-index:20;transform-origin:0 0')
+  s.tl('tl.fromTo("' + s.q('v') + '",{opacity:0},{opacity:1,duration:0.2},' + r3(vAt - t) + ');')
+  s.clearAt(vAt + 0.25)
+  const zoom = (at, sc, cx, cy, d = 0.8) => s.tl('tl.to("' + s.q('v') + '",{scale:' + sc + ',x:' + (960 - cx * sc).toFixed(0) + ',y:' + (540 - cy * sc).toFixed(0) + ',duration:' + d + ',ease:"power2.inOut"},' + r3(at - t) + ');')
+  zoom(vAt + 0.2, 1.6, 900, 330, 1.2)
+  zoom(vAt + (playV - vFrom) + 0.5, 1.9, 900, 575, 0.8)
+  zoom(on - 0.4, 1.25, 960, 560, 1.0)
+  const tg = 'try 3, ' + tries[2].utc + ' UTC · live in the game'
+  s.add('<div id="s10-tag" class="k" style="right:60px;top:60px;padding:12px 22px;background:' + C.maroon + ';z-index:30;' + mono(42, C.gold) + '">' + esc(tg) + '</div>')
+  onScreen.push(tg)
+  s.show('#s10-tag', vAt + 0.3, { y: 0 })
+  s.surtitle('su', tries[2].heard, 'Scribe heard every word', on, done + 0.6)
+  cue('enc_win', 33.0, D - (vAt + playV - vFrom - t), vAt + (playV - vFrom), { norm_lufs: -15, fin: 0.05, fout: 1.0 })
+  s.drift = 1.0
+  s.fin(D)
 }
 // ---------- 8. the conflict: Act III ----------
 {
@@ -366,43 +363,16 @@ const takeOf = (shotId, line) => { const j = shot(shotId), f = JSON.parse(j.dump
   const F = E + 3.2
   s.clearAt(F)
   s.show(s.text('f', 'So the agents composed the whole act again, changing only the line.', 'left:120px;top:340px;width:1680px;' + big(90, C.cream)), F + 0.1)
-  s.fin(Math.max(F + 3.6, t + va + 0.8) - t)
+  s.fin(Math.max(F + 3.2, t + va + 0.8) - t)
 }
 // ---------- 8b. the re-render, in the game ----------
 {
   const s = new Scene('s08b', 0, '#000'), t = s.start
-  const vFrom = 5.4, D = 7.2
+  const vFrom = 5.4, D = 6.6
   s.video('v', 'a3-nonna', vFrom, t, D, 'z-index:2;transform-origin:50% 40%')
   s.tl('tl.fromTo("' + s.q('v') + '",{scale:1.12},{scale:1.18,duration:' + D + ',ease:"none"},0);')
   cue('a3_nonna', vFrom, D + 0.6, t - 0.2, { norm_lufs: -15, fin: 0.2, fout: 0.6 })
   s.show(s.text('tg', esc(R7.act3.rerender + ' of the ' + R7.act3.of + ' Act III wrong lines are made this way. This one, “that grandma cooks”, was refused first.'), 'left:120px;top:780px;width:1100px;padding:18px 26px;background:rgba(18,13,12,.86);z-index:30;' + big(46, C.cream)), t + 0.6, { y: 6 })
-  s.drift = 1.0
-  s.fin(D)
-}
-// ---------- 10. encore: the player's line ----------
-{
-  const s = new Scene('s10', 0, C.maroon), t = s.start
-  const ve = vo('encore', t + 0.2)
-  s.show(s.text('h', 'Then the player gets the same tool: type a wrong line, and she sings it.', 'left:120px;top:110px;width:1680px;' + big(80, C.cream)), t + 0.15)
-  const tries = N.encore.tries
-  label(s, 'l', '7 DEC, AFTER THE BUILD · TOUKO URSIN’S MEMO LINE, TYPED INTO THE ENCORE', t + 1.0, { top: 340, size: 34 })
-  ;[0, 1].forEach(i => s.show(s.text('y' + i, esc('try ' + (i + 1) + ', ' + tries[i].utc + ' UTC · Scribe heard “' + tries[i].heard + '”'), 'left:120px;top:' + (420 + i * 80) + 'px;' + mono(42, '#E9DFCC')), t + 1.4 + i * 0.7, { y: 4 }))
-  const vAt = t + 4.8, vFrom = 4.0, playV = N.encore.capture.play_at_s
-  const on = vAt + (playV - vFrom) + 3.58, done = on + 2.9
-  const D = done + 2.4 - t
-  s.video('v', 'enc-memo2-4k', vFrom, vAt, t + D - vAt, 'z-index:20;transform-origin:0 0')
-  s.tl('tl.fromTo("' + s.q('v') + '",{opacity:0},{opacity:1,duration:0.2},' + r3(vAt - t) + ');')
-  s.clearAt(vAt + 0.25)
-  const zoom = (at, sc, cx, cy, d = 0.8) => s.tl('tl.to("' + s.q('v') + '",{scale:' + sc + ',x:' + (960 - cx * sc).toFixed(0) + ',y:' + (540 - cy * sc).toFixed(0) + ',duration:' + d + ',ease:"power2.inOut"},' + r3(at - t) + ');')
-  zoom(vAt + 0.2, 1.6, 900, 330, 1.2)
-  zoom(vAt + (playV - vFrom) + 0.5, 1.9, 900, 575, 0.8)
-  zoom(on - 0.4, 1.25, 960, 560, 1.0)
-  const tg = 'try 3, ' + tries[2].utc + ' UTC · live in the game'
-  s.add('<div id="s10-tag" class="k" style="right:60px;top:60px;padding:12px 22px;background:' + C.maroon + ';z-index:30;' + mono(42, C.gold) + '">' + esc(tg) + '</div>')
-  onScreen.push(tg)
-  s.show('#s10-tag', vAt + 0.3, { y: 0 })
-  s.surtitle('su', tries[2].heard, 'Scribe heard every word', on, done + 0.6)
-  cue('enc_win', 33.0, D - (vAt + playV - vFrom - t), vAt + (playV - vFrom), { norm_lufs: -15, fin: 0.05, fout: 1.0 })
   s.drift = 1.0
   s.fin(D)
 }
@@ -416,11 +386,11 @@ const takeOf = (shotId, line) => { const j = shot(shotId), f = JSON.parse(j.dump
   s.show(s.text('m', 'Every number with its source: hk-season-2-bts.fly.dev', 'left:210px;width:1500px;top:860px;text-align:center;' + mono(40, '#C9BEAC')), t + 1.7, { y: 4 })
   cue('sfx_applause', 0, 5.0, t - 0.4, { gain_db: -13, fin: 0.4, fout: 2.0 })
   cue('act1', 39.0, 7.6, t - 0.2, { norm_lufs: -21, fin: 0.5, fout: 2.5 })
-  s.fin(7.4)
+  s.fin(6.2)
 }
 
 // the score: one Eleven Music instrumental under the whole film from the title on, ducked under every foreground sound
-const S2 = scenes.find(s => s.id === 's01w').start
+const S2 = scenes.find(s => s.id === 's02').start
 cues.push({ src: 'score', from: 0, dur: r3(T - S2), at: S2, norm_lufs: -22, loop: true, fin: 1.0, fout: 2.5 })
 // room tone under everything: no digital silence anywhere
 cue('roomtone', 0, r3(T), 0, { bus: 'bed', norm_lufs: -38, loop: true, fin: 0.5, fout: 1.0 })

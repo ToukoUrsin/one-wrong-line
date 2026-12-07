@@ -7,14 +7,14 @@ A behind-the-scenes film of how AI agents (Claude), directed by Touko Ursin, bui
 
 ## The film
 
-It opens on six wrong lines from six arias, captured from the live game (Mozart, Donizetti, Rossini, Verdi), then a wall of all 257 wrong lines, Touko Ursin's direction (his voice memo, the agents' first game Runo, the note that made them drop it, and what came after), the four steps below on the real files and sounds, Eleven Music refusing Act III, and the game's Encore.
+It opens on four wrong lines captured from the live game (Mozart, Donizetti, Verdi), then the title, Touko Ursin's direction (his voice memo, the agents' first game Runo, the note that made them drop it, and what came after), the four steps below on the real files and sounds, the game's Encore, and Eleven Music refusing Act III, ending on a re-rendered Act III line in the game. About 2:42.
 
 ## The method, as the film shows it
 
 1. **Compose the aria once, and keep it editable.** `POST /v1/music/detailed` with `model_id: music_v2_5`, a composition plan (a 6,000 ms intro, then one 5,000 ms chunk per line of a public-domain libretto) and `store_for_inpainting: true`.
 2. **Ask for one line again, keep the rest.** A plan of three chunks: the stored song from 0 to 6.0 s, 5.0 s of new words, the stored song from 11.0 to 51.0 s (`plan_w00_t1_k1.json`, the first wrong line of the night, "Dove sono i miei calzini?", answered in 3.7 s).
 3. **Let Scribe listen.** Each take goes through ElevenLabs Scribe; a take is kept only if Scribe hears at least 60% of the wrong line's words. The film plays two takes of "Vorrei un gelato...": take 1 was heard as "povero io un gelo de frisi e" (33%, thrown away), take 2 as "vorrei un gelato e" (100%, kept). 257 of 264 wrong lines are in the game.
-4. **Switch on the beat.** The game plays the original recording and, on a miss, crossfades to the wrong take in 40 ms on the line's downbeat and back when the line ends (`web/game.js` line 67 in the game repo). A re-sung take drifts from the original just before the line (0 of 30 below), and this is why that part of the take is never played. The film plays the same 2.5 s before the line from the original (`web/audio/act2/orig.mp3`) and from the raw take (`content-raw/act2/w04_t2_k2.mp3`, kept 0-18.4 s, sang 3.6 s), then the switch in the game.
+4. **Switch on the beat.** The game plays the original recording and, on a miss, crossfades to the wrong take in 40 ms on the line's downbeat and back when the line ends (`web/game.js` line 67 in the game repo). A re-sung take drifts from the original just before the line (0 of 30 below), and this is why that part of the take is never played. The same test found a cost: at the switch-in, the level step was larger for inpainted takes (1.78 dB mean) than for full re-renders (0.59 dB), so the game loudness-matches each take on the second before the switch (game repo `numbers.json`). The film shows the switch in the game.
 
 ## The measured numbers
 
@@ -23,7 +23,7 @@ Every number in the film, on the site and here is in [numbers.json](numbers.json
 - **21 of 30 on the pre-registered measure (27 of 30 just after the line, 0 of 30 just before it).** The one test before building: re-sing one line (step 2) vs sing the whole song again with one line changed, 30 cases fixed in git first. On the primary measure (log-mel correlation over all the kept music) re-singing one line was closer in 21 of 30 (0.9745 vs 0.9595, 95% CI of the paired difference [0.0061, 0.0242]). Just after the changed line it won 27 of 30; just before it, it lost all 30. Files in [proof/baseline](proof/baseline): `RESULT.md`, `stats.json`, `cases.jsonl`. The git history of that test folder is the branch [`prereg`](../../tree/prereg) of this repo: `cases.jsonl` (blob 53de8f99) committed in d60db08 at 19:48:43 UTC, before any generation; results in dc54756 at 19:59:00 (`git log prereg`). The game repo carries the same test as `proof/inpaint-vs-rerender`; its own history starts at 20:36, when the game code was first committed.
 - **Act III: 54 refusals.** Eleven Music answered 54 inpainting requests on the Act III recording (Verdi and Piave, 1853, public domain) with status 400 `copyrighted_material_detected` between 20:10:04 and 20:13:00 UTC. The way round was a same-seed re-render of the whole act with only that line changed; 38 of the 46 Act III wrong lines in the game are made that way. Rows: `film/data/act3_calls.json` (the 400 rows of the night's Eleven Music call log) and `film/data/act3_refusals.json` (the 29 distinct response bodies in the session log; several refusals share a body). A single retry of one refused request on 7 Dec was accepted, so the filter is not fixed.
 - **The night.** 16:40 to 01:37 UTC, 4,854 lead tool calls (`jq '[.[]|select(.[1]!="Poll")]|length' film/data/timeline.json`), 69 subagents, 15 memory resets (`jq length film/data/resets.json`).
-- **Encore, live, after the build.** On 7 Dec (03:36, 03:49 and 03:51 UTC) Touko's memo line was typed into the game's Encore (POST `/api/encore`) three times. Scribe heard the first two as "See what we could have been." and "and see what we could be."; the third sang "And see what we could win." The film shows all three and plays the third. Anyone can try it on the game's Encore screen.
+- **Encore, live, after the build.** On 7 Dec (03:36, 03:49 and 03:51 UTC) a line from Touko's memo was typed into the game's Encore (POST `/api/encore`), in three slightly different spellings ("see what we could win", "and see what we could win", "And see what we could win."). Scribe heard the first two as "See what we could have been." and "and see what we could be."; the third sang "And see what we could win." The film shows all three and plays the third. Anyone can try it on the game's Encore screen.
 
 ## Human direction and what the agents did
 
@@ -35,7 +35,7 @@ Touko Ursin gave the direction: a voice memo on 1 Dec 2026 ("A pipeline for atte
 tools/extract.py    session log + game files -> film/data/*.json (scrubbed: no paths, keys or names)
 tools/refusals.py   one session-log row -> film/data/act3_refusals.json
 tools/wave.py       audio file -> waveform strip (PNG) for the film
-film/build.mjs      film/data + numbers.json -> HyperFrames project (11 scenes, cues.json, onscreen.json)
+film/build.mjs      film/data + numbers.json -> HyperFrames project (12 scenes, cues.json, onscreen.json)
 film/check.mjs      fails if any number on screen is not in numbers.json or a verbatim excerpt of film/data
 tools/mix.py        cues.json -> one 48 kHz stereo mix, loudness-normalised cues, room-tone bed, true peak under -1 dBTP
 hyperframes render  -> film.mp4 (1920x1080, 30 fps)
