@@ -391,7 +391,7 @@ const takeOf = (shotId, line) => { const j = shot(shotId), f = JSON.parse(j.dump
   s.video('v', 'a3-nonna', vFrom, t, D, 'z-index:2;transform-origin:50% 40%')
   s.tl('tl.fromTo("' + s.q('v') + '",{scale:1.1},{scale:1.2,duration:' + D + ',ease:"none"},0);')
   cue('a3_nonna', vFrom, PLAY + 0.3, t - 0.1, { norm_lufs: -15, fin: 0.1, fout: 0.5 })
-  s.show(s.text('tg', esc(R7.act3.rerender + ' of the ' + R7.act3.of + ' Act III wrong lines are made this way. This one, “that grandma cooks”, was refused first.'), 'left:120px;top:60px;width:1100px;padding:18px 26px;background:rgba(18,13,12,.86);z-index:30;' + big(46, C.cream)), t + 0.4, { y: 6 })
+  s.show(s.text('tg', esc(R7.act3.rerender + ' of the ' + R7.act3.of + ' Act III wrong lines are made this way. This one, “that grandma cooks”, was refused first.'), 'left:120px;top:200px;width:1100px;padding:18px 26px;background:rgba(18,13,12,.9);z-index:30;' + big(46, C.cream)), t + 0.4, { y: 6 })
   s.hide(s.q('tg'), t + 4.6)
   s.drift = 1.0
   s.fin(D)
