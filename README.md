@@ -27,7 +27,7 @@ Every number in the film, on the site and here is in [numbers.json](numbers.json
 
 ## Human direction and what the agents did
 
-Touko Ursin gave the direction: a voice memo on 1 Dec 2026 ("A pipeline for attending all online hackathons in the world. … our library of hackathon projects that have won to set kind of the expectation … just submit to every single online hackathon and see what we could win.", as ElevenLabs Scribe heard it; two clips of it are in the film), a 33-word note at 18:52 UTC on 6 Dec that made the agents drop their first game and rework the idea, and his hackathon framework (PLAYBOOK.md), two lines of which are quoted in the film. The agents (Claude) chose the idea, wrote the code, the wrong lines and the prompts, ran the test, built and deployed the game, and made this film. The AI judge agents that scored the work during the build are Claude subagents, not people.
+Touko Ursin gave the direction: a voice memo on 1 Dec 2026 ("A pipeline for attending all online hackathons in the world. … our library of hackathon projects that have won to set kind of the expectation … just submit to every single online hackathon and see what we could win.", as ElevenLabs Scribe heard it; two clips of it are in the film), a 33-word note at 18:52 UTC on 6 Dec that made the agents drop their first game and rework the idea, and his hackathon framework (PLAYBOOK.md), one line of which is quoted in the film. The agents (Claude) chose the idea, wrote the code, the wrong lines and the prompts, ran the test, built and deployed the game, and made this film. The AI judge agents that scored the work during the build are Claude subagents, not people.
 
 ## How the film is made
 

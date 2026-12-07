@@ -127,7 +127,7 @@ const over = (s, x, txt, at, until, o = {}) => {
   s.show(id, at, { y: 14, d: 0.35 }); if (until != null) s.hide(id, until, 0.25)
   return id
 }
-const label = (s, x, txt, at, o = {}) => s.show(s.text(x, esc(txt), 'left:' + (o.left ?? 120) + 'px;top:' + (o.top ?? 96) + 'px;z-index:' + (o.z ?? 30) + ';letter-spacing:0.06em;' + mono(o.size ?? 34, o.color ?? C.gold)), at, { y: 6 })
+const label = (s, x, txt, at, o = {}) => s.show(s.text(x, esc(txt), 'left:' + (o.left ?? 120) + 'px;top:' + (o.top ?? 96) + 'px;z-index:' + (o.z ?? 30) + ';letter-spacing:0.06em;' + (o.bg ? 'background:' + o.bg + ';padding:6px 16px;' : '') + mono(o.size ?? 34, o.color ?? C.gold)), at, { y: 6 })
 const step = (s, n, title, at) => { label(s, 'sn', n + ' / 4', at, { top: 80 }); s.show(s.text('st', esc(title), 'left:120px;top:128px;width:1680px;' + big(84, C.cream)), at + 0.15, { y: 16 }) }
 // a playhead over a waveform strip: left x, top y, width w, height h, moving for d seconds from at
 const playhead = (s, x, left, top, w, h, at, d, color = C.gold) => {
@@ -196,7 +196,7 @@ const takeOf = (shotId, line) => { const j = shot(shotId), f = JSON.parse(j.dump
   s.tl('tl.fromTo("' + s.q('ru') + '",{opacity:0},{opacity:1,duration:0.3},' + r3(r0 - t) + ');')
   cue('runo', 14.0, RD + 0.2, r0, { norm_lufs: -20, fin: 0.2, fout: 0.6 })
   const RU = N.runo
-  s.show(s.text('rb', esc(RU.from_utc + ' to ' + RU.to_utc + ' UTC · the agents’ first game: Runo'), 'left:120px;top:720px;padding:16px 26px;background:rgba(18,13,12,.92);z-index:30;' + big(54, C.cream)), r0 + 2.5, { y: 8 })
+  s.show(s.text('rb', esc(RU.from_utc + ' to ' + RU.to_utc + ' UTC · the agents’ first game: Runo, singing Finnish folk verse'), 'left:120px;top:720px;padding:16px 26px;background:rgba(18,13,12,.92);z-index:30;' + big(54, C.cream)), r0 + 2.5, { y: 8 })
   s.show(s.text('rc', esc('their own AI judges: ' + RU.judges_r1.join(' and ') + ' of 10'), 'left:120px;top:850px;padding:12px 26px;background:rgba(18,13,12,.92);z-index:30;' + big(54, C.gold, 'font-style:italic;')), r0 + 5.6, { y: 6 })
   const n0 = r0 + RD
   s.clearAt(n0); s.tl('tl.set("' + s.q('ru') + '",{opacity:0},' + r3(n0 - t) + ');')
@@ -222,14 +222,14 @@ const takeOf = (shotId, line) => { const j = shot(shotId), f = JSON.parse(j.dump
   const pa = vo('play_a', t + 0.2), hit = 7.9, vA = r3(hit - Math.max(pa + 0.5, 4.0)), DA = r3(hit - vA + 2.6)
   s.video('va', 'a4-run', vA, t, DA, 'z-index:2')
   cue('a4_run', vA, DA + 0.1, t, { norm_lufs: -19, fin: 0.1, fout: 0.15 })
-  s.hide(label(s, 'la', 'THE GAME · ACT IV, A REAL RUN', t + 0.2, { top: 150, z: 31 }), t + DA - 0.2)
-  over(s, 'oa', 'Tap one beat early: when the card reaches the candle.', t + 0.4, t + DA - 0.2, { top: 200, size: 64, w: 1500 })
+  s.hide(label(s, 'la', 'THE GAME · ACT IV, A REAL RUN', t + 0.2, { top: 205, z: 31, left: 110, bg: 'rgba(18,13,12,.88)' }), t + DA - 0.2)
+  over(s, 'oa', 'Tap one beat early: when the card reaches the candle.', t + 0.4, t + DA - 0.2, { top: 265, size: 64, w: 1500 })
   // two slips in a row in Act I: the second wrong line is the 2nd-slip take
   const t1 = t + DA, k1 = takeOf('a1-mont', 1), pb = vo('play_b', t1 + 0.2), vB = r3(k1.onset - Math.max(pb + 0.5, 3.0)), DB = r3(k1.onset - vB + 3.0)
   s.video('vb', 'a1-mont', vB, t1, DB, 'z-index:3')
   cue('a1_mont', vB, DB + 0.1, t1, { norm_lufs: -19, fin: 0.05, fout: 0.15 })
-  s.hide(label(s, 'lb', 'ACT I · ' + DS.slips + ' SLIPS IN A ROW GET ' + DS.slips + ' DIFFERENT WRONG LINES', t1 + 0.2, { top: 150, z: 31 }), t1 + DB - 0.2)
-  over(s, 'ob', '2nd slip in a row: “' + k1.tk.en + '”', t1 + (k1.onset - vB) + 0.05, t1 + DB - 0.2, { top: 200, size: 64, w: 1600, extra: 'color:' + C.gold + ';font-style:italic;' })
+  s.hide(label(s, 'lb', 'ACT I · ' + DS.slips + ' SLIPS IN A ROW GET ' + DS.slips + ' DIFFERENT WRONG LINES', t1 + 0.2, { top: 205, z: 31, left: 110, bg: 'rgba(18,13,12,.88)' }), t1 + DB - 0.2)
+  over(s, 'ob', '2nd slip in a row: “' + k1.tk.en + '”', t1 + (k1.onset - vB) + 0.05, t1 + DB - 0.2, { top: 265, size: 64, w: 1600, extra: 'color:' + C.gold + ';font-style:italic;' })
   // the cues come from the recording
   const t2 = t1 + DB, pc = vo('play_c', t2 + 0.2), DC = r3(Math.max(pc + 0.8, 4.2))
   s.video('vc', 'a4-run', 12.0, t2, DC, 'z-index:4;opacity:0.35')
@@ -375,7 +375,7 @@ const takeOf = (shotId, line) => { const j = shot(shotId), f = JSON.parse(j.dump
   cues.push({ clicks: ticks, gain_db: -19, bus: 'bed' })
   const E = R0 + span + 0.25
   s.show(s.text('c', R7.act3.refused + ' requests refused, ' + R7.act3.first_utc + ' to ' + R7.act3.last_utc + ' UTC', 'left:120px;top:880px;' + big(66, C.cream)), E, { y: 8 })
-  s.show(s.text('c2', 'a false positive on a public-domain aria: one retry on ' + N.act3_retry.date + ' was accepted', 'left:120px;top:975px;' + mono(34, '#C9BEAC')), E + 0.4, { y: 4 })
+  s.show(s.text('c2', 'the words are Piave’s, public domain; the music is new · one retry on ' + N.act3_retry.date + ' was accepted', 'left:120px;top:975px;' + mono(34, '#C9BEAC')), E + 0.4, { y: 4 })
   const F = E + 3.2
   s.clearAt(F)
   s.show(s.text('f', 'So the agents rendered that act again in full: the same seed, the new line.', 'left:120px;top:340px;width:1680px;' + big(90, C.cream)), F + 0.1)
